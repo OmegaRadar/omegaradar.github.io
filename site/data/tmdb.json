@@ -1,6 +1,6 @@
 {
   "source": "tmdb",
-  "updated_at": "2026-12-12T21:21:11+00:00",
+  "updated_at": "2026-12-12T21:37:45+00:00",
   "items": [
     {
       "id": "tmdb:movie:11",
@@ -7601,7 +7601,7 @@
       "original_title": "How to Rob a Bank",
       "year": "2026",
       "imdb": "tt35866986",
-      "poster": "https://image.tmdb.org/t/p/w342/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
       "synopsis": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
       "url": "https://www.themoviedb.org/movie/1437511",
       "releases": [
@@ -9166,7 +9166,7 @@
       "source": "TMDB",
       "summary_original": null,
       "duration": null,
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=Q8eGpDvYdP8",
       "tmdb_id": 1487395,
       "summary_language": null
     },
@@ -17259,7 +17259,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2027-01-03",
               "time_br": null,
-              "duration": null,
+              "duration": 21,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -17273,7 +17273,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2027-01-03",
               "time_br": null,
-              "duration": null,
+              "duration": 21,
               "region": null,
               "provider": null,
               "kind": "series",
