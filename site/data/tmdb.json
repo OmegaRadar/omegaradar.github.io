@@ -1,6 +1,6 @@
 {
   "source": "tmdb",
-  "updated_at": "2026-12-12T21:04:11+00:00",
+  "updated_at": "2026-12-12T21:12:58+00:00",
   "items": [
     {
       "id": "tmdb:movie:11",
@@ -38172,7 +38172,7 @@
               "number": 51,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2026-12-21",
+              "date": "2026-12-14",
               "time_br": null,
               "duration": null,
               "region": null,
@@ -38186,7 +38186,7 @@
               "number": 52,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2026-12-28",
+              "date": "2026-12-21",
               "time_br": null,
               "duration": null,
               "region": null,
@@ -38195,6 +38195,20 @@
               "status": "prevista",
               "source": "TMDB",
               "url": "https://www.themoviedb.org/tv/4656/season/34/episode/52"
+            },
+            {
+              "number": 53,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2026-12-28",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/53"
             }
           ],
           "premiere": "2026-01-05"
@@ -253987,7 +254001,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-14",
               "time_br": null,
-              "duration": null,
+              "duration": 28,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -254001,7 +254015,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-15",
               "time_br": null,
-              "duration": null,
+              "duration": 28,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -254015,7 +254029,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-16",
               "time_br": null,
-              "duration": null,
+              "duration": 28,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -254029,7 +254043,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-17",
               "time_br": null,
-              "duration": null,
+              "duration": 28,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -254043,7 +254057,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-18",
               "time_br": null,
-              "duration": null,
+              "duration": 28,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -269031,5 +269045,38 @@
       "summary_language": null
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "id": "tmdb:tv:4656",
+      "title": "Raw",
+      "event": "T34E51:None",
+      "previous": [
+        "2026-12-21",
+        null,
+        "prevista"
+      ],
+      "current": [
+        "2026-12-14",
+        null,
+        "prevista"
+      ],
+      "detected_at": "2026-12-12T21:12:58+00:00"
+    },
+    {
+      "id": "tmdb:tv:4656",
+      "title": "Raw",
+      "event": "T34E52:None",
+      "previous": [
+        "2026-12-28",
+        null,
+        "prevista"
+      ],
+      "current": [
+        "2026-12-21",
+        null,
+        "prevista"
+      ],
+      "detected_at": "2026-12-12T21:12:58+00:00"
+    }
+  ]
 }
