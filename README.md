@@ -1,4 +1,4 @@
-# Ω OmegaRadar
+# Ω OmegaRadar v1.1
 
 **OmegaRadar — Estreias de filmes e séries** é um projeto da [OmegaSoftwareBr](https://omegasoftwarebr.github.io/), desenvolvido para GitHub Pages, com visual preto, vermelho e prata, sem login para os visitantes.
 
@@ -24,7 +24,7 @@ Extraia o ZIP e suba **todo o conteúdo** da pasta do projeto para a raiz do rep
 
 ### 2. Configurar TMDB (gratuito para uso não comercial, sujeito aos termos)
 
-O TVmaze funciona sem chave. O TMDB é necessário para a coleta automática de filmes, metadados em português, capas, trailers e disponibilidade brasileira via JustWatch.
+O TVmaze, os feeds RSS, a Wikipédia e o Wikidata funcionam sem chave. O TMDB é **opcional** para ampliar o catálogo de filmes e séries, obter metadados em português, capas, trailers e disponibilidade brasileira via JustWatch. Sua ausência não impede a atualização das outras fontes.
 
 1. Acesse [TMDB](https://www.themoviedb.org/) e crie/acesse a conta do responsável pelo projeto.
 2. Em [Configurações da API](https://www.themoviedb.org/settings/api), solicite acesso de desenvolvedor e copie o **API Read Access Token** (não a chave curta v3).
@@ -34,7 +34,9 @@ O TVmaze funciona sem chave. O TMDB é necessário para a coleta automática de 
 
 A configuração é feita uma única vez pelo administrador; não há login ou chave para o público.
 
-### 3. Publicar
+### 3. Publicar — configuração obrigatória, mesmo sem token TMDB
+
+**Erro `Get Pages site failed / Not Found`:** não é problema do TMDB. Antes de executar o workflow, ative o Pages em [Settings → Pages do repositório atual](https://github.com/OmegaRadar/OmegaRadar/settings/pages). Em Build and deployment, selecione **GitHub Actions** como Source. O workflow v1.1 verifica a configuração logo no início, evitando gastar minutos coletando e traduzindo sem poder publicar. O token automático do GitHub Actions não tem permissão administrativa para ativar Pages do zero; não criamos um PAT extra. Basta essa configuração inicial na interface.
 
 1. Em **Settings → Pages**, selecione **Source: GitHub Actions**.
 2. Abra **Actions → Atualizar e publicar OmegaRadar → Run workflow** (na branch padrão `main`).
@@ -50,20 +52,30 @@ O cron executa às **03:17, 09:17, 15:17 e 21:17**, horário de Brasília (00:17
 
 O bot consulta as APIs, preserva o último feed válido se uma fonte falhar, guarda até 30 dias de alterações identificadas, grava JSONs no repositório e publica o Pages. O horário da última coleta bem-sucedida fica visível no site.
 
-## Fontes e alcance da versão 1.0
+## Fontes e alcance da versão 1.1
 
 | Fonte | Como é utilizada |
 |---|---|
 | [TVmaze](https://www.tvmaze.com/api) | Agenda global e brasileira, episódios, duração, horário de estreia na origem e plataforma de exibição. O endpoint completo é armazenado pela fonte por 24h; agendas diárias e detalhes complementam as datas próximas. |
 | [TMDB](https://developer.themoviedb.org/) | Datas regionalizadas de cinema/digital, dados localizados, séries, temporadas, trailers e imagens. Datas de TV sem país explícito ficam internacionais/não confirmadas no Brasil. |
 | [JustWatch via TMDB](https://developer.themoviedb.org/reference/movie-watch-providers) | Disponibilidade atual no Brasil (assinatura, grátis, anúncios, aluguel e compra), não necessariamente a data futura de estreia. |
-| Anúncios complementares | Arquivo `site/data/announcements.json` para dados oficiais específicos cuja API não fornece, por exemplo uma estreia de streaming com data divulgada. Não há raspagem de sites privados ou extração automatizada de notícias nesta versão. |
+| [Cinema e Afins](https://cinemaeafins.com.br/feed/) | Feed público RSS em português: fichas de filmes e anúncios de temporadas/streaming com datas explícitas, total de episódios e duração quando inequívocos. |
+| [JBox](https://www.jbox.com.br/feed/) | Feed RSS de cinema/anime: datas brasileiras, plataformas e outros mercados quando indicados. |
+| [Anime News Network](https://www.animenewsnetwork.com/news/rss.xml) | Feed RSS em inglês: estreias de anime/TV com datas identificáveis; região não inferida. |
+| [Anime UK News](https://animeuknews.net/feed/) | Feed RSS em inglês: estreias cinematográficas explícitas no Reino Unido. |
+| [Wikipédia](https://en.wikipedia.org/wiki/List_of_American_films_of_2027) | Extração de tabelas abertas de calendário de filmes americanos no ano corrente e nos anos que cobrem a janela. Datas internacionais/não regionalizadas e modalidade por definir quando não especificada. |
+| [Wikidata](https://www.wikidata.org/) | API pública gratuita, em lotes, para enriquecer os filmes extraídos com identificadores IMDb, títulos em português e datas de lançamento com qualificadores regionais e precisão. |
+| Anúncios complementares | Arquivo `site/data/announcements.json` para registros oficiais específicos; dados existentes são preservados na atualização. |
 
 As datas fornecidas por agregadores são tratadas como **previstas**, pois não são uma garantia oficial e podem ser alteradas. A situação **confirmada** é reservada a um anúncio oficial registrado com a fonte. **Internacional/global** é uma região, não um grau de certeza. Uma data global não comprova automaticamente disponibilidade no Brasil.
 
 A API TMDB distingue **cinema**, **digital** e **TV**. Digital pode ser aluguel ou compra, não streaming por assinatura. Por isso, não inferimos uma data futura de streaming só pela data digital ou pela presença da plataforma no catálogo atual.
 
-O site inclui um primeiro banco real de séries obtido do TVmaze e quatro referências temporárias de cinema do calendário Filme B (consulta em 12/12/2026, identificadas como previstas e manuais). Essas referências expiram em janeiro de 2027 e são ocultadas quando a primeira coleta TMDB é executada. Não são exemplos inventados nem anúncios acompanhados automaticamente. A coleta sem chave funciona para séries; o conjunto completo exige o token TMDB. A agenda TVmaze inicial pode estar parcial até a primeira coleta enriquecida.
+Esta versão inclui as novas fontes já coletadas ao vivo. O catálogo TVmaze original foi obtido da versão atual do seu repositório, sem apagar dados existentes. As quatro referências iniciais de cinema, se ainda válidas, continuam como consulta manual temporária. O TMDB pode ser ativado posteriormente.
+
+A coleta de RSS extrai apenas fatos de estreias em estruturas e frases reconhecíveis; não replica notícias, sinopses de matérias ou suas imagens. Se a notícia não traz data identificável, não é transformada artificialmente em estreia. Quando falta o ano e o anúncio permite uma estimativa próxima, o registro fica previsto, com aviso de ano estimado. Feeds rotativos preservam anúncios anteriores conhecidos enquanto estiverem na janela, e uma nova observação da mesma obra substitui o registro da fonte; artigos já fora do feed não são monitorados permanentemente. As fontes foram testadas ao vivo. O scraper usa tabelas abertas da Wikipédia, identifica o bot e verifica robots.txt. Ele não contorna bloqueios, não consulta páginas privadas, não copia artigos, nem faz raspagem genérica da Internet. Datas de agregadores, Wikidata, Wikipédia e RSS ficam previstas; confirmação depende de fonte oficial verificável.
+
+As consultas das APIs são limitadas a **1 requisição por segundo ao TVmaze**, **5 por segundo ao TMDB**, e por padrão 1 por segundo a cada domínio web. O cliente usa cache HTTP condicional (ETag e Last-Modified), espera o intervalo Retry-After quando solicitado e mantém o último feed válido em caso de falha. O cache fica fora do site publicado. Os visitantes consultam somente os JSONs estáticos; não há cota cobrada por pesquisa do visitante.
 
 A cobertura é limitada à janela configurada e às informações conhecidas pelas fontes. Não há garantia de que todos os filmes, séries, países ou streamings estejam disponíveis, especialmente anúncios ainda não registrados nas APIs.
 
@@ -82,7 +94,7 @@ Edite `config.json`:
 - `tmdb_pages_per_query`: páginas por consulta de descoberta; aumentar melhora a cobertura, mas aumenta o volume de chamadas.
 - `watchlist_movies`, `watchlist_series` e `watchlist_tvmaze`: IDs numéricos das respectivas fontes para consultar títulos específicos, inclusive sem data publicada.
 
-Os limites evitam consultas excessivas e mantêm o catálogo leve. A pesquisa do visitante opera sobre o catálogo coletado, não é uma consulta ilimitada em tempo real à internet.
+Os limites evitam consultas excessivas e mantêm o catálogo leve. A pesquisa do visitante opera sobre o catálogo coletado, não é uma consulta ilimitada em tempo real à internet. Fontes RSS e páginas adicionais exigem adaptadores para validar fatos e respeitar as regras da origem. A opção `wikidata_enrichment` permite desativar o enriquecimento auxiliar se necessário.
 
 ### Anúncios oficiais / datas aproximadas
 
@@ -93,12 +105,18 @@ O arquivo `site/data/announcements.json` usa o mesmo formato de dados dos coleto
 
 O dia 01 serve somente como âncora técnica e não aparece como dia de estreia nas datas aproximadas. Veja `docs/announcement-example.json` (estrutura fictícia, não publicada). Altere o arquivo quando a fonte oficial mudar e registre nova data de consulta em `updated_at`. Para que um anúncio oficial antigo não permaneça indefinidamente, indique `expires_at` quando apropriado.
 
+## Atualizar instalação existente da v1.0
+
+Envie todos os arquivos do pacote de atualização v1.1 para os caminhos correspondentes na raiz do repositório, substituindo os arquivos de mesmo nome, de preferência no mesmo commit. O pacote de atualização não contém `site/data/tvmaze.json`, `site/data/tmdb.json`, `site/data/announcements.json` nem `site/data/status.json`, para evitar substituir dados coletados e configurações manuais. Depois de habilitar o Pages, use Actions → Atualizar e publicar OmegaRadar → Run workflow. Se fizer uploads em vários commits, execute novamente após concluir todos os uploads. Não remova os arquivos existentes que não vierem na atualização.
+
 ## Desenvolvimento local
 
 Não é necessário instalar Node.js para executar o site; ele é HTML/CSS/JS puro. Instale Python 3.11 ou superior para o coletor.
 
 ```bash
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
+node tests/test_ui_logic.cjs
 python scripts/validate.py
 python -m http.server 8000 --directory site
 ```
@@ -109,6 +127,12 @@ Abra `http://localhost:8000`. Não abra o HTML diretamente com duplo clique: o n
 python scripts/update.py --source tvmaze
 # Configure TMDB_READ_TOKEN no ambiente, se desejar consultar TMDB.
 python scripts/update.py --source tmdb
+# Novas fontes sem chave, para testes individuais:
+python scripts/update.py --source wikipedia
+python scripts/update.py --source rss_cinema
+python scripts/update.py --source rss_jbox
+python scripts/update.py --source rss_ann
+python scripts/update.py --source rss_animeuk
 ```
 
 ## Estrutura
@@ -117,6 +141,9 @@ python scripts/update.py --source tmdb
 .github/workflows/radar.yml   Atualização e publicação programadas
 config.json                  Limites e listas de acompanhamento
 scripts/update.py            Coleta e normalização
+scripts/http_client.py       Limites, cache condicional e espera de segurança
+scripts/web_sources.py       RSS, extração de tabelas e API Wikidata
+requirements.txt             Dependência do coletor HTML
 scripts/translate.py         Tradução local opcional
 scripts/validate.py          Validação pré-publicação
 tests/                       Testes do coletor e lógica do site
@@ -129,7 +156,7 @@ site/icon.svg                Ícone original
 
 ## Créditos e licença
 
-Código sob licença MIT. Os dados do TVmaze continuam sujeitos à [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); mantenha suas atribuições, inclusive nas traduções. As bases de origem permanecem separadas. Dados, imagens e logotipos do TMDB são usados conforme seus [termos](https://www.themoviedb.org/api-terms-of-use) e atribuição; não são relicenciados como parte do código. Os dados de disponibilidade são creditados ao JustWatch via TMDB. Os demais conteúdos são dos respectivos titulares.
+Código sob licença MIT. Os dados do TVmaze continuam sujeitos à [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); mantenha suas atribuições, inclusive nas traduções. As bases de origem permanecem separadas. Dados, imagens e logotipos do TMDB são usados conforme seus [termos](https://www.themoviedb.org/api-terms-of-use) e atribuição; não são relicenciados como parte do código. Os dados de disponibilidade são creditados ao JustWatch via TMDB. O conteúdo factual adaptado da Wikipédia mantém atribuição e licença CC BY-SA 4.0; os dados estruturados do Wikidata são CC0. Feeds RSS são creditados individualmente; nenhum texto jornalístico ou imagem dos artigos é republicado. Os demais conteúdos são dos respectivos titulares.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 

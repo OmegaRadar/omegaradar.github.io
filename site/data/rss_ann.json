@@ -1,0 +1,245 @@
+{
+  "source": "rss_ann",
+  "updated_at": "2026-12-12T19:00:03+00:00",
+  "items": [
+    {
+      "id": "rss_ann:99303215da4e6edacb",
+      "kind": "series",
+      "title": "The Unwanted Undead Adventurer",
+      "original_title": "The Unwanted Undead Adventurer",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-04-01",
+          "precision": "month",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+          "note": null,
+          "season": 2
+        }
+      ],
+      "seasons": [
+        {
+          "number": 2,
+          "total": null,
+          "schedule_complete": false,
+          "episodes": []
+        }
+      ],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-12",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:f507c092c9bbf0158c",
+      "kind": "movie",
+      "title": "Madoka Magica -Walpurgisnacht: Rising-",
+      "original_title": "Madoka Magica -Walpurgisnacht: Rising-",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-01-09",
+          "precision": "day",
+          "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:48026cd7403a1a2eef",
+      "kind": "movie",
+      "title": "Witch on the Holy Night",
+      "original_title": "Witch on the Holy Night",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-01-29",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:c7a54f02e6d43b1cdb",
+      "kind": "series",
+      "title": "Sumida Penguin Renai Hakusho",
+      "original_title": "Sumida Penguin Renai Hakusho",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-04-01",
+          "precision": "month",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:2720adf600dc02ea90",
+      "kind": "series",
+      "title": "Ore to Yu Nii!!",
+      "original_title": "Ore to Yu Nii!!",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-01-10",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:6a5654d39b63d3cdc6",
+      "kind": "series",
+      "title": "Arcanadea",
+      "original_title": "Arcanadea",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-01-09",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:52f01cb6db98f479af",
+      "kind": "series",
+      "title": "Though I Am an Inept Villainess",
+      "original_title": "Though I Am an Inept Villainess",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-01-10",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:03+00:00",
+      "announced_at": "2026-12-10",
+      "title_localized": false
+    }
+  ],
+  "changes": []
+}

@@ -3,7 +3,9 @@ from update import DATA, read, date
 from pathlib import Path
 
 ids=set()
-for name in ("tvmaze","tmdb","announcements"):
+for name in ("tvmaze","tmdb","announcements","wikipedia","rss_cinema","rss_jbox","rss_ann","rss_animeuk"):
+    if name not in ("tvmaze","tmdb","announcements") and not (DATA/f"{name}.json").exists():
+        continue
     f=read(DATA/f"{name}.json",{})
     assert isinstance(f.get("items"),list),name
     for x in f["items"]:

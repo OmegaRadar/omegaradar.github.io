@@ -1,0 +1,303 @@
+{
+  "source": "rss_jbox",
+  "updated_at": "2026-12-12T18:59:53+00:00",
+  "items": [
+    {
+      "id": "rss_jbox:48026cd7403a1a2eef",
+      "kind": "movie",
+      "title": "Witch on the Holy Night",
+      "original_title": "Witch on the Holy Night",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.jbox.com.br/2026/12/11/witch-on-the-holy-night-ganha-trailer-dublado/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-01-28",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/11/witch-on-the-holy-night-ganha-trailer-dublado/",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "JBox",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T18:59:53+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": true
+    },
+    {
+      "id": "rss_jbox:5e5bcec899f849b0f3",
+      "kind": "series",
+      "title": "Digimon: The World’s Best Picks",
+      "original_title": "Digimon: The World’s Best Picks",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.jbox.com.br/2026/12/11/digimon-serie-com-episodios-selecionados-estreia-no-brasil-este-mes-via-youtube/",
+      "releases": [
+        {
+          "kind": "streaming",
+          "date": "2026-12-20",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": "YouTube",
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/11/digimon-serie-com-episodios-selecionados-estreia-no-brasil-este-mes-via-youtube/",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "JBox",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T18:59:53+00:00",
+      "announced_at": "2026-12-11",
+      "title_localized": true
+    },
+    {
+      "id": "rss_jbox:83bbf9a961f4fd63be",
+      "kind": "movie",
+      "title": "Sonic 4",
+      "original_title": "Sonic 4",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.jbox.com.br/2026/12/10/sonic-4-trailer-oficial-do-filme-e-divulgado/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-03-18",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/10/sonic-4-trailer-oficial-do-filme-e-divulgado/",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "JBox",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T18:59:53+00:00",
+      "announced_at": "2026-12-10",
+      "title_localized": true
+    },
+    {
+      "id": "rss_jbox:b248e9a27b7960801c",
+      "kind": "movie",
+      "title": "Diários de uma Apotecária: The Late Lady’s Treasure",
+      "original_title": "The Late Lady’s Treasure",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-03-24",
+          "precision": "day",
+          "region": "FR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "AR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "CL",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "CO",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "CR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "IT",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "MX",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "PE",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "CA",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "IE",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "PL",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "ES",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "GB",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-03-30",
+          "precision": "day",
+          "region": "DE",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
+          "note": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "JBox",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T18:59:53+00:00",
+      "announced_at": "2026-12-09",
+      "title_localized": true
+    }
+  ],
+  "changes": []
+}

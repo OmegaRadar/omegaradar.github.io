@@ -16,6 +16,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from http_client import fetch, HTTPFailure
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "site" / "data"
@@ -35,24 +36,15 @@ START, END = (TODAY - dt.timedelta(days=PAST)).isoformat(), (TODAY + dt.timedelt
 def get_json(url, params=None, tmdb=False, allow_404=False):
     if params:
         url += "?" + urllib.parse.urlencode(params,doseq=True)
-    headers = {"Accept": "application/json", "User-Agent": "OmegaRadar/1.0 (public release calendar)"}
+    headers = {"Accept": "application/json"}
     if tmdb:
         headers["Authorization"] = "Bearer " + TOKEN
-    for attempt in range(4):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=40) as response:
-                return json.load(response)
-        except urllib.error.HTTPError as exc:
-            if exc.code == 404 and allow_404:
-                return None
-            if exc.code not in (429, 500, 502, 503, 504) or attempt == 3:
-                raise RuntimeError(f"HTTP {exc.code}: {urllib.parse.urlsplit(url).path}") from exc
-            retry = exc.headers.get("Retry-After", "")
-            time.sleep(min(60, int(retry)) if retry.isdigit() else (2 ** attempt + 2))
-        except (OSError, ValueError) as exc:
-            if attempt == 3:
-                raise RuntimeError(f"Falha: {urllib.parse.urlsplit(url).path}: {type(exc).__name__}") from exc
-            time.sleep(2 ** attempt)
+    try:
+        return json.loads(fetch(url, headers=headers))
+    except HTTPFailure as e:
+        if e.status == 404 and allow_404:
+            return None
+        raise
 
 
 def tmdb(path, **params):
@@ -143,7 +135,6 @@ def tvmaze_collect(raw=None, enrich=True):
             d=(TODAY+dt.timedelta(days=offset)).isoformat()
             for endpoint,params in [("/schedule/web",{"date":d}),("/schedule",{"country":"BR","date":d})]:
                 try:
-                    time.sleep(.6)
                     for ep in get_json(TVMAZE+endpoint,params):
                         show=ep.get("show") or ep.get("_embedded",{}).get("show")
                         if show:
@@ -187,7 +178,6 @@ def tvmaze_collect(raw=None, enrich=True):
         for sid in sorted(tracked):
             if sid not in ranked:
                 try:
-                    time.sleep(.6)
                     shows[sid]=get_json(f"{TVMAZE}/shows/{sid}")
                     ranked.append(sid)
                 except RuntimeError as e:
@@ -212,7 +202,6 @@ def tvmaze_collect(raw=None, enrich=True):
         all_details = None
         if enrich:
             try:
-                time.sleep(.6)
                 full_show=get_json(f"{TVMAZE}/shows/{sid}",{"embed[]":["seasons","episodes"]})
                 embedded=full_show.get("_embedded",{})
                 seasons_data={x["number"]:x for x in embedded.get("seasons",[]) if x.get("number",0)>0}
@@ -373,7 +362,10 @@ def tmdb_collect():
 def event_dates(item):
     out = {}
     for r in item.get("releases", []):
-        out[f"{r['kind']}:{r.get('region')}:{r.get('provider')}"] = (r.get("date"), r.get("precision"), r.get("status"))
+        key=f"{r['kind']}:{r.get('region')}:{r.get('provider')}"
+        if r.get("season"):key+=f":T{r['season']}"
+        if str(item.get("id","")).startswith(("rss_","wikipedia:")):key+=f":{r.get('source')}"
+        out[key] = (r.get("date"), r.get("precision"), r.get("status"))
     for s in item.get("seasons", []):
         for e in s.get("episodes", []):
             out[f"T{s['number']}E{e['number']}:{e.get('region')}"] = (e.get("date"), e.get("time_br"), e.get("status"))
@@ -399,15 +391,20 @@ def save_feed(name, items):
 
 
 def main():
+    # Expose the current module so collectors use the identical configuration and clock.
+    sys.modules.setdefault("update", sys.modules[__name__])
+    from web_sources import rss_collect, wikipedia_collect, RSS_SOURCES
+    web_jobs = [(name, lambda name=name: rss_collect(name)) for name in RSS_SOURCES]
+    web_jobs.append(("wikipedia", wikipedia_collect))
     p = argparse.ArgumentParser()
     p.add_argument("--tvmaze-file", type=Path, help="Agenda TVmaze previamente obtida (teste/reprodução).")
     p.add_argument("--no-enrich", action="store_true", help="Não consultar detalhes das temporadas.")
-    p.add_argument("--source", choices=["all", "tvmaze", "tmdb"], default="all")
+    p.add_argument("--source", choices=["all", "tvmaze", "tmdb"]+[n for n,_ in web_jobs], default="all")
     args = p.parse_args()
     state = read(DATA / "status.json", {"sources": {}})
     sources = state.setdefault("sources", {})
     for name, fn in [("tvmaze", lambda: tvmaze_collect(read(args.tvmaze_file, None) if args.tvmaze_file else None, not args.no_enrich)),
-                     ("tmdb", tmdb_collect)]:
+                     ("tmdb", tmdb_collect)]+web_jobs:
         if args.source not in ("all", name):
             continue
         old = read(DATA / f"{name}.json", {})
@@ -416,7 +413,7 @@ def main():
             continue
         try:
             items = fn()
-            if not items:
+            if not items and name in ("tvmaze", "tmdb", "wikipedia"):
                 raise RuntimeError("Nenhum título foi coletado; mantendo dados anteriores.")
             if name == "tvmaze":
                 # Uma falha pontual nos detalhes não deve apagar episódios já conhecidos.

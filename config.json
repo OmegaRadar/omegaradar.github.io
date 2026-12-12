@@ -5,5 +5,6 @@
   "tmdb_pages_per_query": 4,
   "watchlist_movies": [],
   "watchlist_series": [],
-  "watchlist_tvmaze": []
+  "watchlist_tvmaze": [],
+  "wikidata_enrichment": true
 }

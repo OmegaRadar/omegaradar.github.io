@@ -1,0 +1,40 @@
+{
+  "source": "rss_animeuk",
+  "updated_at": "2026-12-12T19:00:15+00:00",
+  "items": [
+    {
+      "id": "rss_animeuk:25abef5c3f41c57cf3",
+      "kind": "movie",
+      "title": "The APOTHECARY DIARIES: THE LATE LADY’S TREASURE",
+      "original_title": "The APOTHECARY DIARIES: THE LATE LADY’S TREASURE",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://animeuknews.net/2026/12/crunchyroll-announce-uk-theatrical-release-for-the-apothecary-diaries-the-late-ladys-treasure/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-03-26",
+          "precision": "day",
+          "region": "GB",
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime UK News",
+          "url": "https://animeuknews.net/2026/12/crunchyroll-announce-uk-theatrical-release-for-the-apothecary-diaries-the-late-ladys-treasure/",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime UK News",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-12T19:00:15+00:00",
+      "announced_at": "2026-12-09",
+      "title_localized": false
+    }
+  ],
+  "changes": []
+}
