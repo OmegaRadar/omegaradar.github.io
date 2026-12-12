@@ -1,0 +1,207 @@
+{
+  "source": "announcements",
+  "updated_at": "2026-12-12T18:08:44+00:00",
+  "items": [
+    {
+      "id": "bootstrap:duna3",
+      "kind": "movie",
+      "title": "Duna - Parte 3",
+      "original_title": "Dune - Part Three",
+      "year": "2026",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m",
+      "source": "Filme B · consulta inicial",
+      "duration": null,
+      "trailer": null,
+      "bootstrap": true,
+      "expires_at": "2027-01-11",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2026-12-17",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        }
+      ],
+      "seasons": [],
+      "availability": []
+    },
+    {
+      "id": "bootstrap:malutatu",
+      "kind": "movie",
+      "title": "Malu Tatu",
+      "original_title": "Malu Tatu",
+      "year": "2026",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m",
+      "source": "Filme B · consulta inicial",
+      "duration": null,
+      "trailer": null,
+      "bootstrap": true,
+      "expires_at": "2027-01-11",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2026-12-17",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        }
+      ],
+      "seasons": [],
+      "availability": []
+    },
+    {
+      "id": "bootstrap:intervencao",
+      "kind": "movie",
+      "title": "Intervenção",
+      "original_title": "Intervenção",
+      "year": "2026",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m",
+      "source": "Filme B · consulta inicial",
+      "duration": null,
+      "trailer": null,
+      "bootstrap": true,
+      "expires_at": "2027-01-11",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2026-12-17",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        }
+      ],
+      "seasons": [],
+      "availability": []
+    },
+    {
+      "id": "bootstrap:victor",
+      "kind": "movie",
+      "title": "Victor, como Hugo",
+      "original_title": "Victor comme tout le monde",
+      "year": "2026",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m",
+      "source": "Filme B · consulta inicial",
+      "duration": null,
+      "trailer": null,
+      "bootstrap": true,
+      "expires_at": "2027-01-11",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2026-12-24",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "Filme B · consulta inicial",
+          "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m"
+        }
+      ],
+      "seasons": [],
+      "availability": []
+    }
+  ],
+  "changes": []
+}

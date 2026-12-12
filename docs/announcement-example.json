@@ -1,0 +1,35 @@
+{
+  "source": "announcements",
+  "updated_at": "2027-01-01T12:00:00+00:00",
+  "items": [
+    {
+      "id": "announcement:exemplo",
+      "kind": "movie",
+      "title": "Título fictício para exemplificar a estrutura",
+      "original_title": "Título fictício para exemplificar a estrutura",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://example.com/announcements",
+      "source": "Fonte de exemplo (substituir)",
+      "duration": null,
+      "trailer": null,
+      "releases": [
+        {
+          "kind": "streaming",
+          "date": "2027-03-01",
+          "precision": "month",
+          "region": "BR",
+          "status": "prevista",
+          "provider": "Plataforma de exemplo",
+          "source": "Fonte de exemplo (substituir)",
+          "url": "https://example.com/announcements"
+        }
+      ],
+      "seasons": [],
+      "availability": []
+    }
+  ],
+  "changes": []
+}

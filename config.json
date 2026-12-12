@@ -1,0 +1,9 @@
+{
+  "past_days": 30,
+  "future_days": 180,
+  "tvmaze_max_shows": 140,
+  "tmdb_pages_per_query": 4,
+  "watchlist_movies": [],
+  "watchlist_series": [],
+  "watchlist_tvmaze": []
+}

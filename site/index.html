@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111114">
+  <meta name="description" content="Radar de estreias de filmes e séries. Cinema, streaming, cronogramas e horários.">
+  <title>OmegaRadar — Estreias de filmes e séries</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="OmegaRadar — início"><img src="icon.svg" alt="" width="46" height="46"><span>Omega<span class="accent">Radar</span><small>ESTREIAS E LANÇAMENTOS</small></span></a>
+      <nav class="header-links" aria-label="Links externos"><a href="https://omegasoftwarebr.github.io/" target="_blank" rel="noopener noreferrer">Omega<span class="accent">SoftwareBr</span></a><a href="#sobre">Sobre</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-label="Apresentação">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> SEU RADAR DE ESTREIAS</div>
+        <h1>O próximo lançamento<br><span>está no seu radar.</span></h1>
+        <p>Filmes, séries, cinemas e streamings. Datas, horários e episódios em um só lugar, com prioridade para o Brasil.</p>
+        <div class="update-line" id="update-line" role="status">Consultando base de dados…</div>
+      </div>
+      <div class="radar-art" aria-hidden="true"><div class="radar-grid"><span class="radar-sweep"></span><i class="blip b1"></i><i class="blip b2"></i><i class="blip b3"></i><span class="radar-cross"></span><div class="radar-omega">Ω</div></div><span class="radar-caption">SINAL / LANÇAMENTOS</span></div>
+    </section>
+    <section class="metrics" aria-label="Resumo do radar">
+      <div><span class="metric-label">FILMES NO RADAR</span><strong id="count-movies">—</strong><small>cinema e digital</small></div>
+      <div><span class="metric-label">SÉRIES NO RADAR</span><strong id="count-series">—</strong><small>temporadas e episódios</small></div>
+      <div><span class="metric-label">PRÓXIMOS 7 DIAS</span><strong id="count-week">—</strong><small>estreias e episódios</small></div>
+      <div><span class="metric-label">CICLO DE COLETA</span><strong>6h</strong><small>atualização programada</small></div>
+    </section>
+    <section aria-labelledby="radar-title" class="catalog">
+      <div class="section-head"><div><span class="eyebrow">EXPLORE O CATÁLOGO</span><h2 id="radar-title">Radar de lançamentos</h2></div><button type="button" id="reset" class="ghost">Limpar filtros</button></div>
+      <div class="toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Pesquisar filme, série ou episódio..." autocomplete="off" aria-label="Pesquisar"></label>
+        <div class="tabs" role="group" aria-label="Tipo de lançamento">
+          <button class="tab active" data-tab="all" aria-pressed="true">Todos</button><button class="tab" data-tab="movie" aria-pressed="false">Filmes</button><button class="tab" data-tab="series" aria-pressed="false">Séries</button><button class="tab" data-tab="cinema" aria-pressed="false">Cinema</button><button class="tab" data-tab="streaming" aria-pressed="false">Streaming</button><button class="tab" data-tab="favorites" aria-pressed="false">♡ Favoritos</button>
+        </div>
+        <div class="filters">
+          <label>Período<select id="period"><option value="upcoming">Próximos lançamentos</option><option value="week">Próximos 7 dias</option><option value="recent">Últimos 30 dias</option><option value="unknown">Por definir</option><option value="all">Todas as datas</option></select></label>
+          <label>Região<select id="region"><option value="all">Todas · Brasil primeiro</option><option value="BR">Brasil</option><option value="INT">Internacional / global</option></select></label>
+          <label>Situação<select id="certainty"><option value="all">Todas</option><option value="confirmada">Confirmada</option><option value="prevista">Prevista</option><option value="por_definir">Por definir</option></select></label>
+          <label>Plataforma<select id="platform"><option value="all">Todas as plataformas</option></select></label>
+        </div>
+      </div>
+      <div class="result-head"><div id="results-count" role="status">Carregando…</div><div class="view-group" role="group" aria-label="Visualização"><button class="active" id="view-cards" aria-pressed="true">▦ Cards</button><button id="view-calendar" aria-pressed="false">▤ Agenda</button><button id="view-changes" aria-pressed="false">↻ Alterações</button></div></div>
+      <div id="notice" class="notice" hidden></div>
+      <div id="results" class="cards" aria-live="polite"></div>
+      <button id="more" class="more" hidden>Carregar mais</button>
+    </section>
+    <section id="sobre" class="about">
+      <div><span class="eyebrow">TRANSPARÊNCIA</span><h2>Informações de lançamento</h2><p>Datas previstas podem mudar. A ausência de um dado não significa cancelamento: mostramos “Por definir” até receber informações. Horários conhecidos são convertidos para Brasília e não garantem disponibilização no Brasil se a fonte for estrangeira.</p>
+      <div class="legend"><span class="badge confirmed">Confirmada</span><span class="badge predicted">Prevista</span><span class="badge unknown">Por definir</span><span class="badge intl">Internacional / global</span></div></div>
+      <div><h3>Fontes e créditos</h3><p><a href="https://www.tvmaze.com/" target="_blank" rel="noopener">TVmaze</a> — cronogramas, plataformas de origem e horários (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>).</p>
+      <a href="https://www.themoviedb.org/" target="_blank" rel="noopener"><img class="tmdb-logo" src="tmdb-logo.svg" alt="TMDB" width="110"></a><p>Este produto utiliza a API TMDB, mas não é endossado nem certificado pelo TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</p><p>Disponibilidade atual: JustWatch via TMDB. Não é uma previsão de estreia. Atribuições e links por título.</p>
+      <p id="source-states"></p></div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span><b>Omega<span class="accent">Radar</span></b> · v1.0</span><a href="https://omegasoftwarebr.github.io/" target="_blank" rel="noopener">Omega<span class="accent">SoftwareBr</span></a><span>Informação, não reprodução de conteúdo.</span></div></footer>
+  <dialog id="detail"><div class="dialog-top"><span class="eyebrow">FICHA DO RADAR</span><button id="close-detail" class="close" aria-label="Fechar">×</button></div><div id="detail-content"></div></dialog>
+  <noscript><div class="shell notice">Ative JavaScript para consultar os dados do OmegaRadar.</div></noscript>
+</body>
+</html>
