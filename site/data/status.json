@@ -2,7 +2,7 @@
   "sources": {
     "tvmaze": {
       "state": "ok",
-      "last_success": "2026-12-12T19:28:11+00:00",
+      "last_success": "2026-12-12T19:47:16+00:00",
       "message": null
     },
     "tmdb": {
@@ -12,29 +12,29 @@
     },
     "rss_cinema": {
       "state": "ok",
-      "last_success": "2026-12-12T19:28:11+00:00",
+      "last_success": "2026-12-12T19:47:16+00:00",
       "message": null
     },
     "rss_jbox": {
       "state": "ok",
-      "last_success": "2026-12-12T19:28:11+00:00",
+      "last_success": "2026-12-12T19:47:16+00:00",
       "message": null
     },
     "rss_ann": {
       "state": "ok",
-      "last_success": "2026-12-12T19:28:11+00:00",
+      "last_success": "2026-12-12T19:47:16+00:00",
       "message": null
     },
     "rss_animeuk": {
       "state": "ok",
-      "last_success": "2026-12-12T19:28:11+00:00",
+      "last_success": "2026-12-12T19:47:16+00:00",
       "message": null
     },
     "wikipedia": {
       "state": "ok",
-      "last_success": "2026-12-12T19:28:11+00:00",
+      "last_success": "2026-12-12T19:47:16+00:00",
       "message": null
     }
   },
-  "checked_at": "2026-12-12T19:28:11+00:00"
+  "checked_at": "2026-12-12T19:47:16+00:00"
 }
