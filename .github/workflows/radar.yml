@@ -20,10 +20,32 @@ jobs:
       contents: write
       pages: read
     steps:
+      - name: Verificar se o GitHub Pages está habilitado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          if ! gh api "repos/${GITHUB_REPOSITORY}/pages" > /tmp/omegaradar-pages.json; then
+            echo "::error::GitHub Pages ainda não habilitado ou sem acesso. Abra https://github.com/${GITHUB_REPOSITORY}/settings/pages e escolha Source: GitHub Actions. Não é erro do TMDB."
+            exit 1
+          fi
+          if [ "$(jq -r '.build_type // ""' /tmp/omegaradar-pages.json)" != "workflow" ]; then
+            echo "::error::Em Settings > Pages > Build and deployment, selecione GitHub Actions como Source."
+            exit 1
+          fi
+      - uses: actions/configure-pages@v5
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Instalar dependências do coletor
+        run: python -m pip install -r requirements.txt
+      - name: Cache HTTP das fontes
+        uses: actions/cache@v4
+        with:
+          path: .radar-cache
+          key: radar-http-v1-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: radar-http-v1-${{ runner.os }}-
       - name: Testes
         run: |
           python -m unittest discover -s tests -v
@@ -61,7 +83,6 @@ jobs:
             git commit -m "Atualizar radar de lançamentos [skip ci]"
             git push
           fi
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
