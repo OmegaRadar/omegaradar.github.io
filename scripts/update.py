@@ -289,16 +289,45 @@ def tmdb_movie(mid):
             when = date(r.get("release_date"))
             if k and when:
                 (local if reg == "BR" else foreign).append(release(k, when, reg, "TMDB", url))
-    # Em cada modalidade preferir a data BR; manter os primeiros mercados internacionais quando não houver BR.
+    # A descoberta pode devolver um clássico por causa de um relançamento.
+    # Nunca escolher a primeira estreia histórica como se fosse a data atual.
+    tracked = mid in CONFIG_DATA.get("watchlist_movies", [])
+    item["tracked"] = tracked
+    today = TODAY.isoformat()
+    def in_radar(r):
+        return START <= r["date"] and (tracked or r["date"] <= END)
     for k in ("cinema", "digital"):
-        matches = [r for r in local if r["kind"] == k]
-        if matches:
-            item["releases"].append(min(matches, key=lambda r: r["date"]))
-        else:
-            alternatives = sorted([r for r in foreign if r["kind"] == k], key=lambda r: (r["date"], r["region"] != "US"))
+        relevant = [r for r in local + foreign if r["kind"] == k and in_radar(r)]
+        # Manter uma data recente e uma futura por modalidade, preferindo o BR
+        # dentro de cada período. Assim a estreia recente não oculta a próxima.
+        for slot, candidates in (
+            ("recent", [r for r in relevant if r["date"] < today]),
+            ("upcoming", [r for r in relevant if r["date"] >= today]),
+        ):
+            if not candidates:
+                continue
+            candidates = [r for r in candidates if r["region"] == "BR"] or candidates
+            if slot == "recent":
+                selected = max(candidates, key=lambda r: (r["date"], r["region"] == "US"))
+            else:
+                selected = min(candidates, key=lambda r: (r["date"], r["region"] != "US"))
+            selected = {**selected, "release_slot": slot}
+            # Uma data antiga no mesmo país não é a data do novo evento.
+            if k == "cinema" and any(
+                r["kind"] == k and r["region"] == selected["region"]
+                and (dt.date.fromisoformat(selected["date"]) - dt.date.fromisoformat(r["date"])).days >= 365
+                for r in local + foreign
+            ):
+                selected["note"] = "A fonte registra uma exibição anterior nesta região. Esta é a nova data informada (possível relançamento)."
+            item["releases"].append(selected)
+        if not any(r["kind"] == k and r["region"] == "BR" for r in item["releases"]):
             item["releases"].append(release(k, None, "BR", "TMDB", url))
-            if alternatives:
-                item["releases"].append(alternatives[0])
+    primary = date(d.get("release_date"))
+    if primary and START <= primary and (tracked or primary <= END) and not any(
+        r.get("date") for r in item["releases"]
+    ):
+        item["releases"].append(release("release", primary, None, "TMDB", url,
+            note="Data principal da fonte; região e modalidade não identificadas."))
     item["availability"] = providers(d.get("watch/providers", {}))
     # Data digital genérica não é data de estreia de streaming/assinatura.
     item["releases"].append(release("streaming", None, "BR", "TMDB", url))
@@ -342,6 +371,7 @@ def tmdb_series(sid):
 
 def tmdb_collect():
     movie_ids = set(CONFIG_DATA.get("watchlist_movies", []))
+    previously_scheduled = set()
     # Filmes com data regional e filmes internacionais (inclui faltantes no BR).
     for k in ("2|3", "4"):
         movie_ids.update(tmdb_discover("movie", region="BR", with_release_type=k, **{"release_date.gte": START, "release_date.lte": END}))
@@ -353,10 +383,18 @@ def tmdb_collect():
         dates=[e.get("date") for e in old.get("releases",[])]+[e.get("date") for s in old.get("seasons",[]) for e in s.get("episodes",[])]
         if old.get("tmdb_id") and any(d and TODAY.isoformat()<=d<=END for d in dates):
             (movie_ids if old["kind"]=="movie" else series_ids).add(old["tmdb_id"])
+            if old["kind"] == "movie":
+                previously_scheduled.add(old["tmdb_id"])
     jobs = [(tmdb_movie, x) for x in sorted(movie_ids)] + [(tmdb_series, x) for x in sorted(series_ids)]
     # Limite baixo e retry de 429.
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        return list(pool.map(lambda job: job[0](job[1]), jobs))
+        collected = list(pool.map(lambda job: job[0](job[1]), jobs))
+    # Não publicar filmes cuja única data era uma estreia histórica. Títulos
+    # acompanhados ou com data futura anteriormente conhecida podem ficar
+    # "Por definir" se a fonte retirar a data.
+    return [x for x in collected if x["kind"] != "movie" or x.get("tracked")
+            or x.get("tmdb_id") in previously_scheduled
+            or any(r.get("date") for r in x["releases"])]
 
 
 def event_dates(item):
@@ -364,6 +402,7 @@ def event_dates(item):
     for r in item.get("releases", []):
         key=f"{r['kind']}:{r.get('region')}:{r.get('provider')}"
         if r.get("season"):key+=f":T{r['season']}"
+        if r.get("release_slot"):key+=f":{r['release_slot']}"
         if str(item.get("id","")).startswith(("rss_","wikipedia:")):key+=f":{r.get('source')}"
         out[key] = (r.get("date"), r.get("precision"), r.get("status"))
     for s in item.get("seasons", []):

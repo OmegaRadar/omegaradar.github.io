@@ -8,6 +8,15 @@ const dateKey = d => new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paul
 const today = dateKey(new Date());
 const plus = n=>{let d=new Date(today+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const isDate = x=>typeof x==='string' && /^\d{4}-\d{2}-\d{2}$/.test(x);
+const radarStart = plus(-30);
+function eventEnd(e){
+ if(!isDate(e.date))return null;
+ if(e.precision==='year')return e.date.slice(0,4)+'-12-31';
+ if(e.precision==='month'){const [y,m]=e.date.split('-').map(Number);return new Date(Date.UTC(y,m,0)).toISOString().slice(0,10)}
+ return e.date;
+}
+function inRadar(e){const end=eventEnd(e);return !!end&&end>=radarStart}
+
 const dateLabel=(d,p='day')=>{
  if(!d)return 'Por definir';
  if(p==='year')return d.slice(0,4)+' (aprox.)';
@@ -51,6 +60,7 @@ function mergeFeeds(input){
     poster:preferred.poster||p.poster||x.poster, synopsis:preferred.synopsis||p.synopsis||x.synopsis,
     trailer:preferred.trailer||p.trailer||x.trailer, duration:preferred.duration||p.duration||x.duration,
     platform:p.platform||x.platform, platform_region:p.platform_region||x.platform_region,
+    tracked:!!(p.tracked||x.tracked),
     availability:unique([...p.availability,...x.availability],a=>a.name+':'+a.mode)};
   m.releases=unique([...p.releases,...x.releases],e=>[e.kind,e.region,e.provider,e.date,e.season,e.source].join(':'));
   const ss=new Map();
@@ -88,6 +98,13 @@ function allEvents(item){
  if(!events.length)events.push({item,label:'Estreia',date:null,region:'BR',kind:item.kind==='movie'?'cinema':'series',status:'por_definir'});
  return unique(events,e=>[e.label,e.kind,e.region,e.date,e.time_br,e.provider,e.season].join(':'));
 }
+// Dados antigos podem permanecer no cache até a próxima coleta. Não deixar
+// um filme entrar no catálogo por datas históricas ou placeholders artificiais.
+function isRadarItem(item){
+ if(item.kind!=='movie'||item.tracked)return true;
+ const events=allEvents(item), dated=events.filter(e=>isDate(e.date));
+ return !dated.length||dated.some(inRadar)||item.releases.some(r=>!r.date&&r.source&&r.source!=='TMDB'&&r.status==='por_definir');
+}
 function eventMatches(e,item){
  const region=$('region').value,certainty=$('certainty').value,platform=$('platform').value,period=$('period').value;
  if(tab==='movie'&&item.kind!=='movie'||tab==='series'&&item.kind!=='series'||tab==='favorites'&&!isFav(item))return false;
@@ -98,21 +115,22 @@ function eventMatches(e,item){
  if(certainty!=='all'&&(e.status||'por_definir')!==certainty)return false;
  if(platform!=='all'&&norm(e.provider)!==platform&&!item.availability.some(a=>norm(a.name)===platform))return false;
  if(period==='unknown')return !e.date;
+ if(!e.date)return period==='all';
+ if(!inRadar(e))return false;
+ const end=eventEnd(e);
  if(period==='all')return true;
- if(!e.date||!isDate(e.date))return false;
- let end=e.date;
- if(e.precision==='year')end=e.date.slice(0,4)+'-12-31';
- if(e.precision==='month'){const [y,m]=e.date.split('-').map(Number);end=new Date(Date.UTC(y,m,0)).toISOString().slice(0,10)}
  if(period==='upcoming')return end>=today;
  if(period==='week')return end>=today&&e.date<=plus(7);
- if(period==='recent')return end>=plus(-30)&&e.date<today;
+ if(period==='recent')return end>=radarStart&&e.date<today;
  return true;
 }
-const orderEvent=(a,b)=> (a.region==='BR'?0:1)-(b.region==='BR'?0:1)||(a.date||'9999').localeCompare(b.date||'9999')||(a.time_br||'99:99').localeCompare(b.time_br||'99:99');
+// Em "Todas as datas", destacar a próxima data, depois as recentes e as indefinidas.
+const eventRank=e=>!e.date?2:eventEnd(e)>=today?0:1;
+const orderEvent=(a,b)=> ($('period').value==='all'?eventRank(a)-eventRank(b):0)||(a.region==='BR'?0:1)-(b.region==='BR'?0:1)||(a.date||'9999').localeCompare(b.date||'9999')||(a.time_br||'99:99').localeCompare(b.time_br||'99:99');
 function isFav(x){return favorites.has(x.id)||x.linked.some(id=>favorites.has(id))}
 function toggleFav(x){if(isFav(x)){for(const id of x.linked)favorites.delete(id);favorites.delete(x.id)}else favorites.add(x.id);try{localStorage.setItem('omegaradar-favorites',JSON.stringify([...favorites]))}catch{}}
 function filtered(){
- return items.filter(x=>searchMatch(x,$('search').value)).map(x=>({item:x,events:allEvents(x).filter(e=>eventMatches(e,x)).sort(orderEvent)})).filter(x=>x.events.length).sort((a,b)=>orderEvent(a.events[0],b.events[0])||a.item.title.localeCompare(b.item.title,'pt-BR'));
+ return items.filter(x=>isRadarItem(x)&&searchMatch(x,$('search').value)).map(x=>({item:x,events:allEvents(x).filter(e=>eventMatches(e,x)).sort(orderEvent)})).filter(x=>x.events.length).sort((a,b)=>orderEvent(a.events[0],b.events[0])||a.item.title.localeCompare(b.item.title,'pt-BR'));
 }
 function sourceLink(e){return safe(e.url)?'<a class="source-link" href="'+safe(e.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.source||'Fonte')+' ↗</a>':esc(e.source||'Por definir')}
 function posterHtml(x,cls=''){return safe(x.poster)?'<img '+(cls?'class="'+cls+'" ':'')+'src="'+safe(x.poster)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':''}
@@ -145,7 +163,7 @@ function render(){
 function relRow(e){return '<tr><td>'+esc(e.label||kinds[e.kind]||'Estreia')+'</td><td>'+esc(dateLabel(e.date,e.precision))+(e.note?'<div class="meta">'+esc(e.note)+'</div>':'')+'</td><td>'+esc(e.provider||'Por definir')+'</td><td><div class="badges">'+badges(e)+'</div></td><td>'+sourceLink(e)+'</td></tr>'}
 function epRow(e){return '<tr><td>'+esc(e.number)+'</td><td>'+esc(e.title||'Por definir')+(e.title_language==='automatic'?' <span class="badge">Tradução automática</span>':e.title_language==='original'&&e.title?'<div class="meta">Título na fonte</div>':'')+(e.title_original?'<div class="meta">'+esc(e.title_original)+'</div>':'')+'</td><td>'+esc(dateLabel(e.date))+'<div class="meta">'+esc(regionText(e.region))+'</div></td><td>'+esc(timeLabel(e.time_br))+'</td><td>'+esc(e.duration?e.duration+' min':'Por definir')+'</td><td>'+esc(e.provider||'Por definir')+'<div class="badges">'+badges(e)+'</div>'+sourceLink(e)+(e.alternatives||[]).map(a=>'<div class="meta">Outra fonte: '+esc(dateLabel(a.date))+' · '+esc(regionText(a.region))+' '+sourceLink(a)+'</div>').join('')+'</td></tr>'}
 function openDetail(x){
- const releases=allEvents(x).filter(e=>e.episode===undefined);
+ const releases=allEvents(x).filter(e=>e.episode===undefined&&(x.kind!=='movie'||!e.date||inRadar(e)));
  const sources=x.sources.map(s=>safe(s.url)?'<a href="'+safe(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+' ↗</a>':'').join('');
  const trailer=safe(x.trailer)?'<a href="'+safe(x.trailer)+'" target="_blank" rel="noopener noreferrer">▶ Trailer ↗</a>':'<span class="badge">Trailer: por definir</span>';
  $('detail-content').innerHTML='<div class="detail-lead">'+posterHtml(x,'detail-poster')+'<div><div class="badges"><span class="badge kind">'+(x.kind==='movie'?'Filme':'Série')+'</span>'+(x.year?'<span class="badge">'+esc(x.year)+'</span>':'')+'</div><h2>'+esc(x.title)+'</h2>'+(x.original_title!==x.title?'<div class="meta">'+esc(x.original_title)+'</div>':'')+'<p>'+esc(x.synopsis||'Sinopse em português: por definir.')+'</p>'+(x.synopsis&&x.summary_language==='automatic'?'<div class="meta">Sinopse traduzida automaticamente</div>':'')+'<p>Duração'+(x.kind==='series'?' média':'')+': '+esc(x.duration?x.duration+' min':'Por definir')+'</p><div class="detail-links">'+trailer+sources+'</div></div></div>'+
@@ -177,7 +195,7 @@ async function start(){
  feeds=fetched.slice(0,names.length).filter(x=>x.status==='fulfilled').map(x=>x.value);
  sourceState=fetched[names.length].status==='fulfilled'?fetched[names.length].value:{};
  const tmdbActive=feeds.some(f=>f.source==='tmdb'&&f.updated_at);
- items=mergeFeeds(feeds.map(f=>({...f,items:(f.items||[]).filter(x=>(!x.expires_at||x.expires_at>=today)&&(!x.bootstrap||!tmdbActive))})));changes=feeds.flatMap(f=>f.changes||[]);
+ items=mergeFeeds(feeds.map(f=>({...f,items:(f.items||[]).filter(x=>(!x.expires_at||x.expires_at>=today)&&(!x.bootstrap||!tmdbActive))}))).filter(isRadarItem);changes=feeds.flatMap(f=>f.changes||[]);
  $('count-movies').textContent=items.filter(x=>x.kind==='movie').length;
  $('count-series').textContent=items.filter(x=>x.kind==='series').length;
  $('count-week').textContent=items.flatMap(allEvents).filter(e=>e.date>=today&&e.date<=plus(7)).length;
