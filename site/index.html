@@ -12,10 +12,19 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="header">
+  <header id="inicio" class="header">
     <div class="shell header-inner">
       <a class="brand" href="./" aria-label="OmegaRadar — início"><img src="icon.svg" alt="" width="46" height="46"><span>Omega<span class="accent">Radar</span><small>ESTREIAS E LANÇAMENTOS</small></span></a>
-      <nav class="header-links" aria-label="Links externos"><a href="https://omegasoftwarebr.github.io/" target="_blank" rel="noopener noreferrer">Omega<span class="accent">SoftwareBr</span></a><a href="#sobre">Sobre</a></nav>
+      <nav class="header-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="https://omegasoftwarebr.github.io/" target="_blank" rel="noopener noreferrer">Omega<span class="accent">SoftwareBr</span></a>
+        <div aria-label="Redes sociais" class="social-links">
+          <a aria-label="Abrir Instagram em nova aba" href="https://www.instagram.com/julianohenich/" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+          <a aria-label="Abrir Facebook em nova aba" href="https://www.facebook.com/juliano.henich" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M15 21v-8h3l.5-4H15V7c0-1.1.4-2 2-2h2V1.4A24 24 0 0 0 16 1c-3.2 0-5 2-5 5v3H8v4h3v8z" fill="currentColor" stroke="none"></path></svg></a>
+          <a aria-label="Abrir YouTube em nova aba" href="https://www.youtube.com/@JulianoHOmega" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><rect height="14" rx="4" width="20" x="2" y="5"></rect><path d="m10 9 6 3-6 3z" fill="currentColor" stroke="none"></path></svg></a>
+        </div>
+      </nav>
     </div>
   </header>
   <main class="shell">
@@ -53,6 +62,44 @@
       <div id="results" class="cards" aria-live="polite"></div>
       <button id="more" class="more" hidden>Carregar mais</button>
     </section>
+    <section class="projects-section" id="projetos" aria-labelledby="projects-title">
+      <div class="projects-heading">
+        <span class="kicker">OUTROS PROJETOS</span>
+        <h2 id="projects-title">Conheça também.</h2>
+      </div>
+      <article class="project-card">
+          <span class="omega project-icon" aria-hidden="true">Ω</span>
+          <div class="project-copy">
+              <h3>OmegaSub</h3>
+              <p>Encontre e baixe legendas em português brasileiro para filmes e séries.</p>
+          </div>
+          <a class="button secondary" href="https://omegasub.github.io/" target="_blank" rel="noopener noreferrer">Visitar OmegaSub ↗</a>
+      </article>
+      <article class="project-card">
+          <span class="omega project-icon" aria-hidden="true">Ω</span>
+          <div class="project-copy">
+              <h3>OmegaCollection</h3>
+              <p>Crie e organize bancos de dados pessoais, coleções, inventários e registros em um aplicativo offline e personalizável.</p>
+          </div>
+          <a class="button secondary" href="https://omegacollection.github.io/" target="_blank" rel="noopener noreferrer">Visitar OmegaCollection ↗</a>
+      </article>
+      <article class="project-card">
+          <span class="omega project-icon" aria-hidden="true">Ω</span>
+          <div class="project-copy">
+              <h3>OmegaPs2Store</h3>
+              <p>Pesquise e baixe jogos e arquivos de PlayStation 2.</p>
+          </div>
+          <a class="button secondary" href="https://omegaps2store.github.io/" target="_blank" rel="noopener noreferrer">Visitar OmegaPs2Store ↗</a>
+      </article>
+      <article class="project-card">
+          <span class="omega project-icon" aria-hidden="true">Ω</span>
+          <div class="project-copy">
+              <h3>OmegaPassword</h3>
+              <p>Organize suas senhas em um cofre criptografado, protegido por senha mestra, e offline.</p>
+          </div>
+          <a class="button secondary" href="https://omegapassword.github.io/" target="_blank" rel="noopener noreferrer">Visitar OmegaPassword ↗</a>
+      </article>
+    </section>
     <section id="sobre" class="about">
       <div><span class="eyebrow">TRANSPARÊNCIA</span><h2>Informações de lançamento</h2><p>Datas previstas podem mudar. A ausência de um dado não significa cancelamento: mostramos “Por definir” até receber informações. Horários conhecidos são convertidos para Brasília e não garantem disponibilização no Brasil se a fonte for estrangeira.</p>
       <div class="legend"><span class="badge confirmed">Confirmada</span><span class="badge predicted">Prevista</span><span class="badge unknown">Por definir</span><span class="badge intl">Internacional / global</span></div></div>
@@ -76,10 +123,17 @@
     </section>
   </main>
   <footer>
-    <div class="shell footer-inner"><b>Omega<span class="accent">Radar</span></b></div>
+    <div class="shell footer-inner">
+      <div>
+        <a class="brand" href="#inicio" aria-label="OmegaRadar — início"><span class="omega" aria-hidden="true">Ω</span><span>Omega<span class="accent">Radar</span></span></a>
+        <p>Estreias de filmes e séries.</p>
+      </div>
+    </div>
+    <div class="shell legal">© <span id="year">2026</span> OmegaRadar.</div>
   </footer>
   <dialog id="detail"><div class="dialog-top"><span class="eyebrow">FICHA DO RADAR</span><button id="close-detail" class="close" aria-label="Fechar">×</button></div><div id="detail-content"></div></dialog>
   <noscript><div class="shell notice">Ative JavaScript para consultar os dados do OmegaRadar.</div></noscript>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
   <!-- Cloudflare Web Analytics -->
   <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fd048895bf2042ec81e50cc2ffda5805"}'></script>
   <!-- End Cloudflare Web Analytics -->
