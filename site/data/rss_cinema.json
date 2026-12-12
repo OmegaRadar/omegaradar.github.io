@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-12T20:37:18+00:00",
+  "updated_at": "2026-12-12T20:45:45+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -31,7 +31,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -71,7 +71,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -104,7 +104,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -137,7 +137,7 @@
       "source": "Cinema e Afins",
       "duration": 115,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -170,7 +170,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -210,7 +210,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true
     },
@@ -387,7 +387,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true
     },
@@ -420,7 +420,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true
     },
@@ -453,7 +453,7 @@
       "source": "Cinema e Afins",
       "duration": 113,
       "trailer": null,
-      "checked_at": "2026-12-12T20:37:18+00:00",
+      "checked_at": "2026-12-12T20:45:45+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true
     }
