@@ -1,6 +1,6 @@
 {
   "source": "rss_jbox",
-  "updated_at": "2026-12-12T19:21:34+00:00",
+  "updated_at": "2026-12-12T19:28:11+00:00",
   "items": [
     {
       "id": "rss_jbox:48026cd7403a1a2eef",
@@ -31,7 +31,7 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T19:21:34+00:00",
+      "checked_at": "2026-12-12T19:28:11+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -64,7 +64,7 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T19:21:34+00:00",
+      "checked_at": "2026-12-12T19:28:11+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true
     },
@@ -97,7 +97,7 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T19:21:34+00:00",
+      "checked_at": "2026-12-12T19:28:11+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true
     },
@@ -294,7 +294,7 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T19:21:34+00:00",
+      "checked_at": "2026-12-12T19:28:11+00:00",
       "announced_at": "2026-12-09",
       "title_localized": true
     }
