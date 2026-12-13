@@ -30,7 +30,7 @@ TVMAZE = "https://api.tvmaze.com"
 TOKEN = os.getenv("TMDB_READ_TOKEN", "").strip()
 CONFIG_DATA = json.loads(CONFIG.read_text()) if CONFIG.exists() else {}
 PAST = int(CONFIG_DATA.get("past_days", 30))
-FUTURE = int(CONFIG_DATA.get("future_days", 180))
+FUTURE = int(CONFIG_DATA.get("future_days", 730))
 START, END = (TODAY - dt.timedelta(days=PAST)).isoformat(), (TODAY + dt.timedelta(days=FUTURE)).isoformat()
 
 
@@ -125,6 +125,53 @@ def tv_episode(ep, region, channel, kind):
             "status": "prevista" if when else "por_definir", "source": "TVmaze", "url": ep.get("url")}
 
 
+def discovery_windows():
+    """Non-overlapping near, medium and distant windows through the configured horizon."""
+    today = TODAY.isoformat()
+    near_end = min(END, (TODAY + dt.timedelta(days=180)).isoformat())
+    windows = [(START, near_end, int(CONFIG_DATA.get("tmdb_pages_per_query", 5)))]
+    # Far releases have their own pages instead of competing with near releases.
+    far_pages = int(CONFIG_DATA.get("tmdb_far_pages_per_query", 2))
+    start = dt.date.fromisoformat(near_end) + dt.timedelta(days=1)
+    while start.isoformat() <= END:
+        if start <= TODAY + dt.timedelta(days=365):
+            end = min(dt.date.fromisoformat(END), TODAY + dt.timedelta(days=365))
+        else:
+            end = min(dt.date.fromisoformat(END), start + dt.timedelta(days=364))
+        windows.append((start.isoformat(), end.isoformat(), far_pages))
+        start = end + dt.timedelta(days=1)
+    return windows
+
+
+def tvmaze_ranked(groups, shows):
+    def rank(sid):
+        show = shows[sid]
+        return (0 if ((show.get("webChannel") or show.get("network") or {}).get("country") or {}).get("code") == "BR" else
+                1 if show.get("webChannel") and not show["webChannel"].get("country") else 2,
+                -(show.get("weight") or 0), sid)
+    near_end = min(END, (TODAY + dt.timedelta(days=180)).isoformat())
+    near, far = [], []
+    for sid in sorted(groups, key=rank):
+        dates = [d for ep in groups[sid] if (d := date(ep.get("airdate")))]
+        (near if any(d <= near_end for d in dates) else far).append(sid)
+    total = max(0, int(CONFIG_DATA.get("tvmaze_max_shows", 220)))
+    near_quota = min(total, max(0, int(CONFIG_DATA.get("tvmaze_near_min_shows", 140))))
+    # Reserve the previous near-term capacity, then spend remaining slots on
+    # distant schedules. If there are few distant shows, fill with near shows.
+    selected = near[:near_quota]
+    selected.extend(far[:total-len(selected)])
+    selected.extend(near[near_quota:near_quota+total-len(selected)])
+    return selected
+
+
+def upcoming_dates(item):
+    today = TODAY.isoformat()
+    dates = [e.get("date") for e in item.get("releases", [])]
+    dates += [s.get("premiere") for s in item.get("seasons", [])]
+    dates += [e.get("date") for s in item.get("seasons", []) for e in s.get("episodes", [])]
+    return sorted(d for d in dates if d and today <= d <= END)
+
+
 def tvmaze_collect(raw=None, enrich=True):
     events = raw if raw is not None else get_json(TVMAZE + "/schedule/full")
     if not isinstance(events, list) or not events:
@@ -160,22 +207,17 @@ def tvmaze_collect(raw=None, enrich=True):
             continue
         groups[show["id"]].append(ep)
         shows[show["id"]] = show
-    ranked = sorted(groups, key=lambda k: (
-        0 if ((shows[k].get("webChannel") or shows[k].get("network") or {}).get("country") or {}).get("code") == "BR" else
-        1 if shows[k].get("webChannel") and not (shows[k]["webChannel"].get("country")) else 2,
-        -(shows[k].get("weight") or 0), k))
-    # Cap configurável, para respeitar tempo de coleta e tamanho do site.
-    ranked = ranked[:int(CONFIG_DATA.get("tvmaze_max_shows", 140))]
+    ranked = tvmaze_ranked(groups, shows)
     old_items=read(DATA/"tvmaze.json",{}).get("items",[])
     old_by_id={int(x["id"].split(":")[1]):x for x in old_items}
     tracked=set(CONFIG_DATA.get("watchlist_tvmaze",[]))
     if enrich:
         # Se uma série some da agenda após ter datas futuras, consultar diretamente
         # por um ciclo limitado, para detectar adiamentos sem data.
-        missing=[sid for sid,x in old_by_id.items() if sid not in ranked and any(
-            e.get("date") and e["date"]>=TODAY.isoformat()
-            for season in x.get("seasons",[]) for e in season.get("episodes",[]))]
-        tracked.update(missing[:25])
+        missing = [(dates[0], sid) for sid, x in old_by_id.items()
+                   if sid not in groups and (dates := upcoming_dates(x))]
+        limit = max(0, int(CONFIG_DATA.get("tvmaze_recheck_max_shows", 35)))
+        tracked.update(sid for _, sid in sorted(missing)[:limit])
         for sid in sorted(tracked):
             if sid not in ranked:
                 try:
@@ -254,9 +296,9 @@ def providers(data):
             for k, label in labels.items() for p in br.get(k, []) if p.get("provider_name")]
 
 
-def tmdb_discover(kind, **params):
+def tmdb_discover(kind, *, max_pages=None, **params):
     ids = []
-    max_pages = int(CONFIG_DATA.get("tmdb_pages_per_query", 4))
+    max_pages = max(0, int(max_pages if max_pages is not None else CONFIG_DATA.get("tmdb_pages_per_query", 5)))
     for page in range(1, max_pages + 1):
         d = tmdb(f"/discover/{kind}", page=page, sort_by="popularity.desc", include_adult="false", **params)
         ids.extend(x["id"] for x in d.get("results", []) if x.get("id"))
@@ -356,9 +398,26 @@ def tmdb_series(sid):
         numbers = [x["season_number"] for x in d.get("seasons", []) if x.get("season_number", 0) > 0]
         if numbers:
             interesting.add(max(numbers))
-    for n in sorted(interesting)[-3:]:
+    metas = {x.get("season_number"): x for x in d.get("seasons", [])}
+    next_season = (d.get("next_episode_to_air") or {}).get("season_number")
+    last_season = (d.get("last_episode_to_air") or {}).get("season_number")
+    # Do not let seasons announced far ahead crowd out the current/next season.
+    def season_rank(n):
+        when = date(metas.get(n, {}).get("air_date"))
+        return (0 if n == next_season else 1 if n == last_season else 2,
+                abs((dt.date.fromisoformat(when) - TODAY).days) if when else 99999, n)
+    detail_limit = max(0, int(CONFIG_DATA.get("tmdb_max_season_details", 4)))
+    details = set(sorted(interesting, key=season_rank)[:detail_limit])
+    for n in sorted(interesting):
+        meta = metas.get(n, {})
+        if n not in details:
+            premiere = date(meta.get("air_date"))
+            item["seasons"].append({"number": n, "total": meta.get("episode_count") or None,
+                                    "schedule_complete": False, "episodes": [], "premiere": premiere})
+            if premiere:
+                item["releases"].append(release("series", premiere, None, "TMDB", f"{url}/season/{n}", season=n))
+            continue
         sd = tmdb(f"/tv/{sid}/season/{n}")
-        meta = next((x for x in d.get("seasons", []) if x.get("season_number") == n), {})
         episodes = [{"number": e.get("episode_number"), "title": episode_title(e.get("name"), e.get("episode_number")),
                      "title_language": "pt-BR/fornecido", "date": date(e.get("air_date")), "time_br": None,
                      "duration": e.get("runtime") or None, "region": None, "provider": None, "kind": "series",
@@ -375,20 +434,36 @@ def tmdb_series(sid):
 
 def tmdb_collect():
     movie_ids = set(CONFIG_DATA.get("watchlist_movies", []))
-    previously_scheduled = set()
-    # Filmes com data regional e filmes internacionais (inclui faltantes no BR).
-    for k in ("2|3", "4"):
-        movie_ids.update(tmdb_discover("movie", region="BR", with_release_type=k, **{"release_date.gte": START, "release_date.lte": END}))
-    movie_ids.update(tmdb_discover("movie", **{"primary_release_date.gte": TODAY.isoformat(), "primary_release_date.lte": END}))
     series_ids = set(CONFIG_DATA.get("watchlist_series", []))
-    series_ids.update(tmdb_discover("tv", **{"air_date.gte": START, "air_date.lte": END}))
-    series_ids.update(tmdb_discover("tv", **{"first_air_date.gte": TODAY.isoformat(), "first_air_date.lte": END}))
-    for old in read(DATA/"tmdb.json",{}).get("items",[])[:160]:
-        dates=[e.get("date") for e in old.get("releases",[])]+[e.get("date") for s in old.get("seasons",[]) for e in s.get("episodes",[])]
-        if old.get("tmdb_id") and any(d and TODAY.isoformat()<=d<=END for d in dates):
-            (movie_ids if old["kind"]=="movie" else series_ids).add(old["tmdb_id"])
-            if old["kind"] == "movie":
-                previously_scheduled.add(old["tmdb_id"])
+    previously_scheduled = set()
+    for start, end, pages in discovery_windows():
+        future_start = max(start, TODAY.isoformat())
+        # The same five discovery types as before, with independent budgets
+        # for 0–180 days, 181–365 days and the second year.
+        for k in ("2|3", "4"):
+            movie_ids.update(tmdb_discover("movie", max_pages=pages, region="BR", with_release_type=k,
+                                           **{"release_date.gte": start, "release_date.lte": end}))
+        if future_start <= end:
+            movie_ids.update(tmdb_discover("movie", max_pages=pages, **{"primary_release_date.gte": future_start, "primary_release_date.lte": end}))
+        series_ids.update(tmdb_discover("tv", max_pages=pages, **{"air_date.gte": start, "air_date.lte": end}))
+        if future_start <= end:
+            series_ids.update(tmdb_discover("tv", max_pages=pages, **{"first_air_date.gte": future_start, "first_air_date.lte": end}))
+    # Only additional rechecks consume this budget. Prefer the nearest dates
+    # regardless of the source feed's numeric ID order.
+    missing = []
+    for old in read(DATA/"tmdb.json", {}).get("items", []):
+        tid = old.get("tmdb_id")
+        dates = upcoming_dates(old)
+        if not tid or not dates:
+            continue
+        ids = movie_ids if old["kind"] == "movie" else series_ids
+        if old["kind"] == "movie":
+            previously_scheduled.add(tid)
+        if tid not in ids:
+            missing.append((dates[0], old["kind"], tid))
+    limit = max(0, int(CONFIG_DATA.get("tmdb_recheck_max_titles", 180)))
+    for _, kind, tid in sorted(missing)[:limit]:
+        (movie_ids if kind == "movie" else series_ids).add(tid)
     jobs = [(tmdb_movie, x) for x in sorted(movie_ids)] + [(tmdb_series, x) for x in sorted(series_ids)]
     # Limite baixo e retry de 429.
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:

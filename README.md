@@ -57,7 +57,7 @@ Uma data prevista pode mudar. O dia de lançamento não será apresentado como e
 
 A coleta combina APIs públicas, feeds RSS e extração de tabelas de páginas permitidas. O uso de cada fonte respeita suas condições, limites e atribuições. O coletor evita reproduzir matérias jornalísticas e utiliza apenas dados factuais de lançamento identificáveis.
 
-O catálogo não é uma busca indiscriminada em toda a internet: os resultados dependem das fontes integradas, do período configurado e da disponibilidade das informações.
+O catálogo não é uma busca indiscriminada em toda a internet: os resultados dependem das fontes integradas, do período configurado e da disponibilidade das informações. A janela de pesquisa padrão abrange os últimos 30 dias e os próximos 730 dias (aproximadamente dois anos), com prioridade de coleta para os lançamentos próximos.
 
 ### Atualizações automáticas
 
@@ -149,9 +149,14 @@ O arquivo `config.json` permite ajustar a cobertura:
 | Parâmetro | Finalidade |
 | --- | --- |
 | `past_days` | Janela anterior de lançamentos (padrão: 30 dias). |
-| `future_days` | Janela futura (padrão: 180 dias). |
-| `tvmaze_max_shows` | Limite de séries da descoberta TVmaze. |
-| `tmdb_pages_per_query` | Limite de páginas por consulta de descoberta no TMDB. |
+| `future_days` | Janela futura (padrão: 730 dias, aproximadamente dois anos). |
+| `tvmaze_max_shows` | Limite de séries descobertas no TVmaze (220). |
+| `tvmaze_near_min_shows` | Reserva de até 140 séries com datas nos próximos 180 dias ou período recente; vagas restantes cobrem datas mais distantes. |
+| `tvmaze_recheck_max_shows` | Até 35 séries adicionais a reconsultar quando saírem da agenda. |
+| `tmdb_pages_per_query` | Até 5 páginas por consulta de descoberta para lançamentos recentes e dos próximos 180 dias. |
+| `tmdb_far_pages_per_query` | Até 2 páginas por consulta em cada faixa distante (181–365 dias e 366–730 dias). |
+| `tmdb_recheck_max_titles` | Até 180 títulos anteriormente programados a reconsultar, priorizando as datas mais próximas. |
+| `tmdb_max_season_details` | Até 4 temporadas por série com detalhes completos consultados, priorizando a temporada atual/próxima; outras temporadas anunciadas mantêm suas informações básicas. |
 | `watchlist_movies`, `watchlist_series`, `watchlist_tvmaze` | IDs de obras específicas a acompanhar nas respectivas fontes. |
 | `wikidata_enrichment` | Ativa ou desativa o enriquecimento usando Wikidata. |
 

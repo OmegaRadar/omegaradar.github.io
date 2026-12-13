@@ -1,10 +1,15 @@
 {
   "past_days": 30,
-  "future_days": 180,
-  "tvmaze_max_shows": 140,
-  "tmdb_pages_per_query": 4,
+  "future_days": 730,
+  "tvmaze_max_shows": 220,
+  "tmdb_pages_per_query": 5,
   "watchlist_movies": [],
   "watchlist_series": [],
   "watchlist_tvmaze": [],
-  "wikidata_enrichment": true
+  "wikidata_enrichment": true,
+  "tvmaze_near_min_shows": 140,
+  "tvmaze_recheck_max_shows": 35,
+  "tmdb_far_pages_per_query": 2,
+  "tmdb_recheck_max_titles": 180,
+  "tmdb_max_season_details": 4
 }
