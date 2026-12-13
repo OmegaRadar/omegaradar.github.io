@@ -1,6 +1,6 @@
 {
   "source": "tvmaze",
-  "updated_at": "2026-12-13T18:22:45+00:00",
+  "updated_at": "2026-12-13T18:40:40+00:00",
   "items": [
     {
       "id": "tvmaze:92051",
@@ -15983,9 +15983,9 @@
       "original_language": null,
       "title_aliases": [
         "Uma Noite em Idaho",
-        "Uma Noite em Idaho: Os Assassinatos na Faculdade",
         "One Night in Idaho",
-        "One Night in Idaho: The College Murders"
+        "One Night in Idaho: The College Murders",
+        "Uma Noite em Idaho: Os Assassinatos na Faculdade"
       ],
       "original_title_verified": true,
       "title_priority": 100,
@@ -35607,8 +35607,8 @@
             },
             {
               "number": 3,
-              "title": "#753 - JIM BREUER - SAM TALLENT",
-              "title_language": "original",
+              "title": "#753 - Jim BREUER - SAM Tallent",
+              "title_language": "automatic",
               "date": "2026-01-26",
               "original_date": "2026-01-26",
               "time_br": null,
@@ -35620,7 +35620,8 @@
               "kind": "streaming",
               "status": "prevista",
               "source": "TVmaze",
-              "url": "https://www.tvmaze.com/episodes/3545876/kill-tony-2026-01-26-753-jim-breuer-sam-tallent"
+              "url": "https://www.tvmaze.com/episodes/3545876/kill-tony-2026-01-26-753-jim-breuer-sam-tallent",
+              "title_original": "#753 - JIM BREUER - SAM TALLENT"
             },
             {
               "number": 4,
@@ -35832,8 +35833,8 @@
             },
             {
               "number": 16,
-              "title": "#766 - SAM TALLENT",
-              "title_language": "original",
+              "title": "#766 - Sam Tallent",
+              "title_language": "automatic",
               "date": "2026-05-04",
               "original_date": "2026-05-04",
               "time_br": null,
@@ -35845,7 +35846,8 @@
               "kind": "streaming",
               "status": "prevista",
               "source": "TVmaze",
-              "url": "https://www.tvmaze.com/episodes/3610242/kill-tony-2026-05-04-766-sam-tallent"
+              "url": "https://www.tvmaze.com/episodes/3610242/kill-tony-2026-05-04-766-sam-tallent",
+              "title_original": "#766 - SAM TALLENT"
             },
             {
               "number": 17,
@@ -36264,8 +36266,8 @@
             },
             {
               "number": 41,
-              "title": "#791 - JIM NORTON + ANTHONY CUMIA",
-              "title_language": "original",
+              "title": "#791 - Jim NORTON + ANTHONY CUMIA",
+              "title_language": "automatic",
               "date": "2026-10-26",
               "original_date": "2026-10-26",
               "time_br": null,
@@ -36277,7 +36279,8 @@
               "kind": "streaming",
               "status": "prevista",
               "source": "TVmaze",
-              "url": "https://www.tvmaze.com/episodes/3825062/kill-tony-2026-10-26-791-jim-norton-anthony-cumia"
+              "url": "https://www.tvmaze.com/episodes/3825062/kill-tony-2026-10-26-791-jim-norton-anthony-cumia",
+              "title_original": "#791 - JIM NORTON + ANTHONY CUMIA"
             },
             {
               "number": 42,
@@ -40920,8 +40923,8 @@
             },
             {
               "number": 38,
-              "title": "LETARTÓZTATTÁK a HÍRES youtubert!!!",
-              "title_language": "original",
+              "title": "LETARTÓZTATTÁK a HÍRES youtubert!!!!",
+              "title_language": "automatic",
               "date": "2026-10-26",
               "original_date": "2026-10-26",
               "time_br": null,
@@ -40933,7 +40936,8 @@
               "kind": "streaming",
               "status": "prevista",
               "source": "TVmaze",
-              "url": "https://www.tvmaze.com/episodes/3783330/jolvanezigy-5x38-letartoztattak-a-hires-youtubert"
+              "url": "https://www.tvmaze.com/episodes/3783330/jolvanezigy-5x38-letartoztattak-a-hires-youtubert",
+              "title_original": "LETARTÓZTATTÁK a HÍRES youtubert!!!"
             },
             {
               "number": 39,

@@ -114,7 +114,16 @@
         }
       ],
       "seasons": [],
-      "availability": []
+      "availability": [],
+      "title_aliases": [
+        "Malu Tatu"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1817963",
+      "tmdb_id": 1817963
     },
     {
       "id": "bootstrap:intervencao",
@@ -172,7 +181,7 @@
       "title": "Victor, como Hugo",
       "original_title": "Victor comme tout le monde",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt39149806",
       "poster": null,
       "synopsis": null,
       "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m",
@@ -214,7 +223,18 @@
         }
       ],
       "seasons": [],
-      "availability": []
+      "availability": [],
+      "title_aliases": [
+        "Victor, como Hugo",
+        "Victor comme tout le monde",
+        "Hugo"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1454680",
+      "tmdb_id": 1454680
     }
   ],
   "changes": []
