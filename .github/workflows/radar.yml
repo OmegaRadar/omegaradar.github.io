@@ -54,6 +54,12 @@ jobs:
         env:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
         run: python scripts/update.py
+      - name: Identificar nomes oficiais em português brasileiro
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+        run: python scripts/localize_titles.py
       - name: Cache do tradutor local
         if: vars.RADAR_TRANSLATE != 'false'
         uses: actions/cache@v4
