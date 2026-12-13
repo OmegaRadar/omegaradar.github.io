@@ -17,6 +17,7 @@ from collections import defaultdict
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from http_client import fetch, HTTPFailure
+from localize_titles import tmdb_title_profile, apply_profile, item_profile
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "site" / "data"
@@ -194,7 +195,8 @@ def tvmaze_collect(raw=None, enrich=True):
                       (s.get("externals") or {}).get("imdb"), (s.get("image") or {}).get("medium"),
                       None, s["url"], source="TVmaze", summary_original=synopsis(s.get("summary")),
                       summary_language="original", trailer=None, duration=s.get("averageRuntime") or s.get("runtime"),
-                      official_site=s.get("officialSite"), platform=name, platform_region=region)
+                      official_site=s.get("officialSite"), platform=name, platform_region=region,
+                      original_language="pt" if s.get("language")=="Portuguese" else None)
         grouped = defaultdict(list)
         for ep in groups[sid]:
             grouped[ep["season"]].append(ep)
@@ -273,13 +275,14 @@ def tmdb_summary(d):
     return synopsis(pt) or None
 
 def tmdb_movie(mid):
-    d = tmdb(f"/movie/{mid}", append_to_response="release_dates,watch/providers,videos,external_ids,translations")
+    d = tmdb(f"/movie/{mid}", append_to_response="release_dates,watch/providers,videos,external_ids,translations,alternative_titles")
     url = f"https://www.themoviedb.org/movie/{mid}"
     original = d.get("original_title")
     item = record(f"tmdb:movie:{mid}", "movie", d.get("title") or original, original, year_from(d.get("release_date")),
                   d.get("imdb_id") or d.get("external_ids", {}).get("imdb_id"), poster(d.get("poster_path")),
                   tmdb_summary(d), url, source="TMDB", summary_original=synopsis(d.get("overview")) or None, duration=d.get("runtime") or None,
                   trailer=trailer(d.get("videos", {})), tmdb_id=mid)
+    apply_profile(item, tmdb_title_profile(d, "movie"))
     local = []
     foreign = []
     for country in d.get("release_dates", {}).get("results", []):
@@ -335,12 +338,13 @@ def tmdb_movie(mid):
 
 
 def tmdb_series(sid):
-    d = tmdb(f"/tv/{sid}", append_to_response="watch/providers,videos,external_ids,translations")
+    d = tmdb(f"/tv/{sid}", append_to_response="watch/providers,videos,external_ids,translations,alternative_titles")
     url = f"https://www.themoviedb.org/tv/{sid}"
     item = record(f"tmdb:tv:{sid}", "series", d.get("name") or d.get("original_name"), d.get("original_name"),
                   year_from(d.get("first_air_date")), d.get("external_ids", {}).get("imdb_id"), poster(d.get("poster_path")),
                   tmdb_summary(d), url, source="TMDB", summary_original=synopsis(d.get("overview")) or None, duration=(d.get("episode_run_time") or [None])[0],
                   trailer=trailer(d.get("videos", {})), tmdb_id=sid)
+    apply_profile(item, tmdb_title_profile(d, "series"))
     item["availability"] = providers(d.get("watch/providers", {}))
     # A data de exibição TMDB não prova a data ou o horário de estreia no Brasil.
     interesting = {x.get("season_number") for x in d.get("seasons", []) if x.get("season_number",0) > 0
@@ -417,7 +421,12 @@ def save_feed(name, items):
     prev = {x["id"]: x for x in old.get("items", [])}
     changes = []
     for item in items:
-        before = event_dates(prev[item["id"]]) if item["id"] in prev else {}
+        previous = prev.get(item["id"])
+        if previous:
+            # Preserve verified aliases and identifiers even when a metadata
+            # request or the cache is temporarily unavailable.
+            apply_profile(item, item_profile(previous), prefer_equal=False)
+        before = event_dates(previous) if previous else {}
         for key, new in event_dates(item).items():
             if key in before and before[key] != new:
                 changes.append({"id": item["id"], "title": item["title"], "event": key,

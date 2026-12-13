@@ -459,6 +459,9 @@ def wikidata_enrich(items):
                 localized=(labels.get("pt-br") or labels.get("pt") or {}).get("value")
                 if localized and len(localized)<180:
                     x["title"]=localized;x["title_localized"]=True
+                    x["title_priority"]=75 if (labels.get("pt-br") or {}).get("value") else 70
+                    x["title_source"]="Wikidata"
+                    x["title_source_url"]=f"https://www.wikidata.org/wiki/{q}"
                 def value(stmt):
                     return stmt.get("mainsnak",{}).get("datavalue",{}).get("value")
                 idval=next((value(s) for s in claims.get("P345",[]) if isinstance(value(s),str) and re.fullmatch(r"tt\d+",value(s))),None)
@@ -511,6 +514,9 @@ def wikipedia_collect():
         if not x.get("imdb") and old.get("imdb"):x["imdb"]=old["imdb"]
         if not x.get("title_localized") and old.get("title_localized"):
             x["title"]=old["title"];x["title_localized"]=True
+            for key in ("title_priority","title_source","title_source_url","title_aliases","original_title_verified"):
+                if key in old:x[key]=old[key]
+            if old.get("original_title_verified"):x["original_title"]=old.get("original_title") or x["original_title"]
         if not x.get("wikidata_id") and old.get("wikidata_id"):x["wikidata_id"]=old["wikidata_id"]
         if not x.get("wikidata_refreshed"):
             for r in old.get("releases",[]):

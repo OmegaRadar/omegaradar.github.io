@@ -31,32 +31,42 @@ let favorites=new Set();
 try{favorites=new Set(JSON.parse(localStorage.getItem('omegaradar-favorites')||'[]'))}catch{}
 function norm(v){return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 function distance(a,b){let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let row=[i];for(let j=1;j<=b.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=row}return prev[b.length]}
-function searchMatch(item,q){q=norm(q);if(!q)return true;const text=norm([item.title,item.original_title,item.year, ...item.seasons.flatMap(s=>s.episodes.map(e=>e.title+' '+(e.title_original||'')))].join(' '));if(text.includes(q))return true;const words=text.split(' ');return q.split(' ').every(w=>words.some(x=>x.includes(w)||(w.length>=4&&Math.abs(x.length-w.length)<=2&&distance(x,w)<= (w.length>=7?2:1))))}
+function searchMatch(item,q){q=norm(q);if(!q)return true;const text=norm([item.title,item.original_title,...(item.title_aliases||[]),item.year, ...item.seasons.flatMap(s=>s.episodes.map(e=>e.title+' '+(e.title_original||'')))].join(' '));if(text.includes(q))return true;const words=text.split(' ');return q.split(' ').every(w=>words.some(x=>x.includes(w)||(w.length>=4&&Math.abs(x.length-w.length)<=2&&distance(x,w)<= (w.length>=7?2:1))))}
 const regionText = r=>r==='BR'?'Brasil':r==='GLOBAL'?'Global · Brasil não confirmado':r?'Internacional · '+r:'Internacional · região não informada';
 function badges(e){const st=statuses[e.status]||statuses[e.date?'prevista':'por_definir'];return '<span class="badge '+st[1]+'">'+st[0]+'</span><span class="badge '+(e.region==='BR'?'br':'intl')+'">'+esc(regionText(e.region))+'</span>'}
 const unique = (xs,key)=>Array.from(new Map(xs.map(x=>[key(x),x])).values());
 function mergeFeeds(input){
  const byKey=new Map();
  // Identidades IMDb/Wikidata primeiro; para fontes complementares, títulos exatos e ano compatível.
- const basic=x=>[x.title,x.original_title].filter(Boolean).map(t=>norm(t).replace(/ o filme$/,''));
+ const basic=x=>[x.title,x.original_title,...(x.title_aliases||[])].filter(Boolean).map(t=>norm(t).replace(/ o filme$/,''));
+ const titleRank=x=>Number.isInteger(x.title_priority)?x.title_priority:x.title_localized?70:x.source==='TMDB'?30:20;
+ const titleAliases=(...values)=>unique(values.flat().filter(v=>typeof v==='string'&&v.trim()),v=>v.toLocaleLowerCase('pt-BR')).slice(0,35);
  const supp=x=>x.linked.some(id=>/^rss_|^wikipedia:|^bootstrap:|^announcement:/.test(id));
  const sourceRank=x=>x.source==='TMDB'?5:x.title_localized?4:x.source==='TVmaze'?3:1;
  for(const feed of input)for(const raw of feed.items||[]){
   if(!raw.id||!raw.title)continue;
   const x={...raw,seasons:raw.seasons||[],releases:raw.releases||[],availability:raw.availability||[],linked:[raw.id],sources:[{name:raw.source||feed.source,url:raw.url}]};
-  let key=x.imdb?x.kind+':'+x.imdb:x.wikidata_id?x.kind+':'+x.wikidata_id:x.id;
+  x.title_aliases=titleAliases(x.title,x.original_title,x.title_aliases||[]);
+  if(x.title_source&&x.title_source_url)x.sources=unique([...x.sources,{name:x.title_source,url:x.title_source_url}],a=>a.url);
+  let key=x.imdb?x.kind+':'+x.imdb:x.tmdb_id?x.kind+':tmdb:'+x.tmdb_id:x.wikidata_id?x.kind+':'+x.wikidata_id:x.id;
   if(!byKey.has(key)){
     const matches=[...byKey].filter(([k,y])=>x.kind===y.kind &&
-      ((x.imdb&&x.imdb===y.imdb)||(x.wikidata_id&&x.wikidata_id===y.wikidata_id)||
+      ((x.imdb&&x.imdb===y.imdb)||(x.tmdb_id&&x.tmdb_id===y.tmdb_id&&!(x.imdb&&y.imdb&&x.imdb!==y.imdb))||(x.wikidata_id&&x.wikidata_id===y.wikidata_id)||
       ((supp(x)||supp(y)) && x.source!==y.source && !(x.imdb&&y.imdb&&x.imdb!==y.imdb)
       && !(x.wikidata_id&&y.wikidata_id&&x.wikidata_id!==y.wikidata_id)
+      && !(x.tmdb_id&&y.tmdb_id&&x.tmdb_id!==y.tmdb_id)
       && (x.kind==='movie'?(x.year&&y.year&&String(x.year)===String(y.year)):(!x.year||!y.year||String(x.year)===String(y.year)))
       && basic(x).some(t=>t.length>=5&&basic(y).includes(t)))));
     if(matches.length===1)key=matches[0][0];
   }
   if(!byKey.has(key)){byKey.set(key,x);continue}
   const p=byKey.get(key);const preferred=sourceRank(x)>sourceRank(p)?x:p;
-  const m={...p,...preferred,imdb:p.imdb||x.imdb,wikidata_id:p.wikidata_id||x.wikidata_id,linked:[...p.linked,...x.linked],sources:unique([...p.sources,...x.sources],a=>a.url),
+  const named=titleRank(x)>titleRank(p)?x:titleRank(x)<titleRank(p)?p:preferred;
+  const original=x.original_title_verified?x:p.original_title_verified?p:preferred;
+  const m={...p,...preferred,imdb:p.imdb||x.imdb,tmdb_id:p.tmdb_id||x.tmdb_id,wikidata_id:p.wikidata_id||x.wikidata_id,linked:[...p.linked,...x.linked],sources:unique([...p.sources,...x.sources],a=>a.url),
+    title:named.title,title_priority:titleRank(named),title_localized:titleRank(named)>=70,title_source:named.title_source,title_source_url:named.title_source_url,
+    original_title:original.original_title||named.original_title,original_title_verified:!!original.original_title_verified,
+    title_aliases:titleAliases(named.title,p.title,x.title,p.original_title,x.original_title,p.title_aliases||[],x.title_aliases||[]),
     poster:preferred.poster||p.poster||x.poster, synopsis:preferred.synopsis||p.synopsis||x.synopsis,
     trailer:preferred.trailer||p.trailer||x.trailer, duration:preferred.duration||p.duration||x.duration,
     platform:p.platform||x.platform, platform_region:p.platform_region||x.platform_region,
@@ -160,7 +170,7 @@ function showChanges(){
  const list=changes.filter(c=>{const x=items.find(i=>i.linked.includes(c.id));return !x||searchMatch(x,$('search').value)}).sort((a,b)=>b.detected_at.localeCompare(a.detected_at));
  $('results-count').textContent=list.length+' alterações identificadas (últimos 30 dias)';
  $('results').className='changes-list';
- $('results').innerHTML=list.length?list.slice(0,page).map(c=>{const x=items.find(i=>i.linked.includes(c.id));return '<div class="change-item"><div><strong>'+esc(c.title)+'</strong><div class="meta">'+esc(c.event.replaceAll(':null','').replaceAll(':None',''))+' · '+esc(stamps.format(new Date(c.detected_at)))+'</div><div><del>'+esc(dateLabel(c.previous[0],["day","month","year"].includes(c.previous[1])?c.previous[1]:"day"))+(c.previous[1]&&/^\d\d:\d\d$/.test(c.previous[1])?' '+esc(c.previous[1]):'')+'</del> → <b>'+esc(dateLabel(c.current[0],["day","month","year"].includes(c.current[1])?c.current[1]:"day"))+(c.current[1]&&/^\d\d:\d\d$/.test(c.current[1])?' '+esc(c.current[1]):'')+'</b></div></div>'+(x?'<button data-open="'+esc(x.id)+'">Detalhes</button>':'')+'</div>'}).join(''):'<div class="empty"><strong>Nenhuma alteração registrada</strong>O histórico aparece quando as fontes modificam datas ou horários.</div>';
+ $('results').innerHTML=list.length?list.slice(0,page).map(c=>{const x=items.find(i=>i.linked.includes(c.id));return '<div class="change-item"><div><strong>'+esc(x?.title||c.title)+'</strong><div class="meta">'+esc(c.event.replaceAll(':null','').replaceAll(':None',''))+' · '+esc(stamps.format(new Date(c.detected_at)))+'</div><div><del>'+esc(dateLabel(c.previous[0],["day","month","year"].includes(c.previous[1])?c.previous[1]:"day"))+(c.previous[1]&&/^\d\d:\d\d$/.test(c.previous[1])?' '+esc(c.previous[1]):'')+'</del> → <b>'+esc(dateLabel(c.current[0],["day","month","year"].includes(c.current[1])?c.current[1]:"day"))+(c.current[1]&&/^\d\d:\d\d$/.test(c.current[1])?' '+esc(c.current[1]):'')+'</b></div></div>'+(x?'<button data-open="'+esc(x.id)+'">Detalhes</button>':'')+'</div>'}).join(''):'<div class="empty"><strong>Nenhuma alteração registrada</strong>O histórico aparece quando as fontes modificam datas ou horários.</div>';
  $('more').hidden=list.length<=page;
 }
 function render(){

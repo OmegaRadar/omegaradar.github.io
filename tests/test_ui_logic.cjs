@@ -81,4 +81,18 @@ vm.runInContext("tab='series'",context);
 assert.equal(ids(),'br0,int0,both,br4');
 vm.runInContext("tab='all'",context);
 assert.equal(ids(),'br0,int0,int1,br2,both,br4');
+// Regressão: mesmo se a ficha de maior conteúdo vier em inglês, manter
+// o nome brasileiro verificado e pesquisar pelos nomes alternativos.
+vm.runInContext(`
+ const english={id:'tvmaze:77414',kind:'series',title:'City of God: The Fight Rages On',original_title:'City of God: The Fight Rages On',imdb:'tt27535062',source:'TVmaze',seasons:[],releases:[{kind:'streaming',date:plus(1),region:'GLOBAL',status:'prevista'}]};
+ const localized={id:'wiki:example',kind:'series',title:'Cidade de Deus: A Luta Não Para',original_title:'Cidade de Deus: A Luta Não Para',original_title_verified:true,imdb:'tt27535062',source:'Wikidata',title_priority:100,title_source:'TMDB',title_source_url:'https://www.themoviedb.org/tv/100',title_aliases:['City of God: The Fight Rages On','Cidade de Deus: A Luta Não Para']};
+ const englishTmdb={id:'tmdb:tv:100',kind:'series',title:'City of God: The Fight Rages On',source:'TMDB',imdb:'tt27535062',title_priority:50,tmdb_id:100};
+ const localizedJoined=mergeFeeds([{items:[english,localized,englishTmdb]}]);
+`,context);
+assert.equal(vm.runInContext("localizedJoined.length",context),1);
+assert.equal(vm.runInContext("localizedJoined[0].title",context),'Cidade de Deus: A Luta Não Para');
+assert.equal(vm.runInContext("searchMatch(localizedJoined[0],'City of God')",context),true);
+assert.equal(vm.runInContext("searchMatch(localizedJoined[0],'Cidade de Deus')",context),true);
+assert.equal(vm.runInContext("localizedJoined[0].releases.length",context),1);
+assert.equal(vm.runInContext("localizedJoined[0].sources.some(s=>s.name==='TMDB'&&s.url==='https://www.themoviedb.org/tv/100')",context),true);
 console.log('Testes da lógica do site: OK');
