@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-13T13:23:49+00:00",
+  "updated_at": "2026-12-13T18:22:45+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -38,7 +38,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-12",
       "title_localized": false,
       "title_aliases": [
@@ -74,7 +74,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false,
       "title_aliases": [
@@ -110,7 +110,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false,
       "title_aliases": [
@@ -146,7 +146,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false,
       "title_aliases": [
@@ -182,7 +182,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false,
       "title_aliases": [
@@ -218,7 +218,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false,
       "title_aliases": [
@@ -290,12 +290,45 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T13:23:49+00:00",
+      "checked_at": "2026-12-13T18:22:45+00:00",
       "announced_at": "2026-12-13",
       "title_localized": false,
       "title_aliases": [
         "Matsurika Kanriden"
       ]
+    },
+    {
+      "id": "rss_ann:1961c6f79f9befac87",
+      "kind": "series",
+      "title": "Girl Meets Rock!",
+      "original_title": "Girl Meets Rock!",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-07-01",
+          "precision": "month",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-13T18:22:45+00:00",
+      "announced_at": "2026-12-12",
+      "title_localized": false
     }
   ],
   "changes": []
