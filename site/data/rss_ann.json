@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-13T12:41:45+00:00",
+  "updated_at": "2026-12-13T13:23:49+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -38,9 +38,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-12",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "The Unwanted Undead Adventurer"
+      ]
     },
     {
       "id": "rss_ann:f507c092c9bbf0158c",
@@ -71,9 +74,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Madoka Magica -Walpurgisnacht: Rising-"
+      ]
     },
     {
       "id": "rss_ann:48026cd7403a1a2eef",
@@ -104,9 +110,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Witch on the Holy Night"
+      ]
     },
     {
       "id": "rss_ann:c7a54f02e6d43b1cdb",
@@ -137,9 +146,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Sumida Penguin Renai Hakusho"
+      ]
     },
     {
       "id": "rss_ann:2720adf600dc02ea90",
@@ -170,9 +182,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Ore to Yu Nii!!"
+      ]
     },
     {
       "id": "rss_ann:6a5654d39b63d3cdc6",
@@ -203,9 +218,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Arcanadea"
+      ]
     },
     {
       "id": "rss_ann:52f01cb6db98f479af",
@@ -238,7 +256,10 @@
       "trailer": null,
       "checked_at": "2026-12-12T23:19:21+00:00",
       "announced_at": "2026-12-10",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Though I Am an Inept Villainess"
+      ]
     },
     {
       "id": "rss_ann:a9b583e352a87f30ca",
@@ -269,9 +290,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-13",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Matsurika Kanriden"
+      ]
     }
   ],
   "changes": []

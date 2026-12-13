@@ -1,6 +1,6 @@
 {
   "source": "rss_jbox",
-  "updated_at": "2026-12-13T12:41:45+00:00",
+  "updated_at": "2026-12-13T13:23:49+00:00",
   "items": [
     {
       "id": "rss_jbox:48026cd7403a1a2eef",
@@ -31,9 +31,12 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Witch on the Holy Night"
+      ]
     },
     {
       "id": "rss_jbox:5e5bcec899f849b0f3",
@@ -64,9 +67,12 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Digimon: The World’s Best Picks"
+      ]
     },
     {
       "id": "rss_jbox:83bbf9a961f4fd63be",
@@ -97,9 +103,12 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-10",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Sonic 4"
+      ]
     },
     {
       "id": "rss_jbox:b248e9a27b7960801c",
@@ -294,9 +303,13 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-09",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Diários de uma Apotecária: The Late Lady’s Treasure",
+        "The Late Lady’s Treasure"
+      ]
     }
   ],
   "changes": []

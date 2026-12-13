@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-13T12:41:45+00:00",
+  "updated_at": "2026-12-13T13:23:49+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -8,7 +8,7 @@
       "title": "Como Treinar o Seu Dragão 2",
       "original_title": "How to Train Your Dragon 2",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt36416299",
       "poster": null,
       "synopsis": null,
       "url": "https://cinemaeafins.com.br/trailer-de-como-treinar-o-seu-dragao-2/",
@@ -31,9 +31,18 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Como Treinar o Seu Dragão 2",
+        "How to Train Your Dragon 2"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1458319",
+      "tmdb_id": 1458319
     },
     {
       "id": "rss_cinema:bc4b3b73b0a3fdbaf5",
@@ -71,17 +80,20 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "O Cavaleiro dos Sete Reinos"
+      ]
     },
     {
       "id": "rss_cinema:18b34747261535a70a",
       "kind": "movie",
-      "title": "Sonic 4 – O Filme",
+      "title": "Sonic 4: O Filme",
       "original_title": "Sonic the Hedgehog 4",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt16744566",
       "poster": null,
       "synopsis": null,
       "url": "https://cinemaeafins.com.br/trailer-de-sonic-4-o-filme/",
@@ -104,17 +116,27 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Sonic 4: O Filme",
+        "Sonic 4 – O Filme",
+        "Sonic the Hedgehog 4"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1401586",
+      "tmdb_id": 1401586
     },
     {
       "id": "rss_cinema:36e2381b7c76081189",
       "kind": "movie",
       "title": "Pelo Sonho de 1984",
-      "original_title": "Fight for ’84",
+      "original_title": "Fight for '84",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt36958269",
       "poster": null,
       "synopsis": null,
       "url": "https://cinemaeafins.com.br/pelo-sonho-de-1984-teaser/",
@@ -137,9 +159,16 @@
       "source": "Cinema e Afins",
       "duration": 115,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Fight for '84",
+        "Pelo Sonho de 1984",
+        "Fight for ’84"
+      ],
+      "original_title_verified": true,
+      "tmdb_id": 1481160
     },
     {
       "id": "rss_cinema:057a7678e89c9c351f",
@@ -147,7 +176,7 @@
       "title": "Godzilla e Kong: Supernova",
       "original_title": "Godzilla x Kong: Supernova",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt32561550",
       "poster": null,
       "synopsis": null,
       "url": "https://cinemaeafins.com.br/godzilla-e-kong-supernova-teaser/",
@@ -170,9 +199,18 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-11",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Godzilla e Kong: Supernova",
+        "Godzilla x Kong: Supernova"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1288438",
+      "tmdb_id": 1288438
     },
     {
       "id": "rss_cinema:f3223ad7b964a14892",
@@ -210,9 +248,12 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-10",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Samurai de Olhos Azuis"
+      ]
     },
     {
       "id": "rss_cinema:9ceec21c4dd7136687",
@@ -387,9 +428,12 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-10",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Bloodaxe"
+      ]
     },
     {
       "id": "rss_cinema:569b8fcc48b277957a",
@@ -397,7 +441,7 @@
       "title": "S.O.S. Novo Louco no Espaço",
       "original_title": "Spaceballs: The New One",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt32659463",
       "poster": null,
       "synopsis": null,
       "url": "https://cinemaeafins.com.br/teaser-de-s-o-s-novo-louco-no-espaco/",
@@ -420,9 +464,18 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-10",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "S.O.S. Novo Louco no Espaço",
+        "Spaceballs: The New One"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1306322",
+      "tmdb_id": 1306322
     },
     {
       "id": "rss_cinema:8a14ed26364f68552e",
@@ -453,9 +506,13 @@
       "source": "Cinema e Afins",
       "duration": 113,
       "trailer": null,
-      "checked_at": "2026-12-13T12:41:45+00:00",
+      "checked_at": "2026-12-13T13:23:49+00:00",
       "announced_at": "2026-12-10",
-      "title_localized": true
+      "title_localized": true,
+      "title_aliases": [
+        "Missão Cruzada 2",
+        "Keuroseu 2"
+      ]
     }
   ],
   "changes": []

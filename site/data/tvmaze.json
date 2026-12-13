@@ -1,6 +1,6 @@
 {
   "source": "tvmaze",
-  "updated_at": "2026-12-13T12:41:45+00:00",
+  "updated_at": "2026-12-13T13:23:49+00:00",
   "items": [
     {
       "id": "tvmaze:92051",
@@ -8,7 +8,7 @@
       "title": "Quem Ama Cuida",
       "original_title": "Quem Ama Cuida",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt42751057",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1565297.jpg",
       "synopsis": "Adriana, fisioterapeuta de Arthur Brandão, recebe uma proposta de casamento ligada à herança dele. Após a morte de Arthur, é condenada por um crime que não cometeu.",
       "url": "https://www.tvmaze.com/shows/92051/quem-ama-cuida",
@@ -3600,7 +3600,18 @@
       "duration": 60,
       "official_site": "https://gshow.globo.com/novelas/quem-ama-cuida/",
       "platform": "Globoplay",
-      "platform_region": "BR"
+      "platform_region": "BR",
+      "original_language": "pt",
+      "title_aliases": [
+        "Quem Ama Cuida",
+        "To Love Is To Care"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/306956",
+      "tmdb_id": 306956
     },
     {
       "id": "tvmaze:85615",
@@ -5245,7 +5256,17 @@
       "duration": 91,
       "official_site": null,
       "platform": "Rede Record",
-      "platform_region": "BR"
+      "platform_region": "BR",
+      "original_language": "pt",
+      "title_aliases": [
+        "A Fazenda"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/31342",
+      "tmdb_id": 31342
     },
     {
       "id": "tvmaze:36672",
@@ -5448,13 +5469,25 @@
       "duration": 58,
       "official_site": "https://sho.com/yellowjackets",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Yellowjackets",
+        "Шершни",
+        "Túlélőjátszma"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/117488",
+      "tmdb_id": 117488
     },
     {
       "id": "tvmaze:37196",
       "kind": "series",
-      "title": "Invincible",
-      "original_title": "Invincible",
+      "title": "INVENCÍVEL",
+      "original_title": "INVINCIBLE",
       "year": "2021",
       "imdb": "tt6741278",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/618/1545777.jpg",
@@ -5495,12 +5528,23 @@
       "duration": 49,
       "official_site": "https://www.amazon.com/dp/B08WJP55PR",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "INVENCÍVEL",
+        "Invincible"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/95557",
+      "tmdb_id": 95557
     },
     {
       "id": "tvmaze:41524",
       "kind": "series",
-      "title": "The Morning Show",
+      "title": "Show da Manhã",
       "original_title": "The Morning Show",
       "year": "2019",
       "imdb": "tt7203552",
@@ -5695,12 +5739,35 @@
       "duration": 54,
       "official_site": "https://tv.apple.com/us/show/the-morning-show/umc.cmc.25tn3v8ku4b39tr6ccgb8nl6m",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Show da Manhã",
+        "The Morning Show",
+        "TMS",
+        "Morning Wars",
+        "La matinale",
+        "早间新闻",
+        "Ranní šou",
+        "ザ・モーニングショー",
+        "Утреннее шоу",
+        "Јутарњи програм",
+        "Ranná šou",
+        "晨間直播秀",
+        "Ранкове шоу",
+        "תוכנית הבוקר"
+      ],
+      "original_title_verified": true,
+      "title_priority": 85,
+      "title_localized": true,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/41524/the-morning-show",
+      "tmdb_id": 90282
     },
     {
       "id": "tvmaze:45840",
       "kind": "series",
-      "title": "Mayor of Kingstown",
+      "title": "O Dono de Kingstown",
       "original_title": "Mayor of Kingstown",
       "year": "2021",
       "imdb": "tt11712058",
@@ -5742,12 +5809,23 @@
       "duration": 48,
       "official_site": "https://www.paramountplus.com/shows/mayor-of-kingstown/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Dono de Kingstown",
+        "Mayor of Kingstown"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/97951",
+      "tmdb_id": 97951
     },
     {
       "id": "tvmaze:48108",
       "kind": "series",
-      "title": "Percy Jackson and the Olympians",
+      "title": "Percy Jackson e os Olimpianos",
       "original_title": "Percy Jackson and the Olympians",
       "year": "2023",
       "imdb": "tt12324366",
@@ -5915,7 +5993,19 @@
       "duration": 41,
       "official_site": "https://www.disneyplus.com/series/percy-jackson-and-the-olympians/ql33aq42HBdr",
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Percy Jackson e os Olimpianos",
+        "Percy Jackson and the Olympians",
+        "Percy Jackson"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/103540",
+      "tmdb_id": 103540
     },
     {
       "id": "tvmaze:52343",
@@ -5962,12 +6052,23 @@
       "duration": 45,
       "official_site": "https://www.disneyplus.com/series/ahsoka/pdpjs2TO4zJ4",
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Ahsoka",
+        "Star Wars: Ahsoka"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/114461",
+      "tmdb_id": 114461
     },
     {
       "id": "tvmaze:53277",
       "kind": "series",
-      "title": "3 Body Problem",
+      "title": "O Problema dos 3 Corpos",
       "original_title": "3 Body Problem",
       "year": "2024",
       "imdb": "tt13016388",
@@ -6009,7 +6110,18 @@
       "duration": 55,
       "official_site": "https://www.netflix.com/title/81024821",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Problema dos 3 Corpos",
+        "3 Body Problem"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/108545",
+      "tmdb_id": 108545
     },
     {
       "id": "tvmaze:56778",
@@ -6210,7 +6322,22 @@
       "duration": 46,
       "official_site": "https://tv.apple.com/show/bad-monkey/umc.cmc.2qoep59s6qukjonprttysfs8x",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Bad Monkey",
+        "Bad Monkey, de Carl Hiaasen",
+        "Непослушная мартышка",
+        "Carl Hiaasen: Rossz majom",
+        "Плохая обезьяна",
+        "Погана мавпа"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/130853",
+      "tmdb_id": 130853
     },
     {
       "id": "tvmaze:59344",
@@ -6411,12 +6538,22 @@
       "duration": 40,
       "official_site": "https://www.paramountplus.com/shows/tulsa-king/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Tulsa King"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/153312",
+      "tmdb_id": 153312
     },
     {
       "id": "tvmaze:60310",
       "kind": "series",
-      "title": "Presumed Innocent",
+      "title": "Acima de Qualquer Suspeita",
       "original_title": "Presumed Innocent",
       "year": "2024",
       "imdb": "tt17677860",
@@ -6458,7 +6595,19 @@
       "duration": 44,
       "official_site": "https://tv.apple.com/show/presumed-innocent/umc.cmc.5hnqrhwtzt3esr7rb1wq2ppvn",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Acima de Qualquer Suspeita",
+        "Presumed Innocent",
+        "Presumível Inocente"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/156933",
+      "tmdb_id": 156933
     },
     {
       "id": "tvmaze:60547",
@@ -6590,12 +6739,26 @@
       "duration": 47,
       "official_site": "https://www.paramountplus.com/shows/ncis-sydney/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "NCIS: Sydney",
+        "Investigação Criminal: Sydney",
+        "NCIS: Australia",
+        "Военни престъпления: Сидни",
+        "Морская полиция: Сидней"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/157950",
+      "tmdb_id": 157950
     },
     {
       "id": "tvmaze:66811",
       "kind": "series",
-      "title": "Nocturne",
+      "title": "Noturno",
       "original_title": "Nocturne",
       "year": "2026",
       "imdb": "tt26598805",
@@ -6794,12 +6957,23 @@
       "duration": 48,
       "official_site": "https://tv.apple.com/us/show/nocturne/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Noturno",
+        "Nocturne"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/292741",
+      "tmdb_id": 292741
     },
     {
       "id": "tvmaze:68803",
       "kind": "series",
-      "title": "Harry Potter",
+      "title": "Harry Potter e a Pedra Filosofal",
       "original_title": "Harry Potter",
       "year": "2026",
       "imdb": "tt13918446",
@@ -6960,7 +7134,18 @@
       "duration": null,
       "official_site": "https://www.hbomax.com/shows/harry-potter/9d3f89d6-da94-4780-88d1-d12a36887992",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Harry Potter e a Pedra Filosofal",
+        "Harry Potter"
+      ],
+      "original_title_verified": true,
+      "title_priority": 90,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/224377",
+      "tmdb_id": 224377
     },
     {
       "id": "tvmaze:75029",
@@ -7007,7 +7192,18 @@
       "duration": null,
       "official_site": "https://tv.apple.com/show/neuromancer/umc.cmc.ym2z4w07kwsi1wywwxtyckr",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Neuromancer",
+        "Нейромант"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/215528",
+      "tmdb_id": 215528
     },
     {
       "id": "tvmaze:75632",
@@ -7054,12 +7250,25 @@
       "duration": 48,
       "official_site": "https://www.hbomax.com/shows/pitt-2024/e6e7bad9-d48d-4434-b334-7c651ffc4bdf",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Pitt",
+        "Vészhelyzet Pittsburghben",
+        "Больница Питт",
+        "Пітт"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/250307",
+      "tmdb_id": 250307
     },
     {
       "id": "tvmaze:78665",
       "kind": "series",
-      "title": "Dexter: Resurrection",
+      "title": "Dexter: Ressurreição",
       "original_title": "Dexter: Resurrection",
       "year": "2025",
       "imdb": "tt33043892",
@@ -7258,12 +7467,23 @@
       "duration": 53,
       "official_site": "https://www.paramountplus.com/shows/dexter-resurrection/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Dexter: Ressurreição",
+        "Dexter: Resurrection"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/259909",
+      "tmdb_id": 259909
     },
     {
       "id": "tvmaze:83270",
       "kind": "series",
-      "title": "Ballard",
+      "title": "Ballard: Crimes Sem Resposta",
       "original_title": "Ballard",
       "year": "2025",
       "imdb": "tt26676904",
@@ -7424,12 +7644,23 @@
       "duration": 46,
       "official_site": "https://www.primevideo.com/detail/Ballard/0ILO92GVINNDGJCYDU0R8GF5G4",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Ballard: Crimes Sem Resposta",
+        "Ballard"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/239826",
+      "tmdb_id": 239826
     },
     {
       "id": "tvmaze:41632",
       "kind": "series",
-      "title": "Emily in Paris",
+      "title": "Emily em Paris",
       "original_title": "Emily in Paris",
       "year": "2020",
       "imdb": "tt8962124",
@@ -7471,12 +7702,23 @@
       "duration": 32,
       "official_site": "https://www.netflix.com/title/81037371",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Emily em Paris",
+        "Emily in Paris"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/82596",
+      "tmdb_id": 82596
     },
     {
       "id": "tvmaze:47119",
       "kind": "series",
-      "title": "The Chosen",
+      "title": "The Chosen: Os Escolhidos",
       "original_title": "The Chosen",
       "year": "2017",
       "imdb": "tt5622316",
@@ -7603,12 +7845,25 @@
       "duration": 58,
       "official_site": "https://watch.thechosen.tv/",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Chosen: Os Escolhidos",
+        "The Chosen",
+        "Os Escolhidos",
+        "The Chosen - Os Escolhidos"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/85077",
+      "tmdb_id": 85077
     },
     {
       "id": "tvmaze:47549",
       "kind": "series",
-      "title": "Ginny & Georgia",
+      "title": "Ginny e Georgia",
       "original_title": "Ginny & Georgia",
       "year": "2021",
       "imdb": "tt10813940",
@@ -7803,13 +8058,24 @@
       "duration": 59,
       "official_site": "https://www.netflix.com/title/81025696",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Ginny e Georgia",
+        "Ginny & Georgia"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/117581",
+      "tmdb_id": 117581
     },
     {
       "id": "tvmaze:51112",
       "kind": "series",
-      "title": "Blue Eye Samurai",
-      "original_title": "Blue Eye Samurai",
+      "title": "Samurai de Olhos Azuis",
+      "original_title": "BLUE EYE SAMURAI",
       "year": "2023",
       "imdb": "tt13309742",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/488/1220768.jpg",
@@ -7850,12 +8116,23 @@
       "duration": 47,
       "official_site": "https://www.netflix.com/title/81144203",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Samurai de Olhos Azuis",
+        "Blue Eye Samurai"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/225180",
+      "tmdb_id": 225180
     },
     {
       "id": "tvmaze:58952",
       "kind": "series",
-      "title": "Your Friendly Neighborhood Spider-Man",
+      "title": "Seu Amigão da Vizinhança: Homem-Aranha",
       "original_title": "Your Friendly Neighborhood Spider-Man",
       "year": "2025",
       "imdb": "tt16027074",
@@ -7897,12 +8174,25 @@
       "duration": 31,
       "official_site": "https://disneyplus.com/en-gb/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO",
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Seu Amigão da Vizinhança: Homem-Aranha",
+        "Your Friendly Neighborhood Spider-Man",
+        "Homem-Aranha: Ano do Calouro",
+        "O Teu Amigo da Vizinhança Homem-Aranha"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/138503",
+      "tmdb_id": 138503
     },
     {
       "id": "tvmaze:73877",
       "kind": "series",
-      "title": "Criminal",
+      "title": "Criminal: Herança do Crime",
       "original_title": "Criminal",
       "year": "2027",
       "imdb": "tt27493572",
@@ -8063,12 +8353,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Criminal: Herança do Crime",
+        "Criminal"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/243214",
+      "tmdb_id": 243214
     },
     {
       "id": "tvmaze:75605",
       "kind": "series",
-      "title": "The Studio",
+      "title": "O Estúdio",
       "original_title": "The Studio",
       "year": "2025",
       "imdb": "tt23649128",
@@ -8263,12 +8564,23 @@
       "duration": 30,
       "official_site": "https://tv.apple.com/us/show/the-studio/umc.cmc.7518algxc4lsoobtsx30dqb52",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Estúdio",
+        "The Studio"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/247767",
+      "tmdb_id": 247767
     },
     {
       "id": "tvmaze:78642",
       "kind": "series",
-      "title": "Vought Rising",
+      "title": "Vought: A Origem",
       "original_title": "Vought Rising",
       "year": "2027",
       "imdb": "tt33041431",
@@ -8310,7 +8622,18 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Vought: A Origem",
+        "Vought Rising"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/259878",
+      "tmdb_id": 259878
     },
     {
       "id": "tvmaze:79884",
@@ -8376,12 +8699,23 @@
       "duration": 46,
       "official_site": "https://acorn.tv/artdetectives/",
       "platform": "Acorn TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Art Detectives",
+        "Арт-детективы"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/272947",
+      "tmdb_id": 272947
     },
     {
       "id": "tvmaze:79932",
       "kind": "series",
-      "title": "Off Campus",
+      "title": "Off Campus: Amores Improváveis",
       "original_title": "Off Campus",
       "year": "2026",
       "imdb": "tt33546863",
@@ -8423,7 +8757,19 @@
       "duration": 52,
       "official_site": "https://www.primevideo.com/detail/Off-Campus/0I4OWKAPLUWIO5013W3F3ZN952",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Off Campus: Amores Improváveis",
+        "Off Campus",
+        "Amores Improváveis"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/273240",
+      "tmdb_id": 273240
     },
     {
       "id": "tvmaze:80191",
@@ -8470,7 +8816,15 @@
       "duration": 88,
       "official_site": "https://www.britbox.com/show/Lynley_157834",
       "platform": "BritBox",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Lynley"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/80191/lynley"
     },
     {
       "id": "tvmaze:82227",
@@ -8673,7 +9027,20 @@
       "duration": 33,
       "official_site": "https://tv.apple.com/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Stick",
+        "Rambler",
+        "Клюшка",
+        "Король гольфу"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/248830",
+      "tmdb_id": 248830
     },
     {
       "id": "tvmaze:83084",
@@ -8839,7 +9206,17 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Bloodaxe"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/285887",
+      "tmdb_id": 285887
     },
     {
       "id": "tvmaze:84261",
@@ -9012,12 +9389,23 @@
       "duration": 51,
       "official_site": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "12 12 12",
+        "Betamax"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/254630",
+      "tmdb_id": 254630
     },
     {
       "id": "tvmaze:84521",
       "kind": "series",
-      "title": "The Wanted Man",
+      "title": "Um Homem em Fuga",
       "original_title": "The Wanted Man",
       "year": "2027",
       "imdb": "tt36842987",
@@ -9178,7 +9566,18 @@
       "duration": null,
       "official_site": null,
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Um Homem em Fuga",
+        "The Wanted Man"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/290825",
+      "tmdb_id": 290825
     },
     {
       "id": "tvmaze:85216",
@@ -9186,7 +9585,7 @@
       "title": "Frisco King",
       "original_title": "Frisco King",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt37196475",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616200.jpg",
       "synopsis": "Frisco King segue o experiente gângster de Nova Orleans Lee Washington ao pousar em Frisco, Texas, e descobre um playground escondido sob a superfície polida dos subúrbios americanos. Recrutando um protegido ambicioso, um motorista leal, e uma crescente rede de parceiros excêntricos, Lee transforma pequenos negócios em grandes negócios. Mas, cada nova pontuação aumenta os riscos, e à medida que a sua influência…",
       "url": "https://www.tvmaze.com/shows/85216/frisco-king",
@@ -9350,7 +9749,18 @@
       "duration": 41,
       "official_site": "https://www.paramountplus.com/shows/frisco-king/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Frisco King",
+        "NOLA King"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/296244",
+      "tmdb_id": 296244
     },
     {
       "id": "tvmaze:86172",
@@ -9397,13 +9807,25 @@
       "duration": 47,
       "official_site": "https://www.primevideo.com/detail/0MD5F00E71JERTL1FLARU1SLO5",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Mighty Nein",
+        "Mighty Nein",
+        "Могутня дев'ятка"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/219080",
+      "tmdb_id": 219080
     },
     {
       "id": "tvmaze:63973",
       "kind": "series",
-      "title": "Maxton Hall",
-      "original_title": "Maxton Hall",
+      "title": "Maxton Hall - O Mundo Entre Nós",
+      "original_title": "Maxton Hall – Die Welt zwischen uns",
       "year": "2024",
       "imdb": "tt27792190",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630934.jpg",
@@ -9532,12 +9954,25 @@
       "duration": 47,
       "official_site": "https://www.amazon.de/en/dp/B0CVYPGLXL/",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Maxton Hall - O Mundo Entre Nós",
+        "Maxton Hall",
+        "Maxton Hall – Die Welt zwischen uns",
+        "Maxton Hall – The World Between Us"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/250670",
+      "tmdb_id": 250670
     },
     {
       "id": "tvmaze:65860",
       "kind": "series",
-      "title": "Åremorden",
+      "title": "Os Assassinatos de Åre",
       "original_title": "Åremorden",
       "year": "2025",
       "imdb": "tt23664162",
@@ -9579,12 +10014,25 @@
       "duration": 43,
       "official_site": "https://www.netflix.com/title/81748580",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Os Assassinatos de Åre",
+        "Åremorden",
+        "The Åre Murders",
+        "Os Homicídios de Åre"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/224021",
+      "tmdb_id": 224021
     },
     {
       "id": "tvmaze:71074",
       "kind": "series",
-      "title": "Where's Wanda?",
+      "title": "Onde Está a Wanda?",
       "original_title": "Where's Wanda?",
       "year": "2024",
       "imdb": "tt29011445",
@@ -9745,12 +10193,23 @@
       "duration": 43,
       "official_site": "https://tv.apple.com/show/wheres-wanda/umc.cmc.k92ure4ft8lmbfhynpk3xpb4",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Onde Está a Wanda?",
+        "Where's Wanda?"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/234310",
+      "tmdb_id": 234310
     },
     {
       "id": "tvmaze:74993",
       "kind": "series",
-      "title": "Overcompensating",
+      "title": "Muito Esforçado",
       "original_title": "Overcompensating",
       "year": "2025",
       "imdb": "tt23488694",
@@ -9792,12 +10251,23 @@
       "duration": 36,
       "official_site": "https://www.primevideo.com/detail/Overcompensating/0GZX4440MSC23NHW3P0BSQB1TE",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Muito Esforçado",
+        "Overcompensating"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/247619",
+      "tmdb_id": 247619
     },
     {
       "id": "tvmaze:75360",
       "kind": "series",
-      "title": "The Twin",
+      "title": "O Gêmeo",
       "original_title": "The Twin",
       "year": "2027",
       "imdb": "tt30495117",
@@ -9839,12 +10309,23 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/81699678",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Gêmeo",
+        "The Twin"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/249037",
+      "tmdb_id": 249037
     },
     {
       "id": "tvmaze:75430",
       "kind": "series",
-      "title": "Beast Games",
+      "title": "Beast Games: Forte vs. Esperto",
       "original_title": "Beast Games",
       "year": "2024",
       "imdb": "tt31812476",
@@ -10039,12 +10520,24 @@
       "duration": 55,
       "official_site": "https://www.amazon.com/Beast-Games-Season-1/dp/B0CZ7S3N9Y",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Beast Games: Forte vs. Esperto",
+        "Beast Games",
+        "Beast Games: Campeões do Mundo"
+      ],
+      "original_title_verified": true,
+      "title_priority": 90,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/249522",
+      "tmdb_id": 249522
     },
     {
       "id": "tvmaze:79407",
       "kind": "series",
-      "title": "The Murder of JonBenét Ramsey",
+      "title": "O Assassinato de JonBenét Ramsey",
       "original_title": "The Murder of JonBenét Ramsey",
       "year": "2026",
       "imdb": "tt31614143",
@@ -10171,7 +10664,18 @@
       "duration": 55,
       "official_site": "https://www.netflix.com/title/82925778",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Assassinato de JonBenét Ramsey",
+        "The Murder of JonBenét Ramsey"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/270596",
+      "tmdb_id": 270596
     },
     {
       "id": "tvmaze:81698",
@@ -10342,12 +10846,22 @@
       "duration": 41,
       "official_site": "https://www.angel.com/watch/homestead-series",
       "platform": "Angel Studios",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Homestead: The Series"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/256106",
+      "tmdb_id": 256106
     },
     {
       "id": "tvmaze:83073",
       "kind": "series",
-      "title": "Avatar: Seven Havens",
+      "title": "Avatar: Os Sete Refúgios",
       "original_title": "Avatar: Seven Havens",
       "year": "2026",
       "imdb": "tt35854736",
@@ -10593,15 +11107,26 @@
       "duration": 22,
       "official_site": "https://www.paramountplus.com/shows/avatar-seven-havens/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Avatar: Os Sete Refúgios",
+        "Avatar: Seven Havens"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/284833",
+      "tmdb_id": 284833
     },
     {
       "id": "tvmaze:91281",
       "kind": "series",
-      "title": "The Day",
+      "title": "O Dia",
       "original_title": "The Day",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt43630561",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1631199.jpg",
       "synopsis": "O Dia é um thriller propulsivo da borda do seu assento que se desenrola em um único dia, emocionante. Quando a polícia se depara com um assalto a banco no meio do assalto, os criminosos se barricam lá dentro, e começa um terrível cerco. A série abre do ponto de vista policial, liderada pela negociadora de reféns Sylvia \"Vox\" Voxley, enquanto ela luta contra o tempo e a crescente pressão para salvar os reféns. Mas…",
       "url": "https://www.tvmaze.com/shows/91281/the-day",
@@ -10759,12 +11284,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Dia",
+        "The Day"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/339650",
+      "tmdb_id": 339650
     },
     {
       "id": "tvmaze:5033",
       "kind": "series",
-      "title": "The Trip",
+      "title": "Uma Viagem Excêntrica",
       "original_title": "The Trip",
       "year": "2010",
       "imdb": "tt1698441",
@@ -10892,7 +11428,18 @@
       "duration": 31,
       "official_site": "https://www.sky.com/watch/the-trip",
       "platform": "Now",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Uma Viagem Excêntrica",
+        "The Trip"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/34440",
+      "tmdb_id": 34440
     },
     {
       "id": "tvmaze:46668",
@@ -11148,13 +11695,23 @@
       "duration": 44,
       "official_site": "https://www.paramountplus.com/shows/tyler-perrys-ruthless/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Tyler Perry's Ruthless"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/100575",
+      "tmdb_id": 100575
     },
     {
       "id": "tvmaze:77414",
       "kind": "series",
-      "title": "City of God: The Fight Rages On",
-      "original_title": "City of God: The Fight Rages On",
+      "title": "Cidade de Deus: A Luta Não Para",
+      "original_title": "Cidade de Deus: A Luta Não Para",
       "year": "2024",
       "imdb": "tt27535062",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/647/1619761.jpg",
@@ -11280,12 +11837,23 @@
       "duration": 47,
       "official_site": "https://www.hbomax.com/show/1d353ef5-5634-4503-80e7-04da420cc352",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": "pt",
+      "title_aliases": [
+        "Cidade de Deus: A Luta Não Para",
+        "City of God: The Fight Rages On"
+      ],
+      "original_title_verified": true,
+      "title_priority": 90,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/223397",
+      "tmdb_id": 223397
     },
     {
       "id": "tvmaze:78014",
       "kind": "series",
-      "title": "KRANK Berlin",
+      "title": "Emergência - Berlim",
       "original_title": "KRANK Berlin",
       "year": "2025",
       "imdb": "tt28529513",
@@ -11446,12 +12014,25 @@
       "duration": 45,
       "official_site": "https://tv.apple.com/show/krank-berlin/umc.cmc.24ebs6sf9yyg4e5tpdwoywkzt",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Emergência - Berlim",
+        "KRANK Berlin",
+        "Berlin ER",
+        "Urgências de Berlim"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/239362",
+      "tmdb_id": 239362
     },
     {
       "id": "tvmaze:84250",
       "kind": "series",
-      "title": "Prodigies",
+      "title": "Promessas",
       "original_title": "Prodigies",
       "year": "2027",
       "imdb": "tt36501178",
@@ -11595,12 +12176,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Promessas",
+        "Prodigies"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/289549",
+      "tmdb_id": 289549
     },
     {
       "id": "tvmaze:84272",
       "kind": "series",
-      "title": "The Age of Innocence",
+      "title": "A Época da Inocência",
       "original_title": "The Age of Innocence",
       "year": "2027",
       "imdb": "tt36634723",
@@ -11642,12 +12234,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Época da Inocência",
+        "The Age of Innocence"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/289730",
+      "tmdb_id": 289730
     },
     {
       "id": "tvmaze:84650",
       "kind": "series",
-      "title": "Wild Things",
+      "title": "Indomáveis",
       "original_title": "Wild Things",
       "year": "2027",
       "imdb": "tt23099476",
@@ -11689,7 +12292,18 @@
       "duration": null,
       "official_site": null,
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Indomáveis",
+        "Wild Things"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/291368",
+      "tmdb_id": 291368
     },
     {
       "id": "tvmaze:87751",
@@ -11736,12 +12350,22 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/81444527",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Kennedy"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/311947",
+      "tmdb_id": 311947
     },
     {
       "id": "tvmaze:6544",
       "kind": "series",
-      "title": "Sesame Street",
+      "title": "Vila Sésamo",
       "original_title": "Sesame Street",
       "year": "1970",
       "imdb": "tt0063951",
@@ -11854,7 +12478,21 @@
       "duration": 55,
       "official_site": "https://www.netflix.com/title/83075543",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Vila Sésamo",
+        "Sesame Street",
+        "Sezama Strato",
+        "Sezamostrato",
+        "Rua Sésamo"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/502",
+      "tmdb_id": 502
     },
     {
       "id": "tvmaze:56741",
@@ -11902,13 +12540,22 @@
       "duration": 73,
       "official_site": "https://www.netflix.com/untoldcollection",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Untold",
+        "Нерассказанное"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/56741/untold"
     },
     {
       "id": "tvmaze:73510",
       "kind": "series",
-      "title": "The One Piece",
-      "original_title": "The One Piece",
+      "title": "THE ONE PIECE",
+      "original_title": "THE ONE PIECE",
       "year": "2027",
       "imdb": "tt30476502",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594334.jpg",
@@ -11949,12 +12596,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "THE ONE PIECE",
+        "ザワンピース"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/241709",
+      "tmdb_id": 241709
     },
     {
       "id": "tvmaze:84274",
       "kind": "series",
-      "title": "Unaccustomed Earth",
+      "title": "Terra Descansada",
       "original_title": "Unaccustomed Earth",
       "year": "2026",
       "imdb": "tt36634761",
@@ -12117,12 +12775,23 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/81594947",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Terra Descansada",
+        "Unaccustomed Earth"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/289729",
+      "tmdb_id": 289729
     },
     {
       "id": "tvmaze:87064",
       "kind": "series",
-      "title": "Grown Ups",
+      "title": "Adultos",
       "original_title": "Grown Ups",
       "year": "2027",
       "imdb": "tt31806039",
@@ -12283,7 +12952,18 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/81692301",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Adultos",
+        "Grown Ups"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/342613",
+      "tmdb_id": 342613
     },
     {
       "id": "tvmaze:91117",
@@ -12449,15 +13129,25 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Barbershop"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/291377",
+      "tmdb_id": 291377
     },
     {
       "id": "tvmaze:92844",
       "kind": "series",
       "title": "Overgeared",
-      "original_title": "Overgeared",
+      "original_title": "テムパル～アイテムの力～",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt43691353",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1608279.jpg",
       "synopsis": "Escapar da vida cotidiana em SATISFY, um jogo de RV onde os jogadores ganham fama e fortuna no mundo real. Um jogador, Grid, parece não conseguir uma pausa no jogo ou na vida real. Que tudo muda quando uma busca desafiadora o leva a tornar-se o herdeiro de um ferreiro lendário. As estatísticas dele foram repostas para zero, mas ele está a nivelar e a criar alguns bens de nível divino.",
       "url": "https://www.tvmaze.com/shows/92844/overgeared",
@@ -12689,13 +13379,24 @@
       "duration": 25,
       "official_site": "https://tempal-anime.net/",
       "platform": "Crunchyroll",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Overgeared",
+        "テムパル～アイテムの力～"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/324502",
+      "tmdb_id": 324502
     },
     {
       "id": "tvmaze:94765",
       "kind": "series",
-      "title": "Who The Hell Is Hamish?",
-      "original_title": "Who The Hell Is Hamish?",
+      "title": "Afinal, Quem é Hamish?",
+      "original_title": "Who the Hell Is Hamish?",
       "year": "2026",
       "imdb": "tt44082819",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625109.jpg",
@@ -12826,7 +13527,18 @@
       "duration": 54,
       "official_site": "https://www.paramountplus.com/shows/who-the-hell-is-hamish/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Afinal, Quem é Hamish?",
+        "Who The Hell Is Hamish?"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/331480",
+      "tmdb_id": 331480
     },
     {
       "id": "tvmaze:95583",
@@ -13026,13 +13738,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "She's Fine"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/320582",
+      "tmdb_id": 320582
     },
     {
       "id": "tvmaze:17725",
       "kind": "series",
-      "title": "Midnight Diner: Tokyo Stories",
-      "original_title": "Midnight Diner: Tokyo Stories",
+      "title": "Jantar da Meia Noite: Histórias de Tokyo",
+      "original_title": "深夜食堂: Tokyo Stories",
       "year": "2016",
       "imdb": "tt6150576",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/94/236919.jpg",
@@ -13192,13 +13914,25 @@
       "duration": 25,
       "official_site": "https://www.netflix.com/title/80113037",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Jantar da Meia Noite: Histórias de Tokyo",
+        "Midnight Diner: Tokyo Stories",
+        "深夜食堂: Tokyo Stories"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/92408",
+      "tmdb_id": 92408
     },
     {
       "id": "tvmaze:78625",
       "kind": "series",
-      "title": "Disney Twisted-Wonderland: The Animation",
-      "original_title": "Disney Twisted-Wonderland: The Animation",
+      "title": "Disney Twisted-Wonderland: A Série - O Episódio de Heartslabyul",
+      "original_title": "ディズニー ツイステッドワンダーランド ザ アニメーション",
       "year": "2025",
       "imdb": "tt28306749",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/594/1487312.jpg",
@@ -13358,13 +14092,26 @@
       "duration": 27,
       "official_site": "https://www.disneyplus.com/en-gb/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Disney Twisted-Wonderland: A Série - O Episódio de Heartslabyul",
+        "Disney Twisted-Wonderland: The Animation",
+        "ディズニー ツイステッドワンダーランド ザ アニメーション",
+        "Disney Twisted-Wonderland: A Série"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/136342",
+      "tmdb_id": 136342
     },
     {
       "id": "tvmaze:79067",
       "kind": "series",
-      "title": "Culinary Class Wars",
-      "original_title": "Culinary Class Wars",
+      "title": "Guerra Culinária",
+      "original_title": "흑백요리사: 요리 계급 전쟁",
       "year": "2024",
       "imdb": "tt33040785",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/604/1510951.jpg",
@@ -13405,7 +14152,19 @@
       "duration": 72,
       "official_site": "https://www.netflix.com/title/81728365",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Guerra Culinária",
+        "Culinary Class Wars",
+        "흑백요리사: 요리 계급 전쟁"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/245684",
+      "tmdb_id": 245684
     },
     {
       "id": "tvmaze:86556",
@@ -13452,12 +14211,27 @@
       "duration": 28,
       "official_site": "https://www.netflix.com/title/81711034",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Animal",
+        "Old Dog, New Tricks",
+        "Peixe Fora de Água",
+        "Gammel hund, nye kunster",
+        "Partra vetett hal",
+        "Sitt, Gamla Hund!"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/243200",
+      "tmdb_id": 243200
     },
     {
       "id": "tvmaze:88484",
       "kind": "series",
-      "title": "Awkwafina: The Unlikely Cook",
+      "title": "Awkwafina - A Cozinheira Improvável",
       "original_title": "Awkwafina: The Unlikely Cook",
       "year": "2026",
       "imdb": "tt38992068",
@@ -13621,7 +14395,19 @@
       "duration": 32,
       "official_site": "https://tv.apple.com/us/show/awkwafina-the-unlikely-cook/umc.cmc.1fhnal2vix2077ouh1hjy2eoc",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Awkwafina - A Cozinheira Improvável",
+        "Awkwafina: The Unlikely Cook",
+        "Awkwafina: A Cozinheira Improvável"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/306179",
+      "tmdb_id": 306179
     },
     {
       "id": "tvmaze:89705",
@@ -13668,7 +14454,17 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Poser"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/310295",
+      "tmdb_id": 310295
     },
     {
       "id": "tvmaze:90747",
@@ -13993,13 +14789,23 @@
       "duration": 14,
       "official_site": null,
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Garfield"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/255834",
+      "tmdb_id": 255834
     },
     {
       "id": "tvmaze:72959",
       "kind": "series",
-      "title": "La cage",
-      "original_title": "La cage",
+      "title": "O Ringue",
+      "original_title": "La Cage",
       "year": "2024",
       "imdb": "tt28288478",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/488/1222483.jpg",
@@ -14040,13 +14846,25 @@
       "duration": 53,
       "official_site": "https://www.netflix.com/title/81522570",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Ringue",
+        "La cage",
+        "The Cage"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/230003",
+      "tmdb_id": 230003
     },
     {
       "id": "tvmaze:74619",
       "kind": "series",
-      "title": "Mission: Yozakura Family",
-      "original_title": "Mission: Yozakura Family",
+      "title": "A Missão da Família Yozakura",
+      "original_title": "夜桜さんちの大作戦",
       "year": "2024",
       "imdb": "tt31131310",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/503/1259341.jpg",
@@ -14492,7 +15310,20 @@
       "duration": 30,
       "official_site": "https://mission-yozakura-family.com/",
       "platform": "Crunchyroll",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Missão da Família Yozakura",
+        "Mission: Yozakura Family",
+        "夜桜さんちの大作戦",
+        "Missão: Família Yozakura"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/216467",
+      "tmdb_id": 216467
     },
     {
       "id": "tvmaze:86508",
@@ -14658,12 +15489,22 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Joseph of Egypt"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/294139",
+      "tmdb_id": 294139
     },
     {
       "id": "tvmaze:79502",
       "kind": "series",
-      "title": "Aussie Shore",
+      "title": "Austrália Shore",
       "original_title": "Aussie Shore",
       "year": "2024",
       "imdb": "tt30292502",
@@ -14861,15 +15702,26 @@
       "duration": 45,
       "official_site": "https://www.paramountplus.com/au/shows/aussie-shore/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Austrália Shore",
+        "Aussie Shore"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/240903",
+      "tmdb_id": 240903
     },
     {
       "id": "tvmaze:82295",
       "kind": "series",
-      "title": "Lil Kev",
+      "title": "Pequeno Kev",
       "original_title": "Lil Kev",
       "year": "2025",
-      "imdb": null,
+      "imdb": "tt7983898",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/557/1394485.jpg",
       "synopsis": "Set in 1993 North Philadelphia, a série de animação adulta Lil Kev segue Kevin Hart, de 12 anos, cuja imaginação selvagem e otimismo inabalável constantemente colidem com as duras realidades de seu bairro. Ao mesmo tempo, sua mãe não-nonsense Nancy faz malabarismos turnos noturnos como uma enfermeira de emergência enquanto trava uma guerra de uma mulher para manter Kev no caminho – não é um feito fácil com seu…",
       "url": "https://www.tvmaze.com/shows/82295/lil-kev",
@@ -15069,13 +15921,24 @@
       "duration": 23,
       "official_site": "https://www.bet.plus/shows/lil-kev",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Pequeno Kev",
+        "Lil Kev"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/283141",
+      "tmdb_id": 283141
     },
     {
       "id": "tvmaze:85351",
       "kind": "series",
-      "title": "One Night in Idaho: The College Murders",
-      "original_title": "One Night in Idaho: The College Murders",
+      "title": "Uma Noite em Idaho: Os Assassinatos na Faculdade",
+      "original_title": "One Night in Idaho",
       "year": "2025",
       "imdb": "tt32810392",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/578/1445067.jpg",
@@ -15116,7 +15979,19 @@
       "duration": 43,
       "official_site": "https://www.amazon.com/dp/B0F1KCBBCT",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Uma Noite em Idaho: Os Assassinatos na Faculdade",
+        "One Night in Idaho: The College Murders",
+        "One Night in Idaho"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/293691",
+      "tmdb_id": 293691
     },
     {
       "id": "tvmaze:86879",
@@ -15180,13 +16055,23 @@
       "duration": 27,
       "official_site": "https://www.youtube.com/playlist?list=PLHovnlOusNLhr7ttEReJUuC3QPHoohqZn",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Knights of Guinevere"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/344075",
+      "tmdb_id": 344075
     },
     {
       "id": "tvmaze:94415",
       "kind": "series",
       "title": "A Tale of the Secret Saint",
-      "original_title": "A Tale of the Secret Saint",
+      "original_title": "転生した大聖女は、聖女であることをひた隠す",
       "year": "2026",
       "imdb": "tt38939893",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610599.jpg",
@@ -15441,7 +16326,18 @@
       "duration": 29,
       "official_site": "https://daiseijo-anime.com/",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Tale of the Secret Saint",
+        "転生した大聖女は、聖女であることをひた隠す"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/285899",
+      "tmdb_id": 285899
     },
     {
       "id": "tvmaze:56678",
@@ -15505,13 +16401,23 @@
       "duration": 30,
       "official_site": "https://www.paramountplus.com/shows/the-ms-pat-show/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Ms. Pat Show"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/131013",
+      "tmdb_id": 131013
     },
     {
       "id": "tvmaze:89632",
       "kind": "series",
-      "title": "Tantara",
-      "original_title": "Tantara",
+      "title": "O Espetáculo Vai Começar",
+      "original_title": "천천히 강렬하게",
       "year": "2026",
       "imdb": "tt35685457",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1622955.jpg",
@@ -15927,7 +16833,19 @@
       "duration": 51,
       "official_site": "https://www.netflix.com/title/81987919",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Espetáculo Vai Começar",
+        "Tantara",
+        "천천히 강렬하게"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/256726",
+      "tmdb_id": 256726
     },
     {
       "id": "tvmaze:93580",
@@ -15974,13 +16892,24 @@
       "duration": null,
       "official_site": null,
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Oswald",
+        "Oswald the Lucky Rabbit"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/310113",
+      "tmdb_id": 310113
     },
     {
       "id": "tvmaze:95025",
       "kind": "series",
-      "title": "La Ley de Alicia",
-      "original_title": "La Ley de Alicia",
+      "title": "A Lei de Alicia",
+      "original_title": "La ley de Alicia",
       "year": "2026",
       "imdb": "tt39390491",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615708.jpg",
@@ -16348,13 +17277,25 @@
       "duration": 45,
       "official_site": "https://www.netflix.com/title/82013594",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Lei de Alicia",
+        "La Ley de Alicia",
+        "Alicia's Law"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/338562",
+      "tmdb_id": 338562
     },
     {
       "id": "tvmaze:95427",
       "kind": "series",
-      "title": "Kaleb Off The Farm",
-      "original_title": "Kaleb Off The Farm",
+      "title": "Kaleb Off the Farm",
+      "original_title": "Kaleb Off the Farm",
       "year": "2027",
       "imdb": "tt49932124",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1637581.jpg",
@@ -16446,12 +17387,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Kaleb Off the Farm",
+        "Kaleb: Down Under"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/341168",
+      "tmdb_id": 341168
     },
     {
       "id": "tvmaze:83948",
       "kind": "series",
-      "title": "Canada Shore",
+      "title": "Canadá Shore",
       "original_title": "Canada Shore",
       "year": "2026",
       "imdb": "tt39093331",
@@ -16510,13 +17462,24 @@
       "duration": 45,
       "official_site": "https://www.paramountplus.com/ca/shows/canada-shore/",
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Canadá Shore",
+        "Canada Shore"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/307913",
+      "tmdb_id": 307913
     },
     {
       "id": "tvmaze:88547",
       "kind": "series",
       "title": "Arafta",
-      "original_title": "Arafta",
+      "original_title": "Arafta season 2",
       "year": "2025",
       "imdb": "tt39013436",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/600/1500020.jpg",
@@ -17407,12 +18370,24 @@
       "duration": 63,
       "official_site": "https://www.izle7.com/kanal7/kategori/arafta",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Arafta",
+        "Arafta season 2",
+        "Arafta (Bound By Fate)"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/306118",
+      "tmdb_id": 306118
     },
     {
       "id": "tvmaze:95506",
       "kind": "series",
-      "title": "Wśród nocnej ciszy",
+      "title": "Noite de Paz",
       "original_title": "Wśród nocnej ciszy",
       "year": "2026",
       "imdb": "tt38961437",
@@ -17522,13 +18497,25 @@
       "duration": 56,
       "official_site": "https://www.hbomax.com/ua/en/show/c8ae5586-4d5e-4111-b717-d87f412e511f",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Noite de Paz",
+        "Wśród nocnej ciszy",
+        "Silent Night"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/305245",
+      "tmdb_id": 305245
     },
     {
       "id": "tvmaze:95928",
       "kind": "series",
-      "title": "Timberlake",
-      "original_title": "Timberlake",
+      "title": "TIMBERLAKE",
+      "original_title": "TIMBERLAKE",
       "year": "2026",
       "imdb": "tt52101992",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634207.jpg",
@@ -17622,7 +18609,17 @@
       "duration": 62,
       "official_site": "https://tv.apple.com/us/show/timberlake/umc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "TIMBERLAKE"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/343253",
+      "tmdb_id": 343253
     },
     {
       "id": "tvmaze:87565",
@@ -17771,15 +18768,25 @@
       "duration": 34,
       "official_site": "https://www.youtube.com/@ThePromisedLandSeries",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Promised Land"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/256560",
+      "tmdb_id": 256560
     },
     {
       "id": "tvmaze:94618",
       "kind": "series",
       "title": "Quiztopia",
-      "original_title": "Quiztopia",
+      "original_title": "国民クイズ",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt35609216",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634625.jpg",
       "synopsis": "Num Japão alternativo, um anfitrião carismático faz um teste mortal onde os vencedores recebem qualquer desejo e os perdedores pagam caro. O mundo dele desvenda-se quando os rebeldes o atacam.",
       "url": "https://www.tvmaze.com/shows/94618/quiztopia",
@@ -17818,13 +18825,24 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/81679525",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Quiztopia",
+        "国民クイズ"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/283220",
+      "tmdb_id": 283220
     },
     {
       "id": "tvmaze:95047",
       "kind": "series",
-      "title": "Demons' Crest",
-      "original_title": "Demons' Crest",
+      "title": "Devils' Crest",
+      "original_title": "デモンズ・クレスト",
       "year": "2026",
       "imdb": "tt41054228",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616248.jpg",
@@ -17984,15 +19002,27 @@
       "duration": 25,
       "official_site": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Devils' Crest",
+        "Demons' Crest",
+        "デモンズ・クレスト"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/328010",
+      "tmdb_id": 328010
     },
     {
       "id": "tvmaze:95544",
       "kind": "series",
-      "title": "The Elite: Army Rangers",
+      "title": "A Elite: Rangers do Exército Americano",
       "original_title": "The Elite: Army Rangers",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt53110328",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627801.jpg",
       "synopsis": "The Elite: Army Rangers segue uma classe desde o Dia 1 em Fort Benning até o momento em que cada candidato ganha o Tab ou vai para casa. Embutida com instrutores e alunos da área, a série capta as demandas físicas, fadiga mental e clareza moral forjadas em condições extremas. Pela primeira vez, os espectadores testemunharão as intensas deliberações que decidem o destino de cada candidato. Para muitos, é o...",
       "url": "https://www.tvmaze.com/shows/95544/the-elite-army-rangers",
@@ -18082,12 +19112,23 @@
       "duration": null,
       "official_site": null,
       "platform": "Paramount+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Elite: Rangers do Exército Americano",
+        "The Elite: Army Rangers"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/341792",
+      "tmdb_id": 341792
     },
     {
       "id": "tvmaze:51222",
       "kind": "series",
-      "title": "Gabby's Dollhouse",
+      "title": "A Casa Mágica da Gabby",
       "original_title": "Gabby's Dollhouse",
       "year": "2021",
       "imdb": "tt9165438",
@@ -18129,15 +19170,27 @@
       "duration": 24,
       "official_site": "https://www.netflix.com/title/81009946",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Casa Mágica da Gabby",
+        "Gabby's Dollhouse",
+        "A Casa de Bonecas da Gabby"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/111474",
+      "tmdb_id": 111474
     },
     {
       "id": "tvmaze:69742",
       "kind": "series",
       "title": "The Great Ruler",
-      "original_title": "The Great Ruler",
+      "original_title": "大主宰",
       "year": "2023",
-      "imdb": null,
+      "imdb": "tt27497198",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/467/1169368.jpg",
       "synopsis": "No vasto mundo, os aviões convergem e numerosas raças prosperam. Um encontro de talentos extraordinários se desdobra, onde um após o outro, seres supremos dos planos inferiores surgem. Neste reino ilimitado, eles tecem lendas cativantes que inspiram admiração, seguindo o caminho para o domínio.",
       "url": "https://www.tvmaze.com/shows/69742/the-great-ruler",
@@ -19043,12 +20096,23 @@
       "duration": 20,
       "official_site": "https://www.iqiyi.com/a_1fr4mggsp0t.html",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Great Ruler",
+        "大主宰"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/226045",
+      "tmdb_id": 226045
     },
     {
       "id": "tvmaze:82902",
       "kind": "series",
-      "title": "Tuiskoms",
+      "title": "Flores e Esperança",
       "original_title": "Tuiskoms",
       "year": "2025",
       "imdb": "tt35704111",
@@ -19175,13 +20239,25 @@
       "duration": 47,
       "official_site": "https://www.netflix.com/title/81645150",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Flores e Esperança",
+        "Tuiskoms",
+        "A Loja de Flores"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/283579",
+      "tmdb_id": 283579
     },
     {
       "id": "tvmaze:88361",
       "kind": "series",
-      "title": "Portraits of Delusion",
-      "original_title": "Portraits of Delusion",
+      "title": "Ilusão",
+      "original_title": "현혹",
       "year": "2027",
       "imdb": "tt39028237",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1636076.jpg",
@@ -19358,12 +20434,25 @@
       "duration": null,
       "official_site": null,
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Ilusão",
+        "Portraits of Delusion",
+        "현혹",
+        "Delírio"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/248334",
+      "tmdb_id": 248334
     },
     {
       "id": "tvmaze:95766",
       "kind": "series",
-      "title": "Living the Dream",
+      "title": "Curtindo a Vida",
       "original_title": "Living the Dream",
       "year": "2026",
       "imdb": "tt38935871",
@@ -19405,12 +20494,23 @@
       "duration": 22,
       "official_site": "https://www.netflix.com/title/81682772",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Curtindo a Vida",
+        "Living the Dream"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/305520",
+      "tmdb_id": 305520
     },
     {
       "id": "tvmaze:96390",
       "kind": "series",
-      "title": "Bunt",
+      "title": "Rebelião",
       "original_title": "Bunt",
       "year": "2026",
       "imdb": "tt38681839",
@@ -19537,15 +20637,28 @@
       "duration": 54,
       "official_site": "https://www.netflix.com/title/81756630",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Rebelião",
+        "Bunt",
+        "The Riot",
+        "O Motim"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/338215",
+      "tmdb_id": 338215
     },
     {
       "id": "tvmaze:77635",
       "kind": "series",
-      "title": "Motel Transylvania",
+      "title": "Mansão Transilvânia",
       "original_title": "Motel Transylvania",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt32560827",
       "poster": null,
       "synopsis": null,
       "url": "https://www.tvmaze.com/shows/77635/motel-transylvania",
@@ -19584,13 +20697,24 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Mansão Transilvânia",
+        "Motel Transylvania"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/256322",
+      "tmdb_id": 256322
     },
     {
       "id": "tvmaze:86669",
       "kind": "series",
-      "title": "Sekiro: No Defeat",
-      "original_title": "Sekiro: No Defeat",
+      "title": "SEKIRO: NO DEFEAT",
+      "original_title": "SEKIRO: NO DEFEAT",
       "year": "2027",
       "imdb": "tt37968925",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/583/1459480.jpg",
@@ -19631,15 +20755,25 @@
       "duration": null,
       "official_site": null,
       "platform": "Crunchyroll",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "SEKIRO: NO DEFEAT"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/298754",
+      "tmdb_id": 298754
     },
     {
       "id": "tvmaze:96435",
       "kind": "series",
-      "title": "Fallout Shelter: The Experiment",
+      "title": "Fallout Shelter: O Experimento",
       "original_title": "Fallout Shelter: The Experiment",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt39370480",
       "poster": null,
       "synopsis": "Do mundo épico da série de drama de sucesso e uma das franquias de videogames mais célebres de todos os tempos, Fallout Shelter: O Experiment é uma nova série de competição de realidades que convida os participantes do dia-a-dia a testarem sua aptidão para o apocalipse nos abrigos à prova de bombas de Vault-Tec. Eles irão cabeça-a-cabeça em uma série de exercícios de alto octano, dilemas psicológicos e moralmente...",
       "url": "https://www.tvmaze.com/shows/96435/fallout-shelter-the-experiment",
@@ -19831,7 +20965,18 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Fallout Shelter: O Experimento",
+        "Fallout Shelter: The Experiment"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/311379",
+      "tmdb_id": 311379
     },
     {
       "id": "tvmaze:74426",
@@ -19999,13 +21144,21 @@
       "duration": 41,
       "official_site": "https://www.youtube.com/playlist?list=PL9zeMXsafMarg2XcyDxgM5gd-lyq9fX3X",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Challenge: Home Turf"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/74426/the-challenge-home-turf"
     },
     {
       "id": "tvmaze:85647",
       "kind": "series",
-      "title": "Teach me, Touch me",
-      "original_title": "Teach me, Touch me",
+      "title": "สัมผัสกันต์ธีร์",
+      "original_title": "สัมผัสกันต์ธีร์",
       "year": "2026",
       "imdb": "tt37469215",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1614885.jpg",
@@ -20199,13 +21352,25 @@
       "duration": 55,
       "official_site": "https://www.instagram.com/teach_me_touch_me/",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "สัมผัสกันต์ธีร์",
+        "Teach me, Touch me",
+        "触我所爱"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/239384",
+      "tmdb_id": 239384
     },
     {
       "id": "tvmaze:86059",
       "kind": "series",
-      "title": "Buy my boss",
-      "original_title": "Buy my boss",
+      "title": "Buy My Boss",
+      "original_title": "Buy My Boss",
       "year": "2026",
       "imdb": "tt34726239",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/579/1448148.jpg",
@@ -20365,12 +21530,22 @@
       "duration": 60,
       "official_site": "https://youtube.com/@frt.entertainment?feature=shared",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Buy My Boss"
+      ],
+      "original_title_verified": true,
+      "title_priority": 90,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/275947",
+      "tmdb_id": 275947
     },
     {
       "id": "tvmaze:91635",
       "kind": "series",
-      "title": "Dad's House",
+      "title": "A Casa do Papai",
       "original_title": "Dad's House",
       "year": "2027",
       "imdb": "tt42205480",
@@ -20412,7 +21587,18 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "A Casa do Papai",
+        "Dad's House"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/321109",
+      "tmdb_id": 321109
     },
     {
       "id": "tvmaze:65004",
@@ -20714,7 +21900,17 @@
       "duration": 66,
       "official_site": "https://www.youtube.com/@7_vs._wild",
       "platform": "Amazon Freevee",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "7 vs. Wild"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/139434",
+      "tmdb_id": 139434
     },
     {
       "id": "tvmaze:80211",
@@ -20918,12 +22114,22 @@
       "duration": null,
       "official_site": "https://www.discoveryplus.com/gb/show/ghosts-off-grid",
       "platform": "discovery+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Ghosts Off Grid"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/277843",
+      "tmdb_id": 277843
     },
     {
       "id": "tvmaze:80841",
       "kind": "series",
-      "title": "The Later Daters",
+      "title": "Amor sem Idade",
       "original_title": "The Later Daters",
       "year": "2024",
       "imdb": "tt34599590",
@@ -20965,7 +22171,19 @@
       "duration": 41,
       "official_site": "https://www.netflix.com/title/81665880",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Amor sem Idade",
+        "The Later Daters",
+        "O Amor Não Escolhe Idade"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/277010",
+      "tmdb_id": 277010
     },
     {
       "id": "tvmaze:95592",
@@ -21097,15 +22315,26 @@
       "duration": 52,
       "official_site": "https://www.hbomax.com/es/es/show/1a72bd11-073e-482f-8c39-961c0119386c",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Infamia",
+        "Infamy"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/315222",
+      "tmdb_id": 315222
     },
     {
       "id": "tvmaze:92957",
       "kind": "series",
       "title": "The Guy She Was Interested in Wasn't a Guy at All",
-      "original_title": "The Guy She Was Interested in Wasn't a Guy at All",
+      "original_title": "気になってる人が男じゃなかった",
       "year": "2027",
-      "imdb": null,
+      "imdb": "tt37421046",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/631/1578209.jpg",
       "synopsis": "Aya adora ouvir rock, mas ninguém mais parece compartilhar seu interesse... até que ela conheça um funcionário legal e elegante em uma loja de CDs. Vestido de preto da cabeça aos pés, ele tem um ar de mistério sobre ele, e seu gosto pela música é impecável. Aya se apaixona por ele, não sabendo que sua paixão é na verdade sua colega de classe Mitsuki! Por sua parte, Mitsuki geralmente guarda para si mesma e...",
       "url": "https://www.tvmaze.com/shows/92957/the-guy-she-was-interested-in-wasnt-a-guy-at-all",
@@ -21144,13 +22373,24 @@
       "duration": null,
       "official_site": null,
       "platform": "Crunchyroll",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Guy She Was Interested in Wasn't a Guy at All",
+        "気になってる人が男じゃなかった"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/284751",
+      "tmdb_id": 284751
     },
     {
       "id": "tvmaze:70093",
       "kind": "series",
-      "title": "Campamento Desventura",
-      "original_title": "Campamento Desventura",
+      "title": "Disventure Camp",
+      "original_title": "Disventure Camp",
       "year": "2023",
       "imdb": "tt27073388",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/603/1508378.jpg",
@@ -21630,15 +22870,26 @@
       "duration": 28,
       "official_site": null,
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Disventure Camp",
+        "Campamento Desventura"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/326710",
+      "tmdb_id": 326710
     },
     {
       "id": "tvmaze:93642",
       "kind": "series",
-      "title": "Fool in Love",
-      "original_title": "Fool in Love",
+      "title": "Fool in love",
+      "original_title": "คนโง่รักเข(ล)า",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt47983833",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1642692.jpg",
       "synopsis": "Ing, o herdeiro altamente seguro do Grupo Araya, encontra Yok, o herdeiro de uma velha família aristocrática, através de Itt, meio-irmão de Ing e amigo de Yok. Usando o negócio como desculpa, Ing repetidamente encontra maneiras de se colocar na vida do Yok. Depois, uma noite caótica alimentada pelo álcool, os dois tornam-se íntimos, fazendo com que os sentimentos de Yok por Ing mudem gradualmente. Como o amor…",
       "url": "https://www.tvmaze.com/shows/93642/fool-in-love",
@@ -22016,7 +23267,18 @@
       "duration": 50,
       "official_site": "https://www.iq.com/play/fool-in-love-2026-1vby5hezxel?lang=en_us&utm_source=iq_wiki",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Fool in love",
+        "คนโง่รักเข(ล)า"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/317326",
+      "tmdb_id": 317326
     },
     {
       "id": "tvmaze:44725",
@@ -22252,13 +23514,23 @@
       "duration": 11,
       "official_site": "https://roosterteeth.com/series/death-battle",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Death Battle!"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/39224",
+      "tmdb_id": 39224
     },
     {
       "id": "tvmaze:71442",
       "kind": "series",
       "title": "Against the Gods",
-      "original_title": "Against the Gods",
+      "original_title": "逆天邪神",
       "year": "2023",
       "imdb": "tt27517921",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/631/1578930.jpg",
@@ -22962,13 +24234,24 @@
       "duration": 21,
       "official_site": "https://www.iqiyi.com/v_18fedzeko84.html?ht=0&ischarge=false&tvname=%E9%80%86%E5%A4%A9%E9%82%AA%E7%A5%9E%E5%B9%B4%E7%95%AA+%E7%AC%AC31%E9%9B%86&vid=ad35c39812498656a99231362f907b30&fid=8837962497879001&vtype=0&f_block=selector_bk&s2=pcw_playpage&s3=w",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Against the Gods",
+        "逆天邪神"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/235643",
+      "tmdb_id": 235643
     },
     {
       "id": "tvmaze:84430",
       "kind": "series",
       "title": "Yolanthe",
-      "original_title": "Yolanthe",
+      "original_title": "YOLANTHE",
       "year": "2025",
       "imdb": "tt33989829",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/574/1437187.jpg",
@@ -23079,13 +24362,23 @@
       "duration": 41,
       "official_site": "https://www.netflix.com/title/81759855",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Yolanthe"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/290388",
+      "tmdb_id": 290388
     },
     {
       "id": "tvmaze:95400",
       "kind": "series",
-      "title": "The Rules",
-      "original_title": "The Rules",
+      "title": "As Regras",
+      "original_title": "กฎหลังเที่ยงคืน",
       "year": "2026",
       "imdb": "tt50252733",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1624656.jpg",
@@ -23250,7 +24543,19 @@
       "duration": 48,
       "official_site": "https://www.viu.com/ott/id/articles/sinopsis-the-rules/",
       "platform": "Viu",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "As Regras",
+        "The Rules",
+        "กฎหลังเที่ยงคืน"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/330613",
+      "tmdb_id": 330613
     },
     {
       "id": "tvmaze:96391",
@@ -23417,15 +24722,28 @@
       "duration": 55,
       "official_site": "https://www.netflix.com/title/81942854",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": "pt",
+      "title_aliases": [
+        "Grifters",
+        "Rauls",
+        "Luksussvindlere",
+        "Nagypályás szélhámosok"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/336108",
+      "tmdb_id": 336108
     },
     {
       "id": "tvmaze:93005",
       "kind": "series",
-      "title": "Más allá de la sociedad",
+      "title": "Além da Sociedade",
       "original_title": "Más allá de la sociedad",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt43659288",
       "poster": null,
       "synopsis": "A história do voo 571 não terminou no dia em que os sobreviventes foram resgatados dos Andes. Para eles, e para as famílias daqueles que não retornaram, a parte mais difícil estava prestes a começar. Enquanto o silêncio reinava entre aqueles diretamente envolvidos, o resto do mundo continuou a tentar entender o que tinha acontecido através de livros, filmes e documentários. Mas como reconstruir uma vida depois de…",
       "url": "https://www.tvmaze.com/shows/93005/mas-alla-de-la-sociedad",
@@ -23464,13 +24782,25 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Além da Sociedade",
+        "Más allá de la sociedad",
+        "Beyond Society"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/330808",
+      "tmdb_id": 330808
     },
     {
       "id": "tvmaze:94865",
       "kind": "series",
-      "title": "Love on Hire",
-      "original_title": "Love on Hire",
+      "title": "Amor Sob Contrato",
+      "original_title": "รับจ้างเลิกรัก",
       "year": "2026",
       "imdb": "tt46622693",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610539.jpg",
@@ -23664,12 +24994,24 @@
       "duration": 63,
       "official_site": null,
       "platform": "WeTV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Amor Sob Contrato",
+        "Love on Hire",
+        "รับจ้างเลิกรัก"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/307826",
+      "tmdb_id": 307826
     },
     {
       "id": "tvmaze:84482",
       "kind": "series",
-      "title": "Too Hot to Handle: Italia",
+      "title": "Brincando com Fogo: Itália",
       "original_title": "Too Hot to Handle: Italia",
       "year": "2025",
       "imdb": "tt36255016",
@@ -23830,13 +25172,25 @@
       "duration": 47,
       "official_site": "https://www.netflix.com/title/81701412",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Brincando com Fogo: Itália",
+        "Too Hot to Handle: Italia",
+        "Too Hot to Handle: Italy"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/286867",
+      "tmdb_id": 286867
     },
     {
       "id": "tvmaze:94617",
       "kind": "series",
       "title": "Bride of the Barrier Master",
-      "original_title": "Bride of the Barrier Master",
+      "original_title": "結界師の一輪華",
       "year": "2027",
       "imdb": "tt43577911",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/642/1606374.jpg",
@@ -23877,7 +25231,18 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/82036677",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Bride of the Barrier Master",
+        "結界師の一輪華"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/298802",
+      "tmdb_id": 298802
     },
     {
       "id": "tvmaze:46599",
@@ -24186,15 +25551,25 @@
       "duration": 15,
       "official_site": "https://f1tv.formula1.com/page/1246/chasing-the-dream",
       "platform": "F1TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "F2: Chasing the Dream"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/96988",
+      "tmdb_id": 96988
     },
     {
       "id": "tvmaze:90145",
       "kind": "series",
-      "title": "Built in Love",
-      "original_title": "Built in Love",
+      "title": "Built In Love",
+      "original_title": "ก่อร่างสร้างเลิฟ",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt39378892",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1614232.jpg",
       "synopsis": "Soul é um arquiteto hábil. Xinxin é um mestre Feng Shui de sucesso. Quando estas duas mulheres com personalidades polares opostas são contratadas para construir uma casa juntos para os seus proprietários, uma batalha entre eles segue. Mas haverá espaço para o amor florescer?",
       "url": "https://www.tvmaze.com/shows/90145/built-in-love",
@@ -24386,15 +25761,26 @@
       "duration": 51,
       "official_site": null,
       "platform": "WeTV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Built In Love",
+        "ก่อร่างสร้างเลิฟ"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/307831",
+      "tmdb_id": 307831
     },
     {
       "id": "tvmaze:88093",
       "kind": "series",
       "title": "Lust",
-      "original_title": "Lust",
+      "original_title": "Lust ลุ่มหลง",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt38890764",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1626810.jpg",
       "synopsis": "Devido às dívidas de seu pai, Talay se encontra sob o controle de Akin, um dono de cassino que tem seu destino em suas mãos. No entanto, à medida que sua proximidade inflama intenso desejo, uma relação que começou como uma de posse total evolui para um amor do qual não há volta.",
       "url": "https://www.tvmaze.com/shows/88093/lust",
@@ -24620,12 +26006,23 @@
       "duration": null,
       "official_site": "https://www.iq.com/",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Lust",
+        "Lust ลุ่มหลง"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/305156",
+      "tmdb_id": 305156
     },
     {
       "id": "tvmaze:94213",
       "kind": "series",
-      "title": "Los secretos de la cortesana",
+      "title": "O Palácio dos Segredos",
       "original_title": "Los secretos de la cortesana",
       "year": "2027",
       "imdb": "tt37582710",
@@ -24667,12 +26064,24 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/81699491",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "O Palácio dos Segredos",
+        "Los secretos de la cortesana",
+        "The Palace of Secrets"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/296114",
+      "tmdb_id": 296114
     },
     {
       "id": "tvmaze:64284",
       "kind": "series",
-      "title": "Slumberkins",
+      "title": "Slumberkins - Fofos e Encantadores",
       "original_title": "Slumberkins",
       "year": "2022",
       "imdb": "tt21942724",
@@ -24850,7 +26259,18 @@
       "duration": 12,
       "official_site": "https://tv.apple.com/show/slumberkins/umc.cmc.4r9fjly8gp831gqkfe8ft1xrb",
       "platform": "Apple TV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Slumberkins - Fofos e Encantadores",
+        "Slumberkins"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/209130",
+      "tmdb_id": 209130
     },
     {
       "id": "tvmaze:68835",
@@ -25132,13 +26552,23 @@
       "duration": 30,
       "official_site": "https://www.youtube.com/playlist?list=PL8rSRNukjnn4GyPiGYY_wfnv03t8E131C",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Mystery Files"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/223722",
+      "tmdb_id": 223722
     },
     {
       "id": "tvmaze:89169",
       "kind": "series",
-      "title": "Under her rules",
-      "original_title": "Under her rules",
+      "title": "Under Her Rules",
+      "original_title": "ใต้เงาจันทรา",
       "year": "2026",
       "imdb": "tt40103598",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625666.jpg",
@@ -25298,7 +26728,18 @@
       "duration": 45,
       "official_site": null,
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Under Her Rules",
+        "ใต้เงาจันทรา"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/307427",
+      "tmdb_id": 307427
     },
     {
       "id": "tvmaze:90999",
@@ -26029,7 +27470,17 @@
       "duration": 23,
       "official_site": "https://nebula.tv/tomscott",
       "platform": "Nebula",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Tom Scott: England"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/316760",
+      "tmdb_id": 316760
     },
     {
       "id": "tvmaze:65139",
@@ -26298,15 +27749,28 @@
       "duration": 39,
       "official_site": null,
       "platform": "discovery+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Gränsbevakarna Sverige",
+        "Border Control: Sweden",
+        "Border Control Sweden",
+        "Határellenőrzés - Svédország"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/210062",
+      "tmdb_id": 210062
     },
     {
       "id": "tvmaze:88887",
       "kind": "series",
       "title": "Hook Your Heart",
-      "original_title": "Hook Your Heart",
+      "original_title": "ศึกวันชิงใจ",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt43709984",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625156.jpg",
       "synopsis": "Pod é um ex-campeão de boxe famoso que foi forçado a deixar o esporte depois de ser acusado de jogar um jogo e, para piorar as coisas, sua ex-esposa fugiu com todas as suas poupanças. Agora, vivendo de mãos dadas, ele trabalha como motorista de moto para sustentar sua filha. Por acaso, ele conhece Run, um jovem que uma vez sofreu de depressão por causa de seu passado difícil. Inspirado por Pod, Run consegue...",
       "url": "https://www.tvmaze.com/shows/88887/hook-your-heart",
@@ -26464,7 +27928,18 @@
       "duration": 49,
       "official_site": null,
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Hook Your Heart",
+        "ศึกวันชิงใจ"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/307899",
+      "tmdb_id": 307899
     },
     {
       "id": "tvmaze:91109",
@@ -26596,15 +28071,26 @@
       "duration": null,
       "official_site": null,
       "platform": "Disney+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Raising Chelsea",
+        "Jamie and Sophie: Raising Chelsea"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/317771",
+      "tmdb_id": 317771
     },
     {
       "id": "tvmaze:95753",
       "kind": "series",
-      "title": "Raising The Cannons",
-      "original_title": "Raising The Cannons",
+      "title": "Nick Cannon: Pai de 12",
+      "original_title": "Raising the Cannons",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt43098190",
       "poster": null,
       "synopsis": "Nick Cannon está puxando a cortina como nunca antes. Esta série mergulha profundamente após as manchetes e dentro de seu mundo intrincado: doze crianças, seis mães diferentes, uma carreira em expansão e batalhas de saúde em curso. Veja como ele navega sua selvagem, misturando família com humor, vulnerabilidade e um compromisso genuíno com o nome da família Cannon, com todo o drama sincero ao longo do caminho. É…",
       "url": "https://www.tvmaze.com/shows/95753/raising-the-cannons",
@@ -26643,7 +28129,18 @@
       "duration": 45,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Nick Cannon: Pai de 12",
+        "Raising The Cannons"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/342511",
+      "tmdb_id": 342511
     },
     {
       "id": "tvmaze:96300",
@@ -26777,7 +28274,19 @@
       "duration": null,
       "official_site": "https://www.hbomax.com/be/en/show/a6aca974-ad0a-481e-a50b-415420aeb77f",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Alice",
+        "Alice: Pioneer of Cinema",
+        "Алис: Пионер кинематографа"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/300398",
+      "tmdb_id": 300398
     },
     {
       "id": "tvmaze:96460",
@@ -26946,7 +28455,15 @@
       "duration": null,
       "official_site": null,
       "platform": "Angel Studios",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Quitters"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/96460/quitters"
     },
     {
       "id": "tvmaze:42097",
@@ -27044,7 +28561,15 @@
       "duration": 5,
       "official_site": "https://www.youtube.com/channel/UClvow1RFSyeh5CRwRB_m5sA",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Champions"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/42097/the-champions"
     },
     {
       "id": "tvmaze:73522",
@@ -27278,7 +28803,18 @@
       "duration": 24,
       "official_site": null,
       "platform": "discovery+",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": "pt",
+      "title_aliases": [
+        "Airport Brazil: Restricted Areas",
+        "Aeroporto: Área Restrita"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/103972",
+      "tmdb_id": 103972
     },
     {
       "id": "tvmaze:73611",
@@ -28199,12 +29735,23 @@
       "duration": 9,
       "official_site": "https://www.iqiyi.com/a_2b49jh3chrt.html",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Alchemy Supreme",
+        "Dan Dao Zhizun",
+        "Непревзойденный на пути алхимии",
+        "丹道至尊"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/73611/alchemy-supreme"
     },
     {
       "id": "tvmaze:96225",
       "kind": "series",
-      "title": "Sonra Gözler Görür",
+      "title": "Além do que os Olhos Veem",
       "original_title": "Sonra Gözler Görür",
       "year": "2026",
       "imdb": "tt39973316",
@@ -28365,7 +29912,19 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/82061810",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Além do que os Olhos Veem",
+        "Sonra Gözler Görür",
+        "Hide and See!"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/320759",
+      "tmdb_id": 320759
     },
     {
       "id": "tvmaze:92553",
@@ -28599,7 +30158,18 @@
       "duration": 44,
       "official_site": "https://www.gagaoolala.com/en/videos/9176/not-yours-2026",
       "platform": "GagaOOLala",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Not yours",
+        "非你之物",
+        "То, что тебе не принадлежит",
+        "Не твоё"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/92553/not-yours"
     },
     {
       "id": "tvmaze:69353",
@@ -28607,7 +30177,7 @@
       "title": "Jaget",
       "original_title": "Jaget",
       "year": "2023",
-      "imdb": null,
+      "imdb": "tt29340108",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/536/1342087.jpg",
       "synopsis": "Oito das maiores celebridades da Noruega desaparecerão do radar, enquanto os investigadores profissionais fazem tudo o que podem para encontrá-las e apanhá-las.",
       "url": "https://www.tvmaze.com/shows/69353/jaget",
@@ -28782,7 +30352,18 @@
       "duration": 51,
       "official_site": "https://play.max.com/show/bd706625-c852-4469-bac7-155e57efdb76",
       "platform": "HBO Max",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Jaget",
+        "Celebrity Hunted Norway"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/234548",
+      "tmdb_id": 234548
     },
     {
       "id": "tvmaze:76750",
@@ -29832,7 +31413,21 @@
       "duration": 11,
       "official_site": "https://www.iqiyi.com/v_1wvyqasu2no.html?vfrm=pcw_album_auto&rfr=https://shikimori.io/",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Jue Shi Zhan Hun",
+        "Peerless Battle Spirit",
+        "Peerless Fighter",
+        "绝世战魂",
+        "El espíritu de la guerra absoluta",
+        "Несравненный боевой дух",
+        "Jueshi Zhan Hun"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/76750/jue-shi-zhan-hun"
     },
     {
       "id": "tvmaze:85487",
@@ -29897,7 +31492,15 @@
       "duration": 30,
       "official_site": null,
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Batman Exordium"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/85487/batman-exordium"
     },
     {
       "id": "tvmaze:89177",
@@ -30335,15 +31938,26 @@
       "duration": 44,
       "official_site": "https://www.iqiyi.com/a_1if5dqx9ksd.html",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Yunchu's Vengeance",
+        "Yun Chu Ling",
+        "云初令",
+        "Месть Юнь Чу"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/89177/yunchus-vengeance"
     },
     {
       "id": "tvmaze:92268",
       "kind": "series",
       "title": "Lust",
-      "original_title": "Lust",
+      "original_title": "Lust ลุ่มหลง",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt38890764",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/627/1568683.jpg",
       "synopsis": null,
       "url": "https://www.tvmaze.com/shows/92268/lust",
@@ -30569,7 +32183,18 @@
       "duration": null,
       "official_site": "https://www.iq.com/album/lust-2026-i4ta39vlqx?lang=en_us",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Lust",
+        "Lust ลุ่มหลง"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/305156",
+      "tmdb_id": 305156
     },
     {
       "id": "tvmaze:92689",
@@ -30803,7 +32428,16 @@
       "duration": 49,
       "official_site": "https://www.iq.com/play/my-secret-boyfriends-2026-1ybrgtlet0l",
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "My Secret Boyfriends",
+        "แฟนลับ ครับผม"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/92689/my-secret-boyfriends"
     },
     {
       "id": "tvmaze:94526",
@@ -31037,7 +32671,18 @@
       "duration": null,
       "official_site": "https://wetv.vip/en/album/0e9mesqxeis8q8y",
       "platform": "GagaOOLala",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Double Shuffle",
+        "SHIN JI: Double Shuffle",
+        "Shinji: Double Shuffle",
+        "心機"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/94526/double-shuffle"
     },
     {
       "id": "tvmaze:94964",
@@ -31237,7 +32882,16 @@
       "duration": 53,
       "official_site": null,
       "platform": "WeTV",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Chemistry",
+        "จ๊าบเจน"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/94964/the-chemistry"
     },
     {
       "id": "tvmaze:94966",
@@ -31301,7 +32955,15 @@
       "duration": 30,
       "official_site": "https://celebrityscares.com/",
       "platform": "YouTube",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Celebrity Scares"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/94966/celebrity-scares"
     },
     {
       "id": "tvmaze:95159",
@@ -31535,15 +33197,25 @@
       "duration": 20,
       "official_site": "https://www.gagaoolala.com/en/videos/9567/tamed-2026",
       "platform": "GagaOOLala",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Tamed",
+        "Xun Yang Shou Ze",
+        "驯养守则"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/95159/tamed"
     },
     {
       "id": "tvmaze:95205",
       "kind": "series",
       "title": "Love Bound",
-      "original_title": "Love Bound",
+      "original_title": "รักนี้ตีตรา",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt49388025",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1620939.jpg",
       "synopsis": "Cracks à espera do dia em que finalmente se partiram. Três caminhos de amor, cada um marcado por rótulos. Um amor que começou como um raio de luz... mas foi partido por feridas do passado. Um amor puro pronto para proteger e curar um coração partido. Um amor que se sente como um grilhão, entregando o coração completamente ao poder do verdadeiro amor.",
       "url": "https://www.tvmaze.com/shows/95205/love-bound",
@@ -31701,7 +33373,18 @@
       "duration": null,
       "official_site": null,
       "platform": "iQIYI",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Love Bound",
+        "รักนี้ตีตรา"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/303533",
+      "tmdb_id": 303533
     },
     {
       "id": "tvmaze:95285",
@@ -31935,15 +33618,26 @@
       "duration": null,
       "official_site": "https://www.gagaoolala.com/en/videos/9691/my-rival-and-me-2026",
       "platform": "GagaOOLala",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "My Rival & Me",
+        "Dui Jia He Wo",
+        "My Rival and Me",
+        "对家和我"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/95285/my-rival-me"
     },
     {
       "id": "tvmaze:95848",
       "kind": "series",
       "title": "The Scent of Karma",
-      "original_title": "The Scent of Karma",
+      "original_title": "岁岁沉香",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt95079544",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1632305.jpg",
       "synopsis": "Um ídolo popular da boy band, Yu Cheng, sofre uma lesão grave em um acidente e procura tratamento de Zhao Jin An, um médico misterioso e reservado. À medida que se aproximam, o romance começa a florescer. Mas Zhao Jin Um refúgio é um segredo chocante: vive há milhares de anos, e quem se apaixona por ele está condenado a sofrer um terrível infortúnio! Como segredos de suas vidas passadas vêm à luz, Yu Cheng...",
       "url": "https://www.tvmaze.com/shows/95848/the-scent-of-karma",
@@ -32169,7 +33863,18 @@
       "duration": null,
       "official_site": "http://www.gagaoolala.com/en/videos/10009/the-scent-of-karma-2026",
       "platform": "GagaOOLala",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Scent of Karma",
+        "岁岁沉香"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/342135",
+      "tmdb_id": 342135
     },
     {
       "id": "tvmaze:96140",
@@ -32407,7 +34112,19 @@
       "duration": 30,
       "official_site": "https://www.viki.com/tv/41866c-our-first-love#episodes",
       "platform": "Viki",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Our first love",
+        "Ying Sun",
+        "Ying Sun Nian Guang",
+        "樱笋",
+        "櫻等"
+      ],
+      "title_priority": 20,
+      "title_localized": false,
+      "title_source": "TVmaze",
+      "title_source_url": "https://www.tvmaze.com/shows/96140/our-first-love"
     },
     {
       "id": "tvmaze:96169",
@@ -32573,15 +34290,26 @@
       "duration": null,
       "official_site": null,
       "platform": "Prime Video",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Eşref Tek",
+        "Esref Tek"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/337372",
+      "tmdb_id": 337372
     },
     {
       "id": "tvmaze:96206",
       "kind": "series",
       "title": "Hate Me Love Me",
-      "original_title": "Hate Me Love Me",
+      "original_title": "刺灯",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt53159268",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635631.jpg",
       "synopsis": "Chu Ci, um engenheiro brilhante assombrado por uma rixa de sangue, encontra-se preso sob o domínio obsessivo do poderoso e volátil Han Yue. Enquanto Han Yue o aprisiona no aperto de seu amor torcido, Chu Ci arrisca tudo para caçar seus inimigos. À medida que o romance e o ódio se aproximam, quem poderá ver seus desejos cumpridos?",
       "url": "https://www.tvmaze.com/shows/96206/hate-me-love-me",
@@ -32875,12 +34603,23 @@
       "duration": null,
       "official_site": "http://www.gagaoolala.com/en/videos/10284/hate-me-love-me-2026",
       "platform": "GagaOOLala",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Hate Me Love Me",
+        "刺灯"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/319022",
+      "tmdb_id": 319022
     },
     {
       "id": "tvmaze:96230",
       "kind": "series",
-      "title": "Love Is Blind: South Africa",
+      "title": "Casamento às Cegas: África do Sul",
       "original_title": "Love Is Blind: South Africa",
       "year": "2026",
       "imdb": "tt51383874",
@@ -33063,12 +34802,24 @@
       "duration": 50,
       "official_site": "https://www.netflix.com/title/81717936",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Casamento às Cegas: África do Sul",
+        "Love Is Blind: South Africa",
+        "Love is Blind: África do Sul"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/334629",
+      "tmdb_id": 334629
     },
     {
       "id": "tvmaze:96267",
       "kind": "series",
-      "title": "Mark Rober's SCHOOLED!",
+      "title": "Mark Rober: Escola de Inventores",
       "original_title": "Mark Rober's SCHOOLED!",
       "year": "2027",
       "imdb": "tt37961042",
@@ -33246,7 +34997,18 @@
       "duration": null,
       "official_site": "https://www.netflix.com/title/83078444 ",
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "Mark Rober: Escola de Inventores",
+        "Mark Rober's SCHOOLED!"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/344580",
+      "tmdb_id": 344580
     },
     {
       "id": "tvmaze:96445",
@@ -33293,12 +35055,22 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "The Body at the Mansion"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/345316",
+      "tmdb_id": 345316
     },
     {
       "id": "tvmaze:96495",
       "kind": "series",
-      "title": "En el círculo del asesino",
+      "title": "No Círculo do Assassino",
       "original_title": "En el círculo del asesino",
       "year": "2027",
       "imdb": "tt38754060",
@@ -33442,7 +35214,19 @@
       "duration": null,
       "official_site": null,
       "platform": "Netflix",
-      "platform_region": "GLOBAL"
+      "platform_region": "GLOBAL",
+      "original_language": null,
+      "title_aliases": [
+        "No Círculo do Assassino",
+        "En el círculo del asesino",
+        "Echoes of a Killer"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/303506",
+      "tmdb_id": 303506
     }
   ],
   "changes": []

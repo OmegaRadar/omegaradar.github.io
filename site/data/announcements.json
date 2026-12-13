@@ -5,10 +5,10 @@
     {
       "id": "bootstrap:duna3",
       "kind": "movie",
-      "title": "Duna - Parte 3",
-      "original_title": "Dune - Part Three",
+      "title": "Duna: Parte Três",
+      "original_title": "Dune: Part Three",
       "year": "2026",
-      "imdb": null,
+      "imdb": "tt31378509",
       "poster": null,
       "synopsis": null,
       "url": "https://www.filmeb.com.br/calendario-de-estreias?field_estreia_data_estreia_value%5Bmax%5D%5Bdate%5D=2026-12-31&field_estreia_data_estreia_value%5Bmin%5D%5Bdate%5D=2026-12-07&tp=m",
@@ -50,7 +50,21 @@
         }
       ],
       "seasons": [],
-      "availability": []
+      "availability": [],
+      "title_aliases": [
+        "Duna: Parte Três",
+        "Duna - Parte 3",
+        "Dune - Part Three",
+        "Dune: Part Three",
+        "Duna 3",
+        "Duna: Parte 3"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1170608",
+      "tmdb_id": 1170608
     },
     {
       "id": "bootstrap:malutatu",
