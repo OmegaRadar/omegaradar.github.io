@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-12T23:19:21+00:00",
+  "updated_at": "2026-12-13T12:33:24+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -38,7 +38,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "announced_at": "2026-12-12",
       "title_localized": false
     },
@@ -71,7 +71,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false
     },
@@ -104,7 +104,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false
     },
@@ -137,7 +137,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false
     },
@@ -170,7 +170,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false
     },
@@ -203,7 +203,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "announced_at": "2026-12-11",
       "title_localized": false
     },
@@ -238,6 +238,39 @@
       "trailer": null,
       "checked_at": "2026-12-12T23:19:21+00:00",
       "announced_at": "2026-12-10",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:a9b583e352a87f30ca",
+      "kind": "series",
+      "title": "Matsurika Kanriden",
+      "original_title": "Matsurika Kanriden",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-01-05",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-13T12:33:24+00:00",
+      "announced_at": "2026-12-13",
       "title_localized": false
     }
   ],

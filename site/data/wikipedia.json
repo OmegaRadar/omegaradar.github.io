@@ -1,6 +1,6 @@
 {
   "source": "wikipedia",
-  "updated_at": "2026-12-12T23:19:21+00:00",
+  "updated_at": "2026-12-13T12:33:24+00:00",
   "items": [
     {
       "id": "wikipedia:6d8f78b1fda5154d54",
@@ -28,7 +28,18 @@
           "kind": "release",
           "date": "2026-11-13",
           "precision": "day",
-          "region": "CA",
+          "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136650058",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-13",
+          "precision": "day",
+          "region": null,
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -72,62 +83,7 @@
           "kind": "release",
           "date": "2026-11-13",
           "precision": "day",
-          "region": null,
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136650058",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "US",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136650058",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": "DE",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136650058",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": "BR",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136650058",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": null,
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136650058",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": "IT",
+          "region": "CA",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -141,7 +97,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Ebenezer (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q136650058",
       "wikidata_refreshed": true
@@ -181,28 +137,6 @@
         },
         {
           "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": "DE",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q134520822",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": "IT",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q134520822",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
           "date": "2026-11-19",
           "precision": "day",
           "region": null,
@@ -219,7 +153,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "How to Rob a Bank (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q134520822",
       "wikidata_refreshed": true
@@ -264,7 +198,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Paper Tiger (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q134708172",
       "wikidata_refreshed": true
@@ -309,7 +243,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Heartland (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136757568",
       "wikidata_refreshed": true
@@ -354,7 +288,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Quarter (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q141859647",
       "wikidata_refreshed": true
@@ -388,7 +322,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -420,7 +354,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -463,7 +397,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Madden (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q129913280",
       "wikidata_refreshed": true
@@ -508,7 +442,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Guarding Stars",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q141189422",
       "wikidata_refreshed": true
@@ -542,7 +476,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -571,7 +505,7 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": "AU",
+          "region": "KR",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -582,7 +516,40 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": "BR",
+          "region": "IN",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140324214",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-20",
+          "precision": "day",
+          "region": "PT",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140324214",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-20",
+          "precision": "day",
+          "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140324214",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-20",
+          "precision": "day",
+          "region": "DE",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -604,7 +571,29 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": "JP",
+          "region": "FR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140324214",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-20",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140324214",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-20",
+          "precision": "day",
+          "region": "AU",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -616,6 +605,17 @@
           "date": "2026-11-20",
           "precision": "day",
           "region": "IT",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140324214",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-20",
+          "precision": "day",
+          "region": "JP",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -648,7 +648,7 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": null,
+          "region": "ES",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -670,73 +670,7 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": "ES",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140324214",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-20",
-          "precision": "day",
-          "region": "US",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140324214",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-20",
-          "precision": "day",
-          "region": "FR",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140324214",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-20",
-          "precision": "day",
-          "region": "KR",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140324214",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-20",
-          "precision": "day",
-          "region": "DE",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140324214",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-20",
-          "precision": "day",
-          "region": "IN",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q140324214",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-20",
-          "precision": "day",
-          "region": "PT",
+          "region": "BR",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -750,7 +684,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Steps (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140324214",
       "wikidata_refreshed": true
@@ -839,7 +773,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Elsinore (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q137722359",
       "wikidata_refreshed": true
@@ -881,7 +815,7 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": null,
+          "region": "US",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -892,7 +826,7 @@
           "kind": "release",
           "date": "2026-11-20",
           "precision": "day",
-          "region": "US",
+          "region": null,
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -917,7 +851,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Josephine (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q128502486",
       "wikidata_refreshed": true
@@ -962,7 +896,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Best Pancakes in the County",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q137924164",
       "wikidata_refreshed": true
@@ -996,7 +930,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Hoba",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q141830502",
       "wikidata_refreshed": true
@@ -1030,7 +964,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "After This Death",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q131842154",
       "wikidata_refreshed": true
@@ -1061,6 +995,17 @@
           "kind": "release",
           "date": "2026-11-23",
           "precision": "day",
+          "region": "IN",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138571733",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-23",
+          "precision": "day",
           "region": "US",
           "status": "prevista",
           "provider": null,
@@ -1078,17 +1023,6 @@
           "source": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q138571733",
           "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-23",
-          "precision": "day",
-          "region": "IN",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q138571733",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
         }
       ],
       "seasons": [],
@@ -1097,7 +1031,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Clashing Through the Snow",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138571733",
       "wikidata_refreshed": true
@@ -1131,7 +1065,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "California Scenario",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138027974",
       "wikidata_refreshed": true
@@ -1162,7 +1096,7 @@
           "kind": "release",
           "date": "2026-11-25",
           "precision": "day",
-          "region": "IT",
+          "region": "US",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -1173,18 +1107,7 @@
           "kind": "release",
           "date": "2026-11-25",
           "precision": "day",
-          "region": "US",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q135713425",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-26",
-          "precision": "day",
-          "region": "DE",
+          "region": "IT",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -1201,6 +1124,17 @@
           "source": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q135713425",
           "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-26",
+          "precision": "day",
+          "region": "DE",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135713425",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
         }
       ],
       "seasons": [],
@@ -1209,7 +1143,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Focker In-Law",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q135713425",
       "wikidata_refreshed": true
@@ -1235,17 +1169,6 @@
           "source": "Wikipédia",
           "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_2026",
           "note": "Lista de filmes americanos; a tabela não garante país ou modalidade de estreia."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-12",
-          "precision": "day",
-          "region": null,
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q136027913",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
         },
         {
           "kind": "release",
@@ -1287,7 +1210,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Hexed (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q136027913",
       "wikidata_refreshed": true
@@ -1329,6 +1252,17 @@
           "kind": "release",
           "date": "2026-11-25",
           "precision": "day",
+          "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134236545",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-25",
+          "precision": "day",
           "region": null,
           "status": "prevista",
           "provider": null,
@@ -1341,17 +1275,6 @@
           "date": "2026-11-25",
           "precision": "day",
           "region": "CA",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q134236545",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-11-25",
-          "precision": "day",
-          "region": "US",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -1376,7 +1299,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Further Mis-Adventures of Cliff Booth",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q134236545",
       "wikidata_refreshed": true
@@ -1421,7 +1344,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Way of the Warrior Kid",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q129814796",
       "wikidata_refreshed": true
@@ -1466,7 +1389,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Hershey (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q134545992",
       "wikidata_refreshed": true
@@ -1500,7 +1423,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Tangles",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q139595112",
       "wikidata_refreshed": true
@@ -1534,7 +1457,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -1577,7 +1500,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Man with the Bag (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q129998561",
       "wikidata_refreshed": true
@@ -1622,7 +1545,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "In a Holidaze",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q141967110",
       "wikidata_refreshed": true
@@ -1689,7 +1612,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Violent Night 2",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136108814",
       "wikidata_refreshed": true
@@ -1756,7 +1679,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Behemoth!",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q136706560",
       "wikidata_refreshed": true
@@ -1823,7 +1746,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Ray Gunn",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q126722991",
       "wikidata_refreshed": true
@@ -1857,7 +1780,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -1900,7 +1823,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Above the Below",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q125822675",
       "wikidata_refreshed": true
@@ -1945,7 +1868,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Gallerist (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q131381634",
       "wikidata_refreshed": true
@@ -2012,7 +1935,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "November 1963 (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q132168877",
       "wikidata_refreshed": true
@@ -2046,7 +1969,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Eternal Return (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q123822933",
       "wikidata_refreshed": true
@@ -2080,7 +2003,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Flavia (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q130753382",
       "wikidata_refreshed": true
@@ -2114,7 +2037,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Friend's House Is Here",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q137380440",
       "wikidata_refreshed": true
@@ -2148,7 +2071,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2180,7 +2103,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2212,7 +2135,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2266,7 +2189,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Debut (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q133885802",
       "wikidata_refreshed": true
@@ -2300,7 +2223,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2343,7 +2266,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Bad Day (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136410908",
       "wikidata_refreshed": true
@@ -2377,7 +2300,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Killing Castro (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q124176771",
       "wikidata_refreshed": true
@@ -2430,7 +2353,7 @@
           "kind": "release",
           "date": "2027-01-08",
           "precision": "day",
-          "region": null,
+          "region": "US",
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -2441,7 +2364,7 @@
           "kind": "release",
           "date": "2027-01-08",
           "precision": "day",
-          "region": "US",
+          "region": null,
           "status": "prevista",
           "provider": null,
           "source": "Wikidata",
@@ -2455,7 +2378,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Ink (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q136391219",
       "wikidata_refreshed": true
@@ -2489,7 +2412,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Bedford Park (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q137380439",
       "wikidata_refreshed": true
@@ -2523,7 +2446,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Give Me Some Sugah",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140736382",
       "wikidata_refreshed": true
@@ -2557,7 +2480,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2589,7 +2512,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2632,7 +2555,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Clarissa (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q138029709",
       "wikidata_refreshed": true
@@ -2674,17 +2597,6 @@
           "kind": "release",
           "date": "2026-12-23",
           "precision": "day",
-          "region": "CA",
-          "status": "prevista",
-          "provider": null,
-          "source": "Wikidata",
-          "url": "https://www.wikidata.org/wiki/Q128809323",
-          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
-        },
-        {
-          "kind": "release",
-          "date": "2026-12-23",
-          "precision": "day",
           "region": null,
           "status": "prevista",
           "provider": null,
@@ -2702,6 +2614,17 @@
           "source": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q128809323",
           "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        },
+        {
+          "kind": "release",
+          "date": "2026-12-23",
+          "precision": "day",
+          "region": "CA",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q128809323",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
         }
       ],
       "seasons": [],
@@ -2710,7 +2633,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Angry Birds Movie 3",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q128809323",
       "wikidata_refreshed": true
@@ -2744,7 +2667,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -2809,7 +2732,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Werwulf",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q131853471",
       "wikidata_refreshed": true
@@ -2865,7 +2788,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Mr. Irrelevant (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q134272423",
       "wikidata_refreshed": true
@@ -2910,7 +2833,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Artificial (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q135267913",
       "wikidata_refreshed": true
@@ -2944,7 +2867,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Beneath the Blue Suburban Skies",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q98079207",
       "wikidata_refreshed": true
@@ -2989,7 +2912,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Pendulum (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q134114137",
       "wikidata_refreshed": true
@@ -3034,7 +2957,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "You Deserve Each Other",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q135438797",
       "wikidata_refreshed": true
@@ -3068,7 +2991,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Hurricanna",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q139881325",
       "wikidata_refreshed": true
@@ -3113,7 +3036,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Liberation (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q135454893",
       "wikidata_refreshed": true
@@ -3147,7 +3070,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Billy Knight (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q135854313",
       "wikidata_refreshed": true
@@ -3181,7 +3104,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Ugly Cry (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138029708",
       "wikidata_refreshed": true
@@ -3226,7 +3149,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Children of Blood and Bone (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q131854232",
       "wikidata_refreshed": true
@@ -3282,7 +3205,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Beekeeper 2",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q133728937",
       "wikidata_refreshed": true
@@ -3338,7 +3261,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "River (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140930836",
       "wikidata_refreshed": true
@@ -3383,7 +3306,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Painter (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136656975",
       "wikidata_refreshed": true
@@ -3428,7 +3351,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Take (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136231215",
       "wikidata_refreshed": true
@@ -3462,7 +3385,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "American Dollhouse",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138675653",
       "wikidata_refreshed": true
@@ -3496,7 +3419,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Lords of War",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q124370538",
       "wikidata_refreshed": true
@@ -3541,7 +3464,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Air Bud Returns",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136505092",
       "wikidata_refreshed": true
@@ -3586,7 +3509,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Third Parent",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q133142226",
       "wikidata_refreshed": true
@@ -3631,7 +3554,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Imposters (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q139822839",
       "wikidata_refreshed": true
@@ -3665,7 +3588,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Panic",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q130012915",
       "wikidata_refreshed": true
@@ -3710,7 +3633,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Imaginal Disk (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140050460",
       "wikidata_refreshed": true
@@ -3755,7 +3678,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Rescue (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140479326",
       "wikidata_refreshed": true
@@ -3800,7 +3723,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Slayground (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136547121",
       "wikidata_refreshed": true
@@ -3834,7 +3757,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Just Picture It",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136391113",
       "wikidata_refreshed": true
@@ -3879,7 +3802,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Drag (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138035674",
       "wikidata_refreshed": true
@@ -3913,7 +3836,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Visitation (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q127602136",
       "wikidata_refreshed": true
@@ -3947,7 +3870,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -3979,7 +3902,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4011,7 +3934,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4065,7 +3988,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Remain (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q134979717",
       "wikidata_refreshed": true
@@ -4121,7 +4044,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Comeback King",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q139005148",
       "wikidata_refreshed": true
@@ -4166,7 +4089,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Karōshi (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136232098",
       "wikidata_refreshed": true
@@ -4211,7 +4134,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Lice (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136457081",
       "wikidata_refreshed": true
@@ -4245,7 +4168,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4277,7 +4200,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Wishful Thinking (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136410909",
       "wikidata_refreshed": true
@@ -4311,7 +4234,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "If You Should Leave Before Me",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q135418368",
       "wikidata_refreshed": true
@@ -4345,7 +4268,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4399,7 +4322,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Wife & Dog",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q131179858",
       "wikidata_refreshed": true
@@ -4444,7 +4367,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Fight for '84",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136650053",
       "wikidata_refreshed": true
@@ -4478,7 +4401,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Babies (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q137380437",
       "wikidata_refreshed": true
@@ -4523,7 +4446,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Mark (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q142308825",
       "wikidata_refreshed": true
@@ -4568,7 +4491,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Revenge of La Llorona",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136466276",
       "wikidata_refreshed": true
@@ -4602,7 +4525,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4634,7 +4557,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4677,7 +4600,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Gatto (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q135001892",
       "wikidata_refreshed": true
@@ -4722,7 +4645,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Thomas Crown Affair (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q133816458",
       "wikidata_refreshed": true
@@ -4756,7 +4679,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4788,7 +4711,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4820,7 +4743,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Basic (2026 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138029710",
       "wikidata_refreshed": true
@@ -4865,7 +4788,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Sonic the Hedgehog 4 (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q131495871",
       "wikidata_refreshed": true
@@ -4921,7 +4844,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Nightingale (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q58313648",
       "wikidata_refreshed": true
@@ -4955,7 +4878,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -4998,7 +4921,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Day Drinker",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q132127467",
       "wikidata_refreshed": true
@@ -5032,7 +4955,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Saviors",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q133397108",
       "wikidata_refreshed": true
@@ -5077,7 +5000,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Road House 2 (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136673075",
       "wikidata_refreshed": true
@@ -5111,7 +5034,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Surgeon (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q141162720",
       "wikidata_refreshed": true
@@ -5156,7 +5079,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Play House (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q141682665",
       "wikidata_refreshed": true
@@ -5201,7 +5124,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Romy and Michele 2",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140135859",
       "wikidata_refreshed": true
@@ -5257,7 +5180,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Panic Carefully",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q131902398",
       "wikidata_refreshed": true
@@ -5291,7 +5214,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -5334,7 +5257,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Not Alone (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q140313972",
       "wikidata_refreshed": true
@@ -5368,7 +5291,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Monitor (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q139382195",
       "wikidata_refreshed": true
@@ -5402,7 +5325,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Chasing Summer (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q137396621",
       "wikidata_refreshed": true
@@ -5436,7 +5359,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -5479,7 +5402,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "A Place in Hell",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q134612329",
       "wikidata_refreshed": true
@@ -5513,7 +5436,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Family Movie",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q138328419",
       "wikidata_refreshed": true
@@ -5558,7 +5481,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Legend of Zelda (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q123367920",
       "wikidata_refreshed": true
@@ -5592,7 +5515,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "One Second After (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q136301654",
       "wikidata_refreshed": true
@@ -5637,7 +5560,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Voltron (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q131425410",
       "wikidata_refreshed": true
@@ -5671,7 +5594,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -5714,7 +5637,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Beach Read (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140135853",
       "wikidata_refreshed": true
@@ -5759,7 +5682,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Anything but Ghosts",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": true,
       "wikidata_id": "Q138638507",
       "wikidata_refreshed": true
@@ -5804,7 +5727,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "F.A.S.T. (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q135755712",
       "wikidata_refreshed": true
@@ -5849,7 +5772,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Bad Fairies",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q127984209",
       "wikidata_refreshed": true
@@ -5905,7 +5828,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "The Catch (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140796990",
       "wikidata_refreshed": true
@@ -5939,7 +5862,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Recluse (film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q139547633",
       "wikidata_refreshed": true
@@ -5973,7 +5896,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false
     },
     {
@@ -6016,7 +5939,7 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "John Rambo (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q135824027",
       "wikidata_refreshed": true
@@ -6061,11 +5984,107 @@
       "duration": null,
       "trailer": null,
       "wiki_title": "Skeletons (2027 film)",
-      "checked_at": "2026-12-12T23:19:21+00:00",
+      "checked_at": "2026-12-13T12:33:24+00:00",
       "title_localized": false,
       "wikidata_id": "Q140358148",
       "wikidata_refreshed": true
+    },
+    {
+      "id": "wikipedia:6fb63d898f928fdb84",
+      "kind": "movie",
+      "title": "How to Train Your Dragon 2",
+      "original_title": "How to Train Your Dragon 2",
+      "year": "2027",
+      "imdb": "tt36416299",
+      "poster": null,
+      "synopsis": null,
+      "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_2027",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-06-11",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_2027",
+          "note": "Lista de filmes americanos; a tabela não garante país ou modalidade de estreia."
+        },
+        {
+          "kind": "release",
+          "date": "2027-06-11",
+          "precision": "day",
+          "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135002883",
+          "note": "Data de publicação/lançamento; cinema e streaming não discriminados."
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Wikipédia",
+      "duration": null,
+      "trailer": null,
+      "wiki_title": "How to Train Your Dragon 2 (2027 film)",
+      "checked_at": "2026-12-13T12:33:24+00:00",
+      "title_localized": false,
+      "wikidata_id": "Q135002883",
+      "wikidata_refreshed": true
+    },
+    {
+      "id": "wikipedia:7aaa9c187b0eb138e2",
+      "kind": "movie",
+      "title": "Possession",
+      "original_title": "Possession",
+      "year": "2027",
+      "imdb": "tt32605118",
+      "poster": null,
+      "synopsis": null,
+      "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_2027",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-06-11",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_2027",
+          "note": "Lista de filmes americanos; a tabela não garante país ou modalidade de estreia."
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Wikipédia",
+      "duration": null,
+      "trailer": null,
+      "wiki_title": "Possession (2027 film)",
+      "checked_at": "2026-12-13T12:33:24+00:00",
+      "title_localized": false,
+      "wikidata_id": "Q140673869",
+      "wikidata_refreshed": true
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "id": "wikipedia:6d8f78b1fda5154d54",
+      "title": "Ebenezer e os Fantasmas do Natal",
+      "event": "release:None:None:Wikidata",
+      "previous": [
+        "2026-11-12",
+        "day",
+        "prevista"
+      ],
+      "current": [
+        "2026-11-13",
+        "day",
+        "prevista"
+      ],
+      "detected_at": "2026-12-13T12:33:24+00:00"
+    }
+  ]
 }
