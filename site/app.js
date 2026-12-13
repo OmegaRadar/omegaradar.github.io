@@ -126,7 +126,17 @@ function eventMatches(e,item){
 }
 // Em "Todas as datas", destacar a próxima data, depois as recentes e as indefinidas.
 const eventRank=e=>!e.date?2:eventEnd(e)>=today?0:1;
-const orderEvent=(a,b)=> ($('period').value==='all'?eventRank(a)-eventRank(b):0)||(a.region==='BR'?0:1)-(b.region==='BR'?0:1)||(a.date||'9999').localeCompare(b.date||'9999')||(a.time_br||'99:99').localeCompare(b.time_br||'99:99');
+const regionRank=e=>e.region==='BR'?0:1;
+const compareDate=(a,b)=>(a.date||'9999').localeCompare(b.date||'9999');
+function orderEvent(a,b){
+ const periodOrder=$('period').value==='all'?eventRank(a)-eventRank(b):0;
+ const dateOrder=compareDate(a,b);
+ const regionOrder=regionRank(a)-regionRank(b);
+ // As opções "Todas" incluem exatamente os mesmos títulos. Só a ordem muda.
+ // Na ordem cronológica, Brasil desempata datas iguais.
+ const priority=$('region').value==='br_first'?regionOrder||dateOrder:dateOrder||regionOrder;
+ return periodOrder||priority||(a.time_br||'99:99').localeCompare(b.time_br||'99:99');
+}
 function isFav(x){return favorites.has(x.id)||x.linked.some(id=>favorites.has(id))}
 function toggleFav(x){if(isFav(x)){for(const id of x.linked)favorites.delete(id);favorites.delete(x.id)}else favorites.add(x.id);try{localStorage.setItem('omegaradar-favorites',JSON.stringify([...favorites]))}catch{}}
 function filtered(){
