@@ -1,6 +1,6 @@
 {
   "source": "tmdb",
-  "updated_at": "2026-12-13T18:40:40+00:00",
+  "updated_at": "2026-12-14T07:49:31+00:00",
   "items": [
     {
       "id": "tmdb:movie:11",
@@ -1111,77 +1111,6 @@
       "title_localized": true,
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/67612",
-      "tracked": false
-    },
-    {
-      "id": "tmdb:movie:299534",
-      "kind": "movie",
-      "title": "Vingadores: Ultimato",
-      "original_title": "Avengers: Endgame",
-      "year": "2019",
-      "imdb": "tt4154796",
-      "poster": "https://image.tmdb.org/t/p/w342/q6725aR8Zs4IwGMXzZT8aC8lh41.jpg",
-      "synopsis": "Após os eventos devastadores de \"Vingadores: Guerra Infinita\", o universo está em ruínas devido aos esforços do Titã Louco, Thanos. Com a ajuda de aliados remanescentes, os Vingadores devem se reunir mais uma vez a fim de desfazer as ações de Thanos e restaurar a ordem no universo de uma vez por todas, não importando as consequências.",
-      "url": "https://www.themoviedb.org/movie/299534",
-      "releases": [
-        {
-          "kind": "cinema",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/299534"
-        },
-        {
-          "kind": "digital",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "BR",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/299534",
-          "release_slot": "recent"
-        },
-        {
-          "kind": "streaming",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/299534"
-        }
-      ],
-      "seasons": [],
-      "availability": [
-        {
-          "name": "Disney Plus",
-          "mode": "Assinatura",
-          "region": "BR",
-          "url": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=BR",
-          "source": "JustWatch via TMDB"
-        }
-      ],
-      "source": "TMDB",
-      "summary_original": "Após os eventos devastadores de \"Vingadores: Guerra Infinita\", o universo está em ruínas devido aos esforços do Titã Louco, Thanos. Com a ajuda de aliados remanescentes, os Vingadores devem se reunir mais uma vez a fim de desfazer as ações de Thanos e restaurar a ordem no universo de uma vez por todas, não importando as consequências.",
-      "duration": 181,
-      "trailer": "https://www.youtube.com/watch?v=HiAzj9HZQnE",
-      "tmdb_id": 299534,
-      "title_aliases": [
-        "Vingadores: Ultimato",
-        "Avengers: Endgame",
-        "Vingadores: Ultimato Encore",
-        "Vingadores: Endgame"
-      ],
-      "original_title_verified": true,
-      "title_priority": 100,
-      "title_localized": true,
-      "title_source": "TMDB",
-      "title_source_url": "https://www.themoviedb.org/movie/299534",
       "tracked": false
     },
     {
@@ -4577,7 +4506,7 @@
       "original_title": "Lords of War",
       "year": "2027",
       "imdb": "tt27706987",
-      "poster": "https://image.tmdb.org/t/p/w342/66mWiwl4sbg0mV0sxdR7XV5oUOw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jwQhMsRwZcCEqNZcnrTmUZect3u.jpg",
       "synopsis": "Yuri Orlov, o traficante de armas mais famoso do mundo, descobre que tem um filho, Anton, que está tentando superar o pai ao montar um exército de mercenários para lutar nos conflitos do Oriente Médio dos Estados Unidos, desencadeando uma rivalidade entre pai e filho.",
       "url": "https://www.themoviedb.org/movie/1124006",
       "releases": [
@@ -8834,17 +8763,6 @@
       "releases": [
         {
           "kind": "cinema",
-          "date": "2026-12-06",
-          "precision": "day",
-          "region": "US",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1300926",
-          "release_slot": "recent"
-        },
-        {
-          "kind": "cinema",
           "date": "2027-01-01",
           "precision": "day",
           "region": "BR",
@@ -11513,6 +11431,77 @@
       "tracked": false
     },
     {
+      "id": "tmdb:movie:1386618",
+      "kind": "movie",
+      "title": "Pantera Negra 3",
+      "original_title": "Black Panther 3",
+      "year": "2028",
+      "imdb": "tt37884905",
+      "poster": "https://image.tmdb.org/t/p/w342/s8geRIEfj9llCrDsoswPakk3r7j.jpg",
+      "synopsis": "O filho de T'Challa, T'Challa, atinge a maioridade com os olhos postos na coroa de Wakanda.",
+      "url": "https://www.themoviedb.org/movie/1386618",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2028-12-13",
+          "precision": "day",
+          "region": "FR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1386618",
+          "release_slot": "upcoming"
+        },
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1386618"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1386618"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1386618"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": null,
+      "duration": null,
+      "trailer": null,
+      "tmdb_id": 1386618,
+      "title_aliases": [
+        "Pantera Negra 3",
+        "Black Panther 3"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1386618",
+      "tracked": false
+    },
+    {
       "id": "tmdb:movie:1388496",
       "kind": "movie",
       "title": "Grandgear",
@@ -11590,7 +11579,7 @@
       "original_title": "Batman: Knightfall Part 2: Knightquest",
       "year": "2026",
       "imdb": "tt38807532",
-      "poster": "https://image.tmdb.org/t/p/w342/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
       "synopsis": "Batman jaz destroçado às mãos do vilão e mente brilhante Bane. Com Bruce Wayne paralisado da cintura para baixo e incapaz de continuar como Batman, tem de ser escolhido um novo sucessor para defender Gotham City. Jean-Paul Valley, o homem também conhecido como Azrael, tem de assumir o manto de Batman. Mas serão os seus métodos mais violentos suficientes para travar Bane?",
       "url": "https://www.themoviedb.org/movie/1389765",
       "releases": [
@@ -12037,7 +12026,7 @@
       "original_title": "Clayface",
       "year": "2026",
       "imdb": "tt34890576",
-      "poster": "https://image.tmdb.org/t/p/w342/fkZHzhSdw7Du19Uju2pHgTVUAJB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
       "synopsis": "A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, explorando a perda da identidade e da humanidade, o amor corrosivo e o lado sombrio da ambição científica.",
       "url": "https://www.themoviedb.org/movie/1400940",
       "releases": [
@@ -12763,83 +12752,6 @@
       "title_localized": false,
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/1417668",
-      "tracked": false
-    },
-    {
-      "id": "tmdb:movie:1418709",
-      "kind": "movie",
-      "title": "Porrada",
-      "original_title": "Bagarre",
-      "year": "2026",
-      "imdb": "tt34724686",
-      "poster": "https://image.tmdb.org/t/p/w342/6pX3N0psxFMfcYEyJH7Tv8ocl66.jpg",
-      "synopsis": "Precisando de dinheiro para cuidar de sua cachorrinha, Naïm começa a trabalhar para um serviço clandestino de Marselha que resolve os problemas dos clientes na porrada.",
-      "url": "https://www.themoviedb.org/movie/1418709",
-      "releases": [
-        {
-          "kind": "cinema",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1418709"
-        },
-        {
-          "kind": "digital",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "BR",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1418709",
-          "release_slot": "recent"
-        },
-        {
-          "kind": "streaming",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1418709"
-        }
-      ],
-      "seasons": [],
-      "availability": [
-        {
-          "name": "Netflix",
-          "mode": "Assinatura",
-          "region": "BR",
-          "url": "https://www.themoviedb.org/movie/1418709-bagarre/watch?locale=BR",
-          "source": "JustWatch via TMDB"
-        },
-        {
-          "name": "Netflix Standard with Ads",
-          "mode": "Assinatura",
-          "region": "BR",
-          "url": "https://www.themoviedb.org/movie/1418709-bagarre/watch?locale=BR",
-          "source": "JustWatch via TMDB"
-        }
-      ],
-      "source": "TMDB",
-      "summary_original": "Precisando de dinheiro para cuidar de sua cachorrinha, Naïm começa a trabalhar para um serviço clandestino de Marselha que resolve os problemas dos clientes na porrada.",
-      "duration": 99,
-      "trailer": null,
-      "tmdb_id": 1418709,
-      "title_aliases": [
-        "Porrada",
-        "Bagarre",
-        "Brawlers"
-      ],
-      "original_title_verified": true,
-      "title_priority": 100,
-      "title_localized": true,
-      "title_source": "TMDB",
-      "title_source_url": "https://www.themoviedb.org/movie/1418709",
       "tracked": false
     },
     {
@@ -14244,17 +14156,6 @@
       "releases": [
         {
           "kind": "cinema",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "GB",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1458300",
-          "release_slot": "recent"
-        },
-        {
-          "kind": "cinema",
           "date": null,
           "precision": "day",
           "region": "BR",
@@ -15621,6 +15522,67 @@
       "tracked": false
     },
     {
+      "id": "tmdb:movie:1489221",
+      "kind": "movie",
+      "title": "Os Corretores",
+      "original_title": "Os Corretores",
+      "year": "2027",
+      "imdb": "tt37070510",
+      "poster": null,
+      "synopsis": "Uma mistura de humor e crítica social para explorar o mundo dos agentes imobiliários, suas ambições e dilemas, por meio da história de um casal que trabalha no ramo.",
+      "url": "https://www.themoviedb.org/movie/1489221",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-08-26",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1489221",
+          "release_slot": "upcoming"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1489221"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1489221"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": "Uma mistura de humor e crítica social para explorar o mundo dos agentes imobiliários, suas ambições e dilemas, por meio da história de um casal que trabalha no ramo.",
+      "duration": null,
+      "trailer": null,
+      "tmdb_id": 1489221,
+      "title_aliases": [
+        "Os Corretores",
+        "The Brokers"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1489221",
+      "tracked": false
+    },
+    {
       "id": "tmdb:movie:1489678",
       "kind": "movie",
       "title": "Supermax",
@@ -16293,17 +16255,6 @@
       "synopsis": "Em outubro de 1980, uma explosão de gás em uma cidade do País Basco provoca uma tragédia que abala toda a comunidade e deixa famílias marcadas pela perda. Entre as vítimas está uma criança, cuja morte transforma para sempre a vida de Mariaje, sua mãe, e Nicasio, seu avô. Enquanto tentam lidar com a ausência, os dois enfrentam a dor de maneiras diferentes e embarcam em uma jornada pessoal para encontrar algum…",
       "url": "https://www.themoviedb.org/movie/1506401",
       "releases": [
-        {
-          "kind": "cinema",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "ES",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1506401",
-          "release_slot": "recent"
-        },
         {
           "kind": "cinema",
           "date": null,
@@ -17681,89 +17632,13 @@
       "summary_language": null
     },
     {
-      "id": "tmdb:movie:1543469",
-      "kind": "movie",
-      "title": "No Coração de Nashville",
-      "original_title": "Heartland",
-      "year": "2026",
-      "imdb": "tt38213251",
-      "poster": "https://image.tmdb.org/t/p/w342/rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg",
-      "synopsis": "Misty Jones (Jessica Chastain), uma ex-estrela da música country, sai do isolamento para investigar o desaparecimento de sua sobrinha — também uma cantora country em ascensão — e precisa enfrentar seu próprio passado e o submundo sórdido de Nashville. Sua busca revela um lado obscuro da cidade, onde ninguém, nem mesmo Misty, é quem aparenta ser.",
-      "url": "https://www.themoviedb.org/movie/1543469",
-      "releases": [
-        {
-          "kind": "cinema",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1543469"
-        },
-        {
-          "kind": "digital",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "BR",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1543469",
-          "release_slot": "recent"
-        },
-        {
-          "kind": "streaming",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1543469"
-        }
-      ],
-      "seasons": [],
-      "availability": [
-        {
-          "name": "Netflix",
-          "mode": "Assinatura",
-          "region": "BR",
-          "url": "https://www.themoviedb.org/movie/1543469-heartland/watch?locale=BR",
-          "source": "JustWatch via TMDB"
-        },
-        {
-          "name": "Netflix Standard with Ads",
-          "mode": "Assinatura",
-          "region": "BR",
-          "url": "https://www.themoviedb.org/movie/1543469-heartland/watch?locale=BR",
-          "source": "JustWatch via TMDB"
-        }
-      ],
-      "source": "TMDB",
-      "summary_original": "Misty Jones (Jessica Chastain), uma ex-estrela da música country, sai do isolamento para investigar o desaparecimento de sua sobrinha — também uma cantora country em ascensão — e precisa enfrentar seu próprio passado e o submundo sórdido de Nashville. Sua busca revela um lado obscuro da cidade, onde ninguém, nem mesmo Misty, é quem aparenta ser.",
-      "duration": 113,
-      "trailer": "https://www.youtube.com/watch?v=ei80ZltAzFw",
-      "tmdb_id": 1543469,
-      "title_aliases": [
-        "No Coração de Nashville",
-        "Heartland"
-      ],
-      "original_title_verified": true,
-      "title_priority": 100,
-      "title_localized": true,
-      "title_source": "TMDB",
-      "title_source_url": "https://www.themoviedb.org/movie/1543469",
-      "tracked": false
-    },
-    {
       "id": "tmdb:movie:1544033",
       "kind": "movie",
       "title": "அசரீரி",
       "original_title": "அசரீரி",
       "year": "2027",
       "imdb": "tt38226479",
-      "poster": "https://image.tmdb.org/t/p/w342/2ZyhvKgMnMmygqMuiGqxcaZy9uv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
       "synopsis": null,
       "url": "https://www.themoviedb.org/movie/1544033",
       "releases": [
@@ -22404,77 +22279,6 @@
       "summary_language": null
     },
     {
-      "id": "tmdb:movie:1702318",
-      "kind": "movie",
-      "title": "A Very Evergreen Christmas",
-      "original_title": "A Very Evergreen Christmas",
-      "year": "2026",
-      "imdb": "tt38973069",
-      "poster": "https://image.tmdb.org/t/p/w342/zz3CDYZXXnKiBaG2mlLhcW6API1.jpg",
-      "synopsis": null,
-      "url": "https://www.themoviedb.org/movie/1702318",
-      "releases": [
-        {
-          "kind": "cinema",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1702318"
-        },
-        {
-          "kind": "digital",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1702318"
-        },
-        {
-          "kind": "release",
-          "date": "2026-12-13",
-          "precision": "day",
-          "region": null,
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1702318",
-          "note": "Data principal da fonte; região e modalidade não identificadas."
-        },
-        {
-          "kind": "streaming",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1702318"
-        }
-      ],
-      "seasons": [],
-      "availability": [],
-      "source": "TMDB",
-      "summary_original": null,
-      "duration": 84,
-      "trailer": null,
-      "tmdb_id": 1702318,
-      "title_aliases": [
-        "A Very Evergreen Christmas"
-      ],
-      "original_title_verified": true,
-      "title_priority": 50,
-      "title_localized": false,
-      "title_source": "TMDB",
-      "title_source_url": "https://www.themoviedb.org/movie/1702318",
-      "tracked": false,
-      "summary_language": null
-    },
-    {
       "id": "tmdb:movie:1705955",
       "kind": "movie",
       "title": "Папины дочки. Свадьбы не будет!",
@@ -23692,9 +23496,9 @@
         },
         {
           "kind": "cinema",
-          "date": "2026-12-13",
+          "date": "2026-12-25",
           "precision": "day",
-          "region": "IT",
+          "region": "ES",
           "status": "prevista",
           "provider": null,
           "source": "TMDB",
@@ -24928,6 +24732,77 @@
       "tracked": false
     },
     {
+      "id": "tmdb:movie:1820343",
+      "kind": "movie",
+      "title": "Jerat",
+      "original_title": "Jerat",
+      "year": "2027",
+      "imdb": "tt50770227",
+      "poster": "https://image.tmdb.org/t/p/w342/6QaouUAgXJUymUoxPuCAEnOGWWr.jpg",
+      "synopsis": null,
+      "url": "https://www.themoviedb.org/movie/1820343",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-01-28",
+          "precision": "day",
+          "region": "ID",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1820343",
+          "release_slot": "upcoming"
+        },
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1820343"
+        },
+        {
+          "kind": "digital",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1820343"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1820343"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": null,
+      "duration": null,
+      "trailer": null,
+      "tmdb_id": 1820343,
+      "title_aliases": [
+        "Jerat"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1820343",
+      "tracked": false,
+      "summary_language": null
+    },
+    {
       "id": "tmdb:movie:1820774",
       "kind": "movie",
       "title": "LAST DANCE 最後の遊戯",
@@ -24998,67 +24873,6 @@
       "title_source_url": "https://www.themoviedb.org/movie/1820774",
       "tracked": false,
       "summary_language": null
-    },
-    {
-      "id": "tmdb:movie:1821598",
-      "kind": "movie",
-      "title": "Faça-Me Rir",
-      "original_title": "Faça-Me Rir",
-      "year": "2026",
-      "imdb": null,
-      "poster": "https://image.tmdb.org/t/p/w342/5RU4hjr255LQEfKXp5XpgvMJciF.jpg",
-      "synopsis": "Acompanha a história de um velho palhaço que abre um concurso para encontrar seu substituto, mas tudo dá errado quando um dos candidatos perde o controle de suas ações.",
-      "url": "https://www.themoviedb.org/movie/1821598",
-      "releases": [
-        {
-          "kind": "cinema",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1821598"
-        },
-        {
-          "kind": "digital",
-          "date": "2026-11-13",
-          "precision": "day",
-          "region": "BR",
-          "status": "prevista",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1821598",
-          "release_slot": "recent"
-        },
-        {
-          "kind": "streaming",
-          "date": null,
-          "precision": "day",
-          "region": "BR",
-          "status": "por_definir",
-          "provider": null,
-          "source": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1821598"
-        }
-      ],
-      "seasons": [],
-      "availability": [],
-      "source": "TMDB",
-      "summary_original": "Acompanha a história de um velho palhaço que abre um concurso para encontrar seu substituto, mas tudo dá errado quando um dos candidatos perde o controle de suas ações.",
-      "duration": 62,
-      "trailer": "https://www.youtube.com/watch?v=ig2rejCs5W4",
-      "tmdb_id": 1821598,
-      "title_aliases": [
-        "Faça-Me Rir",
-        "Make Me Laugh"
-      ],
-      "original_title_verified": true,
-      "title_priority": 88,
-      "title_localized": true,
-      "title_source": "TMDB",
-      "title_source_url": "https://www.themoviedb.org/movie/1821598",
-      "tracked": false
     },
     {
       "id": "tmdb:movie:1823907",
@@ -25677,6 +25491,67 @@
       "tracked": false
     },
     {
+      "id": "tmdb:movie:1829152",
+      "kind": "movie",
+      "title": "4 Mortes / 2 Vidas",
+      "original_title": "4 Mortes / 2 Vidas",
+      "year": null,
+      "imdb": null,
+      "poster": "https://image.tmdb.org/t/p/w342/2Sku5jzYpVYbTH4U3L2nmgMS1OJ.jpg",
+      "synopsis": "Quatro pessoas que não atuam no setor audiovisual recebem a mesma provocação: filmar e captar sons com dispositivos de captação próprio a partir de suas reflexões sobre a morte existencial. Sem a presença de uma equipe técnica, roteiro e mediação direta, surgem experimentações estéticas instintivas que tomam forma após o contato do realizador com o material captado.",
+      "url": "https://www.themoviedb.org/movie/1829152",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1829152"
+        },
+        {
+          "kind": "digital",
+          "date": "2026-11-18",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1829152",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1829152"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": "Quatro pessoas que não atuam no setor audiovisual recebem a mesma provocação: filmar e captar sons com dispositivos de captação próprio a partir de suas reflexões sobre a morte existencial. Sem a presença de uma equipe técnica, roteiro e mediação direta, surgem experimentações estéticas instintivas que tomam forma após o contato do realizador com o material captado.",
+      "duration": 8,
+      "trailer": null,
+      "tmdb_id": 1829152,
+      "title_aliases": [
+        "4 Mortes / 2 Vidas",
+        "4 Deaths / 2 Lives"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1829152",
+      "tracked": false
+    },
+    {
       "id": "tmdb:movie:1829270",
       "kind": "movie",
       "title": "Chiara Ferragni: De Frente",
@@ -25755,6 +25630,66 @@
       "tracked": false
     },
     {
+      "id": "tmdb:movie:1829338",
+      "kind": "movie",
+      "title": "O Pequeno Moisés",
+      "original_title": "O Pequeno Moisés",
+      "year": "2026",
+      "imdb": null,
+      "poster": "https://image.tmdb.org/t/p/w342/bW3CMCE0NTXSv02HS6AKQwzycWM.jpg",
+      "synopsis": "Em um Egito dominado pelo medo e pela crueldade, o Faraó ordena que todos os meninos hebreus recém-nascidos sejam mortos, espalhando dor entre as famílias do povoado. Para salvar a vida de seu filho, Joquebede toma uma decisão desesperada, coloca o bebê em um cesto e o entrega ás águas do rio, confiando que Deus o conduzirá a um destino maior. Entre perseguições, medo e pequenos atos de bravura, nasce a história…",
+      "url": "https://www.themoviedb.org/movie/1829338",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1829338"
+        },
+        {
+          "kind": "digital",
+          "date": "2026-11-17",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1829338",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1829338"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": "Em um Egito dominado pelo medo e pela crueldade, o Faraó ordena que todos os meninos hebreus recém-nascidos sejam mortos, espalhando dor entre as famílias do povoado. Para salvar a vida de seu filho, Joquebede toma uma decisão desesperada, coloca o bebê em um cesto e o entrega ás águas do rio, confiando que Deus o conduzirá a um destino maior. Entre perseguições, medo e pequenos atos de bravura, nasce a história…",
+      "duration": 19,
+      "trailer": null,
+      "tmdb_id": 1829338,
+      "title_aliases": [
+        "O Pequeno Moisés"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1829338",
+      "tracked": false
+    },
+    {
       "id": "tmdb:movie:1832527",
       "kind": "movie",
       "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
@@ -25770,6 +25705,17 @@
           "date": "2026-12-13",
           "precision": "day",
           "region": "US",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1832527",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "cinema",
+          "date": "2027-01-28",
+          "precision": "day",
+          "region": "DE",
           "status": "prevista",
           "provider": null,
           "source": "TMDB",
@@ -25835,6 +25781,66 @@
       "title_source_url": "https://www.themoviedb.org/movie/1832527",
       "tracked": false,
       "summary_language": null
+    },
+    {
+      "id": "tmdb:movie:1834142",
+      "kind": "movie",
+      "title": "Madalena",
+      "original_title": "Madalena",
+      "year": "2027",
+      "imdb": null,
+      "poster": "https://image.tmdb.org/t/p/w342/zuMOBTmbwPxC9cx512cNOchj2Wx.jpg",
+      "synopsis": "Madalena é uma jovem se formando na faculdade e decide retornar para sua antiga cidade e ver velhos amigos. O que poderia dar de errado?",
+      "url": "https://www.themoviedb.org/movie/1834142",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1834142"
+        },
+        {
+          "kind": "digital",
+          "date": "2027-06-01",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1834142",
+          "release_slot": "upcoming"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1834142"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": "Madalena é uma jovem se formando na faculdade e decide retornar para sua antiga cidade e ver velhos amigos. O que poderia dar de errado?",
+      "duration": 7,
+      "trailer": null,
+      "tmdb_id": 1834142,
+      "title_aliases": [
+        "Madalena"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1834142",
+      "tracked": false
     },
     {
       "id": "tmdb:movie:1839734",
@@ -25907,6 +25913,94 @@
       "title_source_url": "https://www.themoviedb.org/movie/1839734",
       "tracked": false,
       "summary_language": null
+    },
+    {
+      "id": "tmdb:movie:1841173",
+      "kind": "movie",
+      "title": "Marcos: Outro Mundo É Possível",
+      "original_title": "Marcos: Otro mundo es posible",
+      "year": "2026",
+      "imdb": "tt50986427",
+      "poster": "https://image.tmdb.org/t/p/w342/oO93jlmD4b4pYQRQ0opdQUSr8Ni.jpg",
+      "synopsis": "Em 1994, um homem mascarado se tornou a cara do Levante Zapatista. Com o Subcomandante Marcos, este documentário explora a luta do grupo, que perdura até hoje.",
+      "url": "https://www.themoviedb.org/movie/1841173",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2026-11-27",
+          "precision": "day",
+          "region": "MX",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1841173",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1841173"
+        },
+        {
+          "kind": "digital",
+          "date": "2026-12-02",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1841173",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1841173"
+        }
+      ],
+      "seasons": [],
+      "availability": [
+        {
+          "name": "Netflix",
+          "mode": "Assinatura",
+          "region": "BR",
+          "url": "https://www.themoviedb.org/movie/1841173-marcos-otro-mundo-es-posible/watch?locale=BR",
+          "source": "JustWatch via TMDB"
+        },
+        {
+          "name": "Netflix Standard with Ads",
+          "mode": "Assinatura",
+          "region": "BR",
+          "url": "https://www.themoviedb.org/movie/1841173-marcos-otro-mundo-es-posible/watch?locale=BR",
+          "source": "JustWatch via TMDB"
+        }
+      ],
+      "source": "TMDB",
+      "summary_original": "Em 1994, um homem mascarado se tornou a cara do Levante Zapatista. Com o Subcomandante Marcos, este documentário explora a luta do grupo, que perdura até hoje.",
+      "duration": 131,
+      "trailer": null,
+      "tmdb_id": 1841173,
+      "title_aliases": [
+        "Marcos: Outro Mundo É Possível",
+        "Marcos: Otro mundo es posible",
+        "Marcos: Another World Is Possible"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1841173",
+      "tracked": false
     },
     {
       "id": "tmdb:movie:1847724",
@@ -26485,6 +26579,67 @@
       "tracked": false
     },
     {
+      "id": "tmdb:movie:1870706",
+      "kind": "movie",
+      "title": "A Existência da Inexistência",
+      "original_title": "A Existência da Inexistência",
+      "year": "2026",
+      "imdb": null,
+      "poster": "https://image.tmdb.org/t/p/w342/nBtZrGNqxWptOLv0GRrxLD0mmUC.jpg",
+      "synopsis": "Um filme experimental que explora o que de fato significa existir ou não existir. Com um homem viajando em seus vários pensamentos, enquanto tenta entender a realidade de uma forma abstrata.",
+      "url": "https://www.themoviedb.org/movie/1870706",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1870706"
+        },
+        {
+          "kind": "digital",
+          "date": "2026-12-12",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1870706",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1870706"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": "Um filme experimental que explora o que de fato significa existir ou não existir. Com um homem viajando em seus vários pensamentos, enquanto tenta entender a realidade de uma forma abstrata.",
+      "duration": 5,
+      "trailer": null,
+      "tmdb_id": 1870706,
+      "title_aliases": [
+        "A Existência da Inexistência",
+        "The Existence of Non-existence"
+      ],
+      "original_title_verified": true,
+      "title_priority": 88,
+      "title_localized": true,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1870706",
+      "tracked": false
+    },
+    {
       "id": "tmdb:movie:1873133",
       "kind": "movie",
       "title": "A Divina Comédia: Inferno",
@@ -26543,6 +26698,67 @@
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/1873133",
       "tracked": false
+    },
+    {
+      "id": "tmdb:movie:1874673",
+      "kind": "movie",
+      "title": "Amazon Music presents: J. Cole live from Johannesburg",
+      "original_title": "Amazon Music presents: J. Cole live from Johannesburg",
+      "year": "2026",
+      "imdb": null,
+      "poster": "https://image.tmdb.org/t/p/w342/jHqwFQMC0MikbSh4jfTxmxICqdL.jpg",
+      "synopsis": null,
+      "url": "https://www.themoviedb.org/movie/1874673",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1874673"
+        },
+        {
+          "kind": "digital",
+          "date": "2026-12-12",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1874673",
+          "release_slot": "recent"
+        },
+        {
+          "kind": "streaming",
+          "date": null,
+          "precision": "day",
+          "region": "BR",
+          "status": "por_definir",
+          "provider": null,
+          "source": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1874673"
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": null,
+      "duration": null,
+      "trailer": null,
+      "tmdb_id": 1874673,
+      "title_aliases": [
+        "Amazon Music presents: J. Cole live from Johannesburg"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1874673",
+      "tracked": false,
+      "summary_language": null
     },
     {
       "id": "tmdb:tv:224",
@@ -33852,7 +34068,7 @@
       "seasons": [
         {
           "number": 25,
-          "total": 49,
+          "total": 53,
           "schedule_complete": true,
           "episodes": [
             {
@@ -46721,7 +46937,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-08",
               "time_br": null,
-              "duration": null,
+              "duration": 64,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -50394,38 +50610,38 @@
         "Kamen Rider",
         "仮面ライダー",
         "Black Kamen Rider",
-        "Kamen Rider Black RX",
-        "Kamen Rider (Skyrider)",
-        "Kamen Rider 555",
-        "Kamen Rider W",
-        "Kamen Rider Ex-Aid",
-        "Kamen Rider Geats",
-        "Kamen Rider Gotchard",
-        "Kamen Rider Ryuki",
-        "Kamen Rider OOO",
-        "Kamen Rider Super-1",
-        "Kamen Rider Ghost",
-        "Kamen Rider Fourze",
-        "Kamen Rider Amazon",
-        "Kamen Rider Black",
-        "Kamen Rider Kabuto",
-        "Kamen Rider V3",
-        "Kamen Rider Drive",
-        "Kamen Rider Decade",
         "Kamen Rider Stronger",
+        "Kamen Rider V3",
+        "Kamen Rider X",
+        "Kamen Rider Amazon",
+        "Kamen Rider (Skyrider)",
+        "Kamen Rider Super-1",
+        "Kamen Rider Black",
+        "Kamen Rider Black RX",
+        "Kamen Rider Kuuga",
+        "Kamen Rider Agito",
+        "Kamen Rider Ryuki",
+        "Kamen Rider 555",
         "Kamen Rider Blade",
+        "Kamen Rider Hibiki",
+        "Kamen Rider Kabuto",
+        "Kamen Rider Den-O",
+        "Kamen Rider Kiva",
+        "Kamen Rider Decade",
+        "Kamen Rider W",
+        "Kamen Rider OOO",
+        "Kamen Rider Fourze",
+        "Kamen Rider Wizard",
+        "Kamen Rider Gaim",
+        "Kamen Rider Drive",
+        "Kamen Rider Ghost",
+        "Kamen Rider Ex-Aid",
         "Kamen Rider Build",
+        "Kamen Rider Zi-O",
+        "Kamen Rider Zero-One",
         "Kamen Rider Saber",
         "Kamen Rider Revice",
-        "Kamen Rider Kuuga",
-        "Kamen Rider Kiva",
-        "Kamen Rider X",
-        "Kamen Rider Agito",
-        "Kamen Rider Hibiki",
-        "Kamen Rider Den-O",
-        "Kamen Rider Wizard",
-        "Kamen Rider Zi-O",
-        "Kamen Rider Zero-One"
+        "Kamen Rider Geats"
       ],
       "original_title_verified": true,
       "title_priority": 100,
@@ -53747,7 +53963,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-13",
               "time_br": null,
-              "duration": null,
+              "duration": 47,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -74419,7 +74635,7 @@
       "seasons": [
         {
           "number": 4,
-          "total": 353,
+          "total": 354,
           "schedule_complete": true,
           "episodes": [
             {
@@ -79363,6 +79579,20 @@
               "status": "prevista",
               "source": "TMDB",
               "url": "https://www.themoviedb.org/tv/30801/season/4/episode/353"
+            },
+            {
+              "number": 354,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2026-12-13",
+              "time_br": null,
+              "duration": 95,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/30801/season/4/episode/354"
             }
           ],
           "premiere": "2019-12-08"
@@ -97713,7 +97943,7 @@
       "seasons": [
         {
           "number": 1,
-          "total": 834,
+          "total": 835,
           "schedule_complete": true,
           "episodes": [
             {
@@ -151408,7 +151638,7 @@
       "seasons": [
         {
           "number": 14,
-          "total": 39,
+          "total": 43,
           "schedule_complete": true,
           "episodes": [
             {
@@ -362684,7 +362914,7 @@
       "original_title": "Poser",
       "year": "2027",
       "imdb": "tt38556610",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w342/dVOuIujcy4jQwlpKjWKniempVzy.jpg",
       "synopsis": "Ex-melhores amigas se reencontram no último ano do colégio. Só que a situação complexa das duas dá início a um jogo psicológico de vingança, traição e desilusão.",
       "url": "https://www.themoviedb.org/tv/310295",
       "releases": [],
@@ -371889,6 +372119,58 @@
       "summary_language": null
     },
     {
+      "id": "tmdb:tv:324599",
+      "kind": "series",
+      "title": "茉莉花官吏伝",
+      "original_title": "茉莉花官吏伝",
+      "year": "2027",
+      "imdb": "tt42027051",
+      "poster": "https://image.tmdb.org/t/p/w342/uVtHZTdRxFJ7fSeyh5Eeu015boy.jpg",
+      "synopsis": null,
+      "url": "https://www.themoviedb.org/tv/324599",
+      "releases": [],
+      "seasons": [
+        {
+          "number": 1,
+          "total": 1,
+          "schedule_complete": true,
+          "episodes": [
+            {
+              "number": 1,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2027-01-05",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/324599/season/1/episode/1"
+            }
+          ],
+          "premiere": "2027-01-05"
+        }
+      ],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": null,
+      "duration": null,
+      "trailer": null,
+      "tmdb_id": 324599,
+      "title_aliases": [
+        "茉莉花官吏伝",
+        "The Legend of Bureaucrat Matsurika"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/324599",
+      "summary_language": null
+    },
+    {
       "id": "tmdb:tv:325101",
       "kind": "series",
       "title": "Dengeki Daisy",
@@ -375819,7 +376101,7 @@
       "original_title": "Sonnental",
       "year": "2027",
       "imdb": "tt41050537",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w342/eI84EF48EmbPe50QvjgQ1MIzLyF.jpg",
       "synopsis": "A analista criminal Anja Vogler é enviada para investigar um assassinato brutal em sua antiga cidade natal. Conforme mais corpos aparecem, Vogler começa a perceber uma conexão entre os crimes e temas de Struwwelpeter, um sinistro livro infantil alemão criado para assustar crianças e endireitar seus hábitos.",
       "url": "https://www.themoviedb.org/tv/332595",
       "releases": [],
@@ -401268,7 +401550,7 @@
       "seasons": [
         {
           "number": 1,
-          "total": 1,
+          "total": 6,
           "schedule_complete": true,
           "episodes": [
             {
@@ -401277,13 +401559,83 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-14",
               "time_br": null,
-              "duration": null,
+              "duration": 39,
               "region": null,
               "provider": null,
               "kind": "series",
               "status": "prevista",
               "source": "TMDB",
               "url": "https://www.themoviedb.org/tv/344202/season/1/episode/1"
+            },
+            {
+              "number": 2,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2026-12-21",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/344202/season/1/episode/2"
+            },
+            {
+              "number": 3,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2026-12-28",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/344202/season/1/episode/3"
+            },
+            {
+              "number": 4,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2027-01-04",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/344202/season/1/episode/4"
+            },
+            {
+              "number": 5,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2027-01-11",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/344202/season/1/episode/5"
+            },
+            {
+              "number": 6,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2027-01-18",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/344202/season/1/episode/6"
             }
           ],
           "premiere": "2026-12-14"
