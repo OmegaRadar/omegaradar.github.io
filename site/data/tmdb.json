@@ -1,6 +1,6 @@
 {
   "source": "tmdb",
-  "updated_at": "2026-12-14T15:55:09+00:00",
+  "updated_at": "2026-12-14T16:57:55+00:00",
   "items": [
     {
       "id": "tmdb:movie:11",
@@ -55633,7 +55633,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-14",
               "time_br": null,
-              "duration": null,
+              "duration": 139,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -55645,7 +55645,7 @@
               "number": 51,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2026-12-14",
+              "date": "2026-12-21",
               "time_br": null,
               "duration": null,
               "region": null,
@@ -55659,20 +55659,6 @@
               "number": 52,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2026-12-21",
-              "time_br": null,
-              "duration": null,
-              "region": null,
-              "provider": null,
-              "kind": "series",
-              "status": "prevista",
-              "source": "TMDB",
-              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/52"
-            },
-            {
-              "number": 53,
-              "title": null,
-              "title_language": "pt-BR/fornecido",
               "date": "2026-12-28",
               "time_br": null,
               "duration": null,
@@ -55681,7 +55667,7 @@
               "kind": "series",
               "status": "prevista",
               "source": "TMDB",
-              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/53"
+              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/52"
             }
           ],
           "premiere": "2026-01-05"
@@ -350553,6 +350539,108 @@
       "summary_language": null
     },
     {
+      "id": "tmdb:tv:300703",
+      "kind": "series",
+      "title": "M1 Muzikos apdovanojimai",
+      "original_title": "M1 Muzikos apdovanojimai",
+      "year": "2025",
+      "imdb": null,
+      "poster": "https://image.tmdb.org/t/p/w342/qqXgbByIUM0XV7mL60nPd7efjGq.jpg",
+      "synopsis": null,
+      "url": "https://www.themoviedb.org/tv/300703",
+      "releases": [],
+      "seasons": [
+        {
+          "number": 2,
+          "total": 2,
+          "schedule_complete": true,
+          "episodes": [
+            {
+              "number": 1,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2026-12-09",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/300703/season/2/episode/1"
+            },
+            {
+              "number": 2,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2026-12-09",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/300703/season/2/episode/2"
+            }
+          ],
+          "premiere": "2026-12-09"
+        },
+        {
+          "number": 3,
+          "total": 2,
+          "schedule_complete": true,
+          "episodes": [
+            {
+              "number": 1,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2027-12-08",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/300703/season/3/episode/1"
+            },
+            {
+              "number": 2,
+              "title": null,
+              "title_language": "pt-BR/fornecido",
+              "date": "2027-12-08",
+              "time_br": null,
+              "duration": null,
+              "region": null,
+              "provider": null,
+              "kind": "series",
+              "status": "prevista",
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/tv/300703/season/3/episode/2"
+            }
+          ],
+          "premiere": "2027-12-08"
+        }
+      ],
+      "availability": [],
+      "source": "TMDB",
+      "summary_original": null,
+      "duration": null,
+      "trailer": null,
+      "tmdb_id": 300703,
+      "title_aliases": [
+        "M1 Muzikos apdovanojimai",
+        "M-1 Music Awards"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_localized": false,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/tv/300703",
+      "summary_language": null
+    },
+    {
       "id": "tmdb:tv:302168",
       "kind": "series",
       "title": "Ekspedisjonen",
@@ -372914,7 +373002,7 @@
       "original_title": "시고르 아모르",
       "year": "2027",
       "imdb": null,
-      "poster": "https://image.tmdb.org/t/p/w342/nf5j5z9JKBszRuLaURl7XbHNAft.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bj1k5KK6xZPkrNTAyFYy9RV5Cly.jpg",
       "synopsis": null,
       "url": "https://www.themoviedb.org/tv/326902",
       "releases": [],
@@ -399488,7 +399576,8 @@
       "trailer": null,
       "tmdb_id": 341265,
       "title_aliases": [
-        "警是個大佬"
+        "警是個大佬",
+        "Mission Possessable"
       ],
       "original_title_verified": true,
       "title_priority": 50,
@@ -404058,6 +404147,38 @@
     }
   ],
   "changes": [
+    {
+      "id": "tmdb:tv:4656",
+      "title": "Raw",
+      "event": "T34E51:None",
+      "previous": [
+        "2026-12-14",
+        null,
+        "prevista"
+      ],
+      "current": [
+        "2026-12-21",
+        null,
+        "prevista"
+      ],
+      "detected_at": "2026-12-14T16:57:55+00:00"
+    },
+    {
+      "id": "tmdb:tv:4656",
+      "title": "Raw",
+      "event": "T34E52:None",
+      "previous": [
+        "2026-12-21",
+        null,
+        "prevista"
+      ],
+      "current": [
+        "2026-12-28",
+        null,
+        "prevista"
+      ],
+      "detected_at": "2026-12-14T16:57:55+00:00"
+    },
     {
       "id": "tmdb:tv:4656",
       "title": "Raw",
