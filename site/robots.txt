@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omegaradar.github.io/sitemap.xml
