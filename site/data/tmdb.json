@@ -1,6 +1,6 @@
 {
   "source": "tmdb",
-  "updated_at": "2026-12-14T14:14:35+00:00",
+  "updated_at": "2026-12-14T14:26:06+00:00",
   "items": [
     {
       "id": "tmdb:movie:11",
@@ -1733,9 +1733,9 @@
       "trailer": null,
       "tmdb_id": 645708,
       "title_aliases": [
-        "డ్రాగన్: Part 1",
         "డ్రాగన్",
         "Dragon",
+        "డ్రాగన్: Part 1",
         "Dragon: Part 1"
       ],
       "original_title_verified": true,
@@ -55619,7 +55619,7 @@
               "title_language": "pt-BR/fornecido",
               "date": "2026-12-14",
               "time_br": null,
-              "duration": null,
+              "duration": 139,
               "region": null,
               "provider": null,
               "kind": "series",
@@ -55631,7 +55631,7 @@
               "number": 51,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2026-12-14",
+              "date": "2026-12-21",
               "time_br": null,
               "duration": null,
               "region": null,
@@ -55645,20 +55645,6 @@
               "number": 52,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2026-12-21",
-              "time_br": null,
-              "duration": null,
-              "region": null,
-              "provider": null,
-              "kind": "series",
-              "status": "prevista",
-              "source": "TMDB",
-              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/52"
-            },
-            {
-              "number": 53,
-              "title": null,
-              "title_language": "pt-BR/fornecido",
               "date": "2026-12-28",
               "time_br": null,
               "duration": null,
@@ -55667,7 +55653,7 @@
               "kind": "series",
               "status": "prevista",
               "source": "TMDB",
-              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/53"
+              "url": "https://www.themoviedb.org/tv/4656/season/34/episode/52"
             }
           ],
           "premiere": "2026-01-05"
@@ -391196,8 +391182,8 @@
       "trailer": null,
       "tmdb_id": 339124,
       "title_aliases": [
-        "English Singsing",
-        "EnglishSing"
+        "EnglishSing",
+        "English Singsing"
       ],
       "original_title_verified": true,
       "title_priority": 50,
@@ -401724,7 +401710,7 @@
       "year": "2027",
       "imdb": null,
       "poster": null,
-      "synopsis": "Uma mulher batalhadora decide romper um casamento de 20 anos após sofrer violências psicológicas e financeiras impostas pelo marido. Diante do desgaste e da necessidade de reconstruir a própria autonomia, passa a criar sozinha os filhos pequenos e busca apoio em um grupo de amigas para recomeçar a vida.",
+      "synopsis": "Sinopse a ser divulgada. Estreia em 2027.",
       "url": "https://www.themoviedb.org/tv/345236",
       "releases": [],
       "seasons": [
@@ -401753,7 +401739,7 @@
       ],
       "availability": [],
       "source": "TMDB",
-      "summary_original": "Uma mulher batalhadora decide romper um casamento de 20 anos após sofrer violências psicológicas e financeiras impostas pelo marido. Diante do desgaste e da necessidade de reconstruir a própria autonomia, passa a criar sozinha os filhos pequenos e busca apoio em um grupo de amigas para recomeçar a vida.",
+      "summary_original": "Sinopse a ser divulgada. Estreia em 2027.",
       "duration": null,
       "trailer": null,
       "tmdb_id": 345236,
@@ -402303,13 +402289,13 @@
               "number": 1,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2027-03-19",
+              "date": null,
               "time_br": null,
               "duration": null,
               "region": null,
               "provider": null,
               "kind": "series",
-              "status": "prevista",
+              "status": "por_definir",
               "source": "TMDB",
               "url": "https://www.themoviedb.org/tv/345416/season/1/episode/1"
             },
@@ -402317,13 +402303,13 @@
               "number": 2,
               "title": null,
               "title_language": "pt-BR/fornecido",
-              "date": "2027-03-19",
+              "date": null,
               "time_br": null,
               "duration": null,
               "region": null,
               "provider": null,
               "kind": "series",
-              "status": "prevista",
+              "status": "por_definir",
               "source": "TMDB",
               "url": "https://www.themoviedb.org/tv/345416/season/1/episode/2"
             },
@@ -402412,7 +402398,7 @@
               "url": "https://www.themoviedb.org/tv/345416/season/1/episode/8"
             }
           ],
-          "premiere": "2027-03-19"
+          "premiere": null
         }
       ],
       "availability": [],
@@ -402485,6 +402471,70 @@
     }
   ],
   "changes": [
+    {
+      "id": "tmdb:tv:4656",
+      "title": "Raw",
+      "event": "T34E51:None",
+      "previous": [
+        "2026-12-14",
+        null,
+        "prevista"
+      ],
+      "current": [
+        "2026-12-21",
+        null,
+        "prevista"
+      ],
+      "detected_at": "2026-12-14T14:26:06+00:00"
+    },
+    {
+      "id": "tmdb:tv:4656",
+      "title": "Raw",
+      "event": "T34E52:None",
+      "previous": [
+        "2026-12-21",
+        null,
+        "prevista"
+      ],
+      "current": [
+        "2026-12-28",
+        null,
+        "prevista"
+      ],
+      "detected_at": "2026-12-14T14:26:06+00:00"
+    },
+    {
+      "id": "tmdb:tv:345416",
+      "title": "バイオハザード フラグメンツ",
+      "event": "T1E1:None",
+      "previous": [
+        "2027-03-19",
+        null,
+        "prevista"
+      ],
+      "current": [
+        null,
+        null,
+        "por_definir"
+      ],
+      "detected_at": "2026-12-14T14:26:06+00:00"
+    },
+    {
+      "id": "tmdb:tv:345416",
+      "title": "バイオハザード フラグメンツ",
+      "event": "T1E2:None",
+      "previous": [
+        "2027-03-19",
+        null,
+        "prevista"
+      ],
+      "current": [
+        null,
+        null,
+        "por_definir"
+      ],
+      "detected_at": "2026-12-14T14:26:06+00:00"
+    },
     {
       "id": "tmdb:movie:1514328",
       "title": "Wishful Thinking",
