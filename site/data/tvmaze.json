@@ -1,6 +1,6 @@
 {
   "source": "tvmaze",
-  "updated_at": "2026-12-14T15:02:34+00:00",
+  "updated_at": "2026-12-14T15:55:09+00:00",
   "items": [
     {
       "id": "tvmaze:92051",
@@ -41431,20 +41431,20 @@
             },
             {
               "number": 73,
-              "title": "73. rész",
+              "title": "Barna ezt NAGYON SZIGORÚAN büntetné - MUTATJUK",
               "title_language": "original",
               "date": "2026-12-14",
               "original_date": "2026-12-14",
               "time_br": null,
               "original_time": null,
               "timestamp": null,
-              "duration": null,
+              "duration": 77,
               "region": "GLOBAL",
               "provider": "YouTube",
               "kind": "streaming",
               "status": "prevista",
               "source": "TVmaze",
-              "url": "https://www.tvmaze.com/episodes/3823025/jolvanezigy-5x73-73-resz"
+              "url": "https://www.tvmaze.com/episodes/3823025/jolvanezigy-5x73-barna-ezt-nagyon-szigoruan-buntetne-mutatjuk"
             },
             {
               "number": 74,
