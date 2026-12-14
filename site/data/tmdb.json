@@ -1,6 +1,6 @@
 {
   "source": "tmdb",
-  "updated_at": "2026-12-14T14:52:02+00:00",
+  "updated_at": "2026-12-14T15:02:34+00:00",
   "items": [
     {
       "id": "tmdb:movie:11",
@@ -291997,7 +291997,7 @@
       "seasons": [
         {
           "number": 8,
-          "total": 61,
+          "total": 62,
           "schedule_complete": true,
           "episodes": [
             {
@@ -401724,7 +401724,7 @@
       "year": "2027",
       "imdb": null,
       "poster": null,
-      "synopsis": "Sinopse a ser divulgada. Estreia em 2027.",
+      "synopsis": "Uma mulher batalhadora decide romper um casamento de 20 anos após sofrer violências psicológicas e financeiras impostas pelo marido. Diante do desgaste e da necessidade de reconstruir a própria autonomia, passa a criar sozinha os filhos pequenos e busca apoio em um grupo de amigas para recomeçar a vida.",
       "url": "https://www.themoviedb.org/tv/345236",
       "releases": [],
       "seasons": [
@@ -401753,7 +401753,7 @@
       ],
       "availability": [],
       "source": "TMDB",
-      "summary_original": "Sinopse a ser divulgada. Estreia em 2027.",
+      "summary_original": "Uma mulher batalhadora decide romper um casamento de 20 anos após sofrer violências psicológicas e financeiras impostas pelo marido. Diante do desgaste e da necessidade de reconstruir a própria autonomia, passa a criar sozinha os filhos pequenos e busca apoio em um grupo de amigas para recomeçar a vida.",
       "duration": null,
       "trailer": null,
       "tmdb_id": 345236,
