@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-14T16:57:55+00:00",
+  "updated_at": "2026-12-15T10:02:12+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -31,7 +31,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true,
       "title_aliases": [
@@ -80,7 +80,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true,
       "title_aliases": [
@@ -116,7 +116,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true,
       "title_aliases": [
@@ -159,7 +159,7 @@
       "source": "Cinema e Afins",
       "duration": 115,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true,
       "title_aliases": [
@@ -199,7 +199,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true,
       "title_aliases": [
@@ -248,7 +248,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true,
       "title_aliases": [
@@ -428,7 +428,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-10",
       "title_localized": true,
       "title_aliases": [
@@ -543,7 +543,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-14T16:57:55+00:00",
+      "checked_at": "2026-12-15T10:02:12+00:00",
       "announced_at": "2026-12-14",
       "title_localized": true,
       "title_aliases": [
@@ -554,6 +554,45 @@
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/1624964",
       "tmdb_id": 1624964
+    },
+    {
+      "id": "rss_cinema:924b8a756dccd3c5e9",
+      "kind": "movie",
+      "title": "O Senhor dos Anéis: A Caçada por Gollum",
+      "original_title": "The Lord of the Rings: The Hunt for Gollum",
+      "year": "2027",
+      "imdb": "tt32328070",
+      "poster": null,
+      "synopsis": null,
+      "url": "https://cinemaeafins.com.br/o-senhor-dos-aneis-a-cacada-por-gollum-teaser/",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-12-15",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Cinema e Afins",
+          "url": "https://cinemaeafins.com.br/o-senhor-dos-aneis-a-cacada-por-gollum-teaser/",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Cinema e Afins",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-15T10:02:12+00:00",
+      "announced_at": "2026-12-14",
+      "title_localized": true,
+      "title_aliases": [
+        "The Lord of the Rings: The Hunt for Gollum",
+        "O Senhor dos Anéis: A Caçada por Gollum"
+      ],
+      "original_title_verified": true,
+      "tmdb_id": 1090869
     }
   ],
   "changes": []
