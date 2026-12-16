@@ -148,3 +148,15 @@ footer { background: #0e0e12; border-top: 1px solid #ffffff17; }
 @media (prefers-reduced-motion: reduce) {
   .header-links .social-links a, .project-card .button { transition: none; }
 }
+
+/* OmegaComments: mantém o formulário alinhado ao radar e a largura mínima do Turnstile. */
+#comentarios{scroll-margin-top:20px}
+#comentarios.oc-widget h2{letter-spacing:-.4px}
+@media(max-width:365px){
+  #comentarios.oc-widget{
+    width:calc(100vw - 8px);
+    max-width:none;
+    margin-inline:calc((100% - 100vw + 8px)/2);
+    padding-inline:clamp(5px,calc((100vw - 342px)/2 + 5px),16px);
+  }
+}
