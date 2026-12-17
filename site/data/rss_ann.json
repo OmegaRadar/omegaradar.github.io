@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-17T00:00:25+00:00",
+  "updated_at": "2026-12-17T05:45:56+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -362,7 +362,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-17T00:00:25+00:00",
+      "checked_at": "2026-12-17T05:45:56+00:00",
       "announced_at": "2026-12-15",
       "title_localized": false,
       "title_aliases": [
@@ -398,12 +398,45 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-17T00:00:25+00:00",
+      "checked_at": "2026-12-17T05:45:56+00:00",
       "announced_at": "2026-12-15",
       "title_localized": false,
       "title_aliases": [
         "Heavily Armed High School Girls"
       ]
+    },
+    {
+      "id": "rss_ann:8a38b6217a43b5db54",
+      "kind": "series",
+      "title": "Would you like to be a tanuki?",
+      "original_title": "Would you like to be a tanuki?",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-07-01",
+          "precision": "month",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-17T05:45:56+00:00",
+      "announced_at": "2026-12-16",
+      "title_localized": false
     }
   ],
   "changes": []
