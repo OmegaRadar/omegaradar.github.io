@@ -1,6 +1,6 @@
 {
   "source": "rss_jbox",
-  "updated_at": "2026-12-16T17:08:59+00:00",
+  "updated_at": "2026-12-17T00:00:25+00:00",
   "items": [
     {
       "id": "rss_jbox:48026cd7403a1a2eef",
@@ -31,7 +31,7 @@
       "source": "JBox",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-16T17:08:59+00:00",
+      "checked_at": "2026-12-17T00:00:25+00:00",
       "announced_at": "2026-12-11",
       "title_localized": true,
       "title_aliases": [
@@ -310,6 +310,39 @@
         "Diários de uma Apotecária: The Late Lady’s Treasure",
         "The Late Lady’s Treasure"
       ]
+    },
+    {
+      "id": "rss_jbox:cf91c37f53c71186c4",
+      "kind": "movie",
+      "title": "Harugatomori",
+      "original_title": "Harugatomori",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.jbox.com.br/2026/12/16/kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria/",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-03-25",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/16/kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria/",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "JBox",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-17T00:00:25+00:00",
+      "announced_at": "2026-12-16",
+      "title_localized": true
     }
   ],
   "changes": []
