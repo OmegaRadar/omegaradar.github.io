@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-17T05:45:56+00:00",
+  "updated_at": "2026-12-17T12:56:16+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -362,7 +362,7 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-17T05:45:56+00:00",
+      "checked_at": "2026-12-17T12:56:16+00:00",
       "announced_at": "2026-12-15",
       "title_localized": false,
       "title_aliases": [
@@ -434,9 +434,53 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-17T05:45:56+00:00",
+      "checked_at": "2026-12-17T12:56:16+00:00",
       "announced_at": "2026-12-16",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Would you like to be a tanuki?"
+      ]
+    },
+    {
+      "id": "rss_ann:afca335e442f735a32",
+      "kind": "movie",
+      "title": "CHERRY AND VIRGIN",
+      "original_title": "CHERRY AND VIRGIN",
+      "year": "2027",
+      "imdb": "tt14576898",
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-03-19",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-17T12:56:16+00:00",
+      "announced_at": "2026-12-17",
+      "title_localized": false,
+      "title_aliases": [
+        "CHERRY AND VIRGIN"
+      ],
+      "original_title_verified": true,
+      "title_priority": 50,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/823271",
+      "tmdb_id": 823271
     }
   ],
   "changes": []
