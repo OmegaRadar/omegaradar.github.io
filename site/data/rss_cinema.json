@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-17T22:00:25+00:00",
+  "updated_at": "2026-12-18T05:14:33+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -584,7 +584,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-17T22:00:25+00:00",
+      "checked_at": "2026-12-18T05:14:33+00:00",
       "announced_at": "2026-12-14",
       "title_localized": true,
       "title_aliases": [
@@ -623,7 +623,7 @@
       "source": "Cinema e Afins",
       "duration": 130,
       "trailer": null,
-      "checked_at": "2026-12-17T22:00:25+00:00",
+      "checked_at": "2026-12-18T05:14:33+00:00",
       "announced_at": "2026-12-15",
       "title_localized": true,
       "title_aliases": [
@@ -661,7 +661,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-17T22:00:25+00:00",
+      "checked_at": "2026-12-18T05:14:33+00:00",
       "announced_at": "2026-12-15",
       "title_localized": true,
       "title_aliases": [
@@ -706,13 +706,13 @@
       "source": "Cinema e Afins",
       "duration": 92,
       "trailer": null,
-      "checked_at": "2026-12-17T22:00:25+00:00",
+      "checked_at": "2026-12-18T05:14:33+00:00",
       "announced_at": "2026-12-17",
       "title_localized": true,
       "title_aliases": [
         "River: Morte Sem Rosto",
-        "River: A Morte Sem Rosto",
-        "River"
+        "River",
+        "River: A Morte Sem Rosto"
       ],
       "original_title_verified": true,
       "title_priority": 100,
