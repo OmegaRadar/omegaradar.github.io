@@ -1,6 +1,6 @@
 {
   "source": "tvmaze",
-  "updated_at": "2026-12-20T17:17:05+00:00",
+  "updated_at": "2026-12-20T21:32:09+00:00",
   "items": [
     {
       "id": "tvmaze:85615",
@@ -16794,7 +16794,7 @@
               "time_br": null,
               "original_time": null,
               "timestamp": null,
-              "duration": null,
+              "duration": 58,
               "region": "GLOBAL",
               "provider": "HBO Max",
               "kind": "streaming",
