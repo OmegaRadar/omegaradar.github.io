@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-22T13:55:04+00:00",
+  "updated_at": "2026-12-22T23:00:14+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -749,7 +749,7 @@
       "source": "Cinema e Afins",
       "duration": 150,
       "trailer": null,
-      "checked_at": "2026-12-22T13:55:04+00:00",
+      "checked_at": "2026-12-22T23:00:14+00:00",
       "announced_at": "2026-12-20",
       "title_localized": true,
       "title_aliases": [
@@ -793,7 +793,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-22T13:55:04+00:00",
+      "checked_at": "2026-12-22T23:00:14+00:00",
       "announced_at": "2026-12-21",
       "title_localized": true,
       "title_aliases": [
@@ -836,7 +836,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-22T13:55:04+00:00",
+      "checked_at": "2026-12-22T23:00:14+00:00",
       "announced_at": "2026-12-22",
       "title_localized": true,
       "title_aliases": [
@@ -848,6 +848,48 @@
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/1718699",
       "tmdb_id": 1718699
+    },
+    {
+      "id": "rss_cinema:8248e867a730da3ee8",
+      "kind": "movie",
+      "title": "A Lenda de Zelda",
+      "original_title": "The Legend of Zelda",
+      "year": "2027",
+      "imdb": "tt29873948",
+      "poster": null,
+      "synopsis": null,
+      "url": "https://cinemaeafins.com.br/trailer-de-a-lenda-de-zelda/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-04-29",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Cinema e Afins",
+          "url": "https://cinemaeafins.com.br/trailer-de-a-lenda-de-zelda/",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Cinema e Afins",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-22T23:00:14+00:00",
+      "announced_at": "2026-12-22",
+      "title_localized": true,
+      "title_aliases": [
+        "A Lenda de Zelda",
+        "The Legend of Zelda"
+      ],
+      "original_title_verified": true,
+      "title_priority": 100,
+      "title_source": "TMDB",
+      "title_source_url": "https://www.themoviedb.org/movie/1177369",
+      "tmdb_id": 1177369
     }
   ],
   "changes": []
