@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-21T15:04:05+00:00",
+  "updated_at": "2026-12-22T00:29:02+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -234,7 +234,7 @@
       "imdb": null,
       "poster": null,
       "synopsis": null,
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
       "releases": [
         {
           "kind": "tv",
@@ -244,7 +244,7 @@
           "status": "prevista",
           "provider": null,
           "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
           "note": "Ano estimado pela data de publicação; confira a fonte.",
           "season": null
         }
@@ -254,8 +254,8 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-12T23:19:21+00:00",
-      "announced_at": "2026-12-10",
+      "checked_at": "2026-12-22T00:29:02+00:00",
+      "announced_at": "2026-12-20",
       "title_localized": false,
       "title_aliases": [
         "Though I Am an Inept Villainess"
@@ -481,6 +481,105 @@
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/823271",
       "tmdb_id": 823271
+    },
+    {
+      "id": "rss_ann:9f40988dff6aa8b4e2",
+      "kind": "movie",
+      "title": "One Piece",
+      "original_title": "One Piece",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-20/one-piece-film-god-valley-opens-in-japan-on-august-6-2027/.245051",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-08-06",
+          "precision": "day",
+          "region": "JP",
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-20/one-piece-film-god-valley-opens-in-japan-on-august-6-2027/.245051",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-22T00:29:02+00:00",
+      "announced_at": "2026-12-20",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:6ba7806fbaa9cabd4e",
+      "kind": "movie",
+      "title": "Spy×Family Anime Reveals Season 4 October 2027 Debut; 2nd",
+      "original_title": "Spy×Family Anime Reveals Season 4 October 2027 Debut; 2nd",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-20/spy-family-anime-reveals-season-4-october-2027-debut-2nd-anime-film-winter-2027-release/.245041",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-10-04",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-20/spy-family-anime-reveals-season-4-october-2027-debut-2nd-anime-film-winter-2027-release/.245041",
+          "note": null,
+          "season": 4
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-22T00:29:02+00:00",
+      "announced_at": "2026-12-20",
+      "title_localized": false
+    },
+    {
+      "id": "rss_ann:57f55c4e4cdf9fd46b",
+      "kind": "movie",
+      "title": "Dan Da Dan Reveals July 2027 Debut for Season 3,",
+      "original_title": "Dan Da Dan Reveals July 2027 Debut for Season 3,",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/dan-da-dan-reveals-july-2027-debut-for-season-3-anime-film-adapting-zuma-arc-debuting-in-2028/.245004",
+      "releases": [
+        {
+          "kind": "release",
+          "date": "2027-07-01",
+          "precision": "month",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-19/dan-da-dan-reveals-july-2027-debut-for-season-3-anime-film-adapting-zuma-arc-debuting-in-2028/.245004",
+          "note": null,
+          "season": 3
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-22T00:29:02+00:00",
+      "announced_at": "2026-12-19",
+      "title_localized": false
     }
   ],
   "changes": []
