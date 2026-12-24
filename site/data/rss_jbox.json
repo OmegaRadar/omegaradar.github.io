@@ -1,6 +1,6 @@
 {
   "source": "rss_jbox",
-  "updated_at": "2026-12-24T13:45:43+00:00",
+  "updated_at": "2026-12-24T22:49:28+00:00",
   "items": [
     {
       "id": "rss_jbox:48026cd7403a1a2eef",
@@ -418,6 +418,39 @@
       "title_aliases": [
         "One Piece: God Valley"
       ]
+    },
+    {
+      "id": "rss_jbox:5e92553abaa5a0205c",
+      "kind": "movie",
+      "title": "Medalist",
+      "original_title": "Medalist",
+      "year": "2027",
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.jbox.com.br/2026/12/24/filme-de-medalist-tem-trailer-divulgado-com-previa-da-musica-de-tatsuya-kitani/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-02-19",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/filme-de-medalist-tem-trailer-divulgado-com-previa-da-musica-de-tatsuya-kitani/",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "JBox",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-24T22:49:28+00:00",
+      "announced_at": "2026-12-24",
+      "title_localized": true
     }
   ],
   "changes": []
