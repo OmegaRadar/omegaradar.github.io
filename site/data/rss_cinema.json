@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-25T22:49:10+00:00",
+  "updated_at": "2026-12-26T05:46:44+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -749,7 +749,7 @@
       "source": "Cinema e Afins",
       "duration": 150,
       "trailer": null,
-      "checked_at": "2026-12-25T22:49:10+00:00",
+      "checked_at": "2026-12-26T05:46:44+00:00",
       "announced_at": "2026-12-20",
       "title_localized": true,
       "title_aliases": [
@@ -793,7 +793,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-25T22:49:10+00:00",
+      "checked_at": "2026-12-26T05:46:44+00:00",
       "announced_at": "2026-12-21",
       "title_localized": true,
       "title_aliases": [
@@ -836,7 +836,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-25T22:49:10+00:00",
+      "checked_at": "2026-12-26T05:46:44+00:00",
       "announced_at": "2026-12-22",
       "title_localized": true,
       "title_aliases": [
@@ -878,7 +878,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-25T22:49:10+00:00",
+      "checked_at": "2026-12-26T05:46:44+00:00",
       "announced_at": "2026-12-22",
       "title_localized": true,
       "title_aliases": [
