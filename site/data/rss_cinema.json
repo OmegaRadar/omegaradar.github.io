@@ -1,6 +1,6 @@
 {
   "source": "rss_cinema",
-  "updated_at": "2026-12-26T12:55:55+00:00",
+  "updated_at": "2026-12-26T21:44:57+00:00",
   "items": [
     {
       "id": "rss_cinema:6fb63d898f928fdb84",
@@ -793,7 +793,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-26T12:55:55+00:00",
+      "checked_at": "2026-12-26T21:44:57+00:00",
       "announced_at": "2026-12-21",
       "title_localized": true,
       "title_aliases": [
@@ -836,7 +836,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-26T12:55:55+00:00",
+      "checked_at": "2026-12-26T21:44:57+00:00",
       "announced_at": "2026-12-22",
       "title_localized": true,
       "title_aliases": [
@@ -878,7 +878,7 @@
       "source": "Cinema e Afins",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-26T12:55:55+00:00",
+      "checked_at": "2026-12-26T21:44:57+00:00",
       "announced_at": "2026-12-22",
       "title_localized": true,
       "title_aliases": [
@@ -890,6 +890,45 @@
       "title_source": "TMDB",
       "title_source_url": "https://www.themoviedb.org/movie/1177369",
       "tmdb_id": 1177369
+    },
+    {
+      "id": "rss_cinema:b1a66294b8aac0bf9c",
+      "kind": "movie",
+      "title": "Obsessão",
+      "original_title": "Anything but Ghosts",
+      "year": "2027",
+      "imdb": "tt38120758",
+      "poster": null,
+      "synopsis": null,
+      "url": "https://cinemaeafins.com.br/tudo-menos-fantasmas-2027/",
+      "releases": [
+        {
+          "kind": "cinema",
+          "date": "2027-05-06",
+          "precision": "day",
+          "region": "BR",
+          "status": "prevista",
+          "provider": null,
+          "source": "Cinema e Afins",
+          "url": "https://cinemaeafins.com.br/tudo-menos-fantasmas-2027/",
+          "note": null,
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Cinema e Afins",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-26T21:44:57+00:00",
+      "announced_at": "2026-12-26",
+      "title_localized": true,
+      "title_aliases": [
+        "Anything but Ghosts",
+        "Obsessão"
+      ],
+      "original_title_verified": true,
+      "tmdb_id": 1540936
     }
   ],
   "changes": []
