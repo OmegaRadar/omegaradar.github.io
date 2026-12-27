@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-27T13:07:35+00:00",
+  "updated_at": "2026-12-27T22:11:45+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -661,6 +661,39 @@
       "title_aliases": [
         "Medalist"
       ]
+    },
+    {
+      "id": "rss_ann:3a0a6d468ecc2e73c9",
+      "kind": "series",
+      "title": "Charisma",
+      "original_title": "Charisma",
+      "year": null,
+      "imdb": null,
+      "poster": null,
+      "synopsis": null,
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
+      "releases": [
+        {
+          "kind": "tv",
+          "date": "2027-01-07",
+          "precision": "day",
+          "region": null,
+          "status": "prevista",
+          "provider": null,
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
+          "note": "Ano estimado pela data de publicação; confira a fonte.",
+          "season": null
+        }
+      ],
+      "seasons": [],
+      "availability": [],
+      "source": "Anime News Network",
+      "duration": null,
+      "trailer": null,
+      "checked_at": "2026-12-27T22:11:45+00:00",
+      "announced_at": "2026-12-27",
+      "title_localized": false
     }
   ],
   "changes": []
