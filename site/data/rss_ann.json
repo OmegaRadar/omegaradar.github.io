@@ -1,6 +1,6 @@
 {
   "source": "rss_ann",
-  "updated_at": "2026-12-27T22:11:45+00:00",
+  "updated_at": "2026-12-28T06:17:03+00:00",
   "items": [
     {
       "id": "rss_ann:99303215da4e6edacb",
@@ -691,9 +691,12 @@
       "source": "Anime News Network",
       "duration": null,
       "trailer": null,
-      "checked_at": "2026-12-27T22:11:45+00:00",
+      "checked_at": "2026-12-28T06:17:03+00:00",
       "announced_at": "2026-12-27",
-      "title_localized": false
+      "title_localized": false,
+      "title_aliases": [
+        "Charisma"
+      ]
     }
   ],
   "changes": []
